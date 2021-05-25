@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pnBet" format="2">
+	<advance width="500"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="82" y="0" type="line"/>
+			<point x="400" y="0" type="line"/>
+			<point x="400" y="548" type="line"/>
+			<point x="238" y="548" type="line"/>
+			<point x="112" y="548"/>
+			<point x="44" y="494"/>
+			<point x="44" y="388" type="curve"/>
+			<point x="44" y="282"/>
+			<point x="122" y="240"/>
+			<point x="242" y="240" type="curve"/>
+			<point x="372" y="240" type="line"/>
+			<point x="372" y="30" type="line"/>
+			<point x="82" y="30" type="line"/>
+		</contour>
+		<contour>
+			<point x="252" y="270" type="line"/>
+			<point x="133" y="270"/>
+			<point x="72" y="305"/>
+			<point x="72" y="390" type="curve"/>
+			<point x="72" y="478"/>
+			<point x="131" y="518"/>
+			<point x="248" y="518" type="curve"/>
+			<point x="372" y="518" type="line"/>
+			<point x="372" y="270" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 30</string>
+							<string>hstem 240 30</string>
+							<string>hstem 518 30</string>
+							<string>vstem 44 28</string>
+							<string>vstem 372 28</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>61c108afcbd4b3b78ae2f8beaaab059ade25efc00a8c9aa3a3a6aad6e7fdf5641c73d30dcc7e735cff9d1057ac47ba7141a8e7492f6c2de15de57ab52feb84de</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

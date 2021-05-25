@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heTav" format="2">
+	<unicode hex="05EA"/>
+	<advance width="742"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="522" y="0" type="line"/>
+			<point x="670" y="0" type="line"/>
+			<point x="670" y="352" type="line"/>
+			<point x="670" y="508"/>
+			<point x="586" y="568"/>
+			<point x="464" y="568" type="curve"/>
+			<point x="92" y="568" type="line"/>
+			<point x="92" y="396" type="line"/>
+			<point x="160" y="396" type="line"/>
+			<point x="157" y="376"/>
+			<point x="156" y="356"/>
+			<point x="156" y="334" type="curve"/>
+			<point x="156" y="288"/>
+			<point x="159" y="233"/>
+			<point x="172" y="164" type="curve"/>
+			<point x="54" y="164" type="line"/>
+			<point x="54" y="0" type="line"/>
+			<point x="336" y="0" type="line"/>
+			<point x="318" y="130"/>
+			<point x="304" y="240"/>
+			<point x="304" y="332" type="curve"/>
+			<point x="304" y="354"/>
+			<point x="305" y="376"/>
+			<point x="308" y="396" type="curve"/>
+			<point x="392" y="396" type="line"/>
+			<point x="472" y="396"/>
+			<point x="522" y="368"/>
+			<point x="522" y="270" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 164</string>
+							<string>hstem 396 172</string>
+							<string>vstem 156 148</string>
+							<string>vstem 522 148</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>55e7151a4f4d2d945f482a90788ef7e49e42b300a1f63aa55ac4a585ab1648ef1e4bedc7c79a44a69aaaa59f4c00f368500e6778dca93ff1e49144b1d190e159</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

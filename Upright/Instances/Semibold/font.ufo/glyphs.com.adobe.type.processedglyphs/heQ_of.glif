@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heQof" format="2">
+	<unicode hex="05E7"/>
+	<advance width="600"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="300" y="-12" type="line"/>
+			<point x="499" y="102"/>
+			<point x="560" y="263"/>
+			<point x="560" y="415" type="curve"/>
+			<point x="560" y="516"/>
+			<point x="512" y="559"/>
+			<point x="368" y="559" type="curve"/>
+			<point x="76" y="559" type="line"/>
+			<point x="76" y="444" type="line"/>
+			<point x="344" y="444" type="line"/>
+			<point x="418" y="444"/>
+			<point x="448" y="428"/>
+			<point x="448" y="367" type="curve"/>
+			<point x="448" y="277"/>
+			<point x="398" y="183"/>
+			<point x="260" y="104" type="curve"/>
+		</contour>
+		<contour>
+			<point x="102" y="-200" type="line"/>
+			<point x="202" y="-200" type="line"/>
+			<point x="202" y="324" type="line"/>
+			<point x="119" y="324" type="line"/>
+			<point x="108" y="287"/>
+			<point x="102" y="248"/>
+			<point x="102" y="198" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="279" y="554"/>
+	<anchor name="belowLeftHE" x="249" y="-30"/>
+	<anchor name="centerHE" x="274" y="281"/>
+	<anchor name="aboveLeftHE" x="0" y="554"/>
+	<anchor name="belowLeftHECXT" x="326" y="-30"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 444 115</string>
+							<string>vstem 102 100</string>
+							<string>vstem 448 112</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>1aa10c7541aa414ef9a945d9532743f23d19fcaafdfd9a976223e16c94be4cdd87a1764ecd5813d3837bfe8ea49e9f8b0138a84cb3ce4dbc6b4f003c2ab24199</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

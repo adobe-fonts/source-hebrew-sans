@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heSamekh" format="2">
+	<unicode hex="05E1"/>
+	<advance width="618"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="166" y="291" type="curve"/>
+			<point x="166" y="388"/>
+			<point x="220" y="472"/>
+			<point x="309" y="472" type="curve"/>
+			<point x="316" y="472" type="line"/>
+			<point x="434" y="472"/>
+			<point x="499" y="424"/>
+			<point x="499" y="312" type="curve"/>
+			<point x="499" y="163"/>
+			<point x="423" y="71"/>
+			<point x="331" y="71" type="curve"/>
+			<point x="248" y="71"/>
+			<point x="166" y="152"/>
+		</contour>
+		<contour>
+			<point x="330" y="-12" type="curve"/>
+			<point x="465" y="-12"/>
+			<point x="571" y="119"/>
+			<point x="571" y="320" type="curve"/>
+			<point x="571" y="478"/>
+			<point x="484" y="554"/>
+			<point x="311" y="554" type="curve"/>
+			<point x="87" y="554" type="line"/>
+			<point x="87" y="472" type="line"/>
+			<point x="186" y="472" type="line"/>
+			<point x="128" y="429"/>
+			<point x="94" y="356"/>
+			<point x="94" y="275" type="curve"/>
+			<point x="94" y="99"/>
+			<point x="208" y="-12"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 83</string>
+							<string>hstem 472 82</string>
+							<string>vstem 94 72</string>
+							<string>vstem 499 72</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>38d9afafedec6ce37ebd3395d946bf04c07c5529b3f8bda86bf7d9891f918d7daccfab680ffc828ef72731ab5bbc265f6d2dbaf06f37069cd2e43945e04efe54</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heTsadi" format="2">
+	<unicode hex="05E6"/>
+	<advance width="588"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="45" y="0" type="line"/>
+			<point x="533" y="0" type="line"/>
+			<point x="559" y="140" type="line"/>
+			<point x="515" y="160"/>
+			<point x="473" y="183"/>
+			<point x="435" y="208" type="curve"/>
+			<point x="526" y="289"/>
+			<point x="554" y="354"/>
+			<point x="554" y="420" type="curve"/>
+			<point x="554" y="521"/>
+			<point x="506" y="564"/>
+			<point x="390" y="564" type="curve"/>
+			<point name="hintSet0006" x="302" y="564" type="line"/>
+			<point x="302" y="417" type="line"/>
+			<point name="hintSet0008" x="335" y="417" type="line"/>
+			<point x="405" y="417"/>
+			<point x="428" y="399"/>
+			<point x="428" y="363" type="curve"/>
+			<point x="428" y="338"/>
+			<point x="410" y="313"/>
+			<point x="347" y="276" type="curve"/>
+			<point x="256" y="356"/>
+			<point x="188" y="454"/>
+			<point x="138" y="566" type="curve"/>
+			<point x="26" y="489" type="line"/>
+			<point x="90" y="342"/>
+			<point x="191" y="225"/>
+			<point x="324" y="140" type="curve"/>
+			<point x="45" y="140" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 140</string>
+							<string>hstem 417 147</string>
+							<string>vstem 428 126</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0006</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 140</string>
+							<string>hstem 417 147</string>
+							<string>vstem 302 252</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0008</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 140</string>
+							<string>hstem 417 147</string>
+							<string>vstem 428 126</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>e6c02359d13af8799f3bb1d6cb1d8a16874290ac7c0db613e777f6ce9b2f6bfc20c8d0dec6974ced6ebacb23e630edc0efb4a12ce803cddd95fc57395de3cf9d</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

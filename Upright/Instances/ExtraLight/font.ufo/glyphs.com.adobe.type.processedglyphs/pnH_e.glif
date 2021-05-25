@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pnHe" format="2">
+	<advance width="456"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="46" y="0" type="line"/>
+			<point x="328" y="0" type="line"/>
+			<point x="328" y="-120" type="line"/>
+			<point x="356" y="-120" type="line"/>
+			<point x="356" y="546" type="line"/>
+			<point x="56" y="546" type="line"/>
+			<point x="56" y="516" type="line"/>
+			<point x="328" y="516" type="line"/>
+			<point x="328" y="306" type="line"/>
+			<point x="98" y="306" type="line"/>
+			<point x="98" y="276" type="line"/>
+			<point x="328" y="276" type="line"/>
+			<point x="328" y="30" type="line"/>
+			<point x="46" y="30" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 30</string>
+							<string>hstem 276 30</string>
+							<string>hstem 516 30</string>
+							<string>vstem 328 28</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w456l460l3280l328-120l356-120l356546l56546l56516l328516l328306l98306l98276l328276l32830l4630</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

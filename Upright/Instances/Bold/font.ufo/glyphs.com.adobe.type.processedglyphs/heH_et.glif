@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heHet" format="2">
+	<unicode hex="05D7"/>
+	<advance width="674"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="470" y="0" type="line"/>
+			<point x="597" y="0" type="line"/>
+			<point x="597" y="352" type="line"/>
+			<point x="597" y="506"/>
+			<point x="515" y="564"/>
+			<point x="396" y="564" type="curve"/>
+			<point x="59" y="564" type="line"/>
+			<point x="59" y="417" type="line"/>
+			<point x="118" y="417" type="line"/>
+			<point x="106" y="376"/>
+			<point x="98" y="333"/>
+			<point x="98" y="278" type="curve"/>
+			<point x="98" y="0" type="line"/>
+			<point x="224" y="0" type="line"/>
+			<point x="224" y="417" type="line"/>
+			<point x="336" y="417" type="line"/>
+			<point x="418" y="417"/>
+			<point x="470" y="387"/>
+			<point x="470" y="283" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 417 147</string>
+							<string>vstem 98 126</string>
+							<string>vstem 470 127</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w674l4700l5970l597352597506515564c396564l59564l59417l11841710637698333c98278l980l2240l224417l336417418417470387c470283</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heQof" format="2">
+	<unicode hex="05E7"/>
+	<advance width="619"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="330" y="-12" type="line"/>
+			<point x="523" y="103"/>
+			<point x="586" y="264"/>
+			<point x="586" y="422" type="curve"/>
+			<point x="586" y="521"/>
+			<point x="536" y="564"/>
+			<point x="382" y="564" type="curve"/>
+			<point name="hintSet0003" x="69" y="564" type="line"/>
+			<point x="69" y="417" type="line"/>
+			<point x="352" y="417" type="line"/>
+			<point x="417" y="417"/>
+			<point x="442" y="404"/>
+			<point x="442" y="355" type="curve"/>
+			<point x="442" y="279"/>
+			<point x="391" y="204"/>
+			<point x="281" y="138" type="curve"/>
+		</contour>
+		<contour>
+			<point name="hintSet0008" x="98" y="-200" type="line"/>
+			<point x="224" y="-200" type="line"/>
+			<point x="224" y="320" type="line"/>
+			<point x="118" y="320" type="line"/>
+			<point x="106" y="279"/>
+			<point x="98" y="236"/>
+			<point x="98" y="180" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="277" y="541"/>
+	<anchor name="belowLeftHE" x="258" y="-30"/>
+	<anchor name="centerHE" x="272" y="272"/>
+	<anchor name="aboveLeftHE" x="0" y="541"/>
+	<anchor name="belowLeftHECXT" x="339" y="-30"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 417 147</string>
+							<string>vstem 98 126</string>
+							<string>vstem 442 144</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 417 147</string>
+							<string>vstem 69 155</string>
+							<string>vstem 442 144</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0008</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 417 147</string>
+							<string>vstem 98 126</string>
+							<string>vstem 442 144</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>da460401004bdb9a1d18c279a3931fb980a87956d0013136e7ce171a7613c61029ae3056919004bab0c901c274716adb0a63fd5b46b58de5d289dcf18347c80c</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

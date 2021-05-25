@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heTav" format="2">
+	<unicode hex="05EA"/>
+	<advance width="714"/>
+	<outline>
+		<contour>
+			<point x="54" y="0" type="line"/>
+			<point x="282" y="0" type="line"/>
+			<point x="265" y="130"/>
+			<point x="250" y="240"/>
+			<point x="250" y="332" type="curve" smooth="yes"/>
+			<point x="250" y="412"/>
+			<point x="266" y="483"/>
+			<point x="290" y="518" type="curve"/>
+			<point x="190" y="518" type="line"/>
+			<point x="167" y="483"/>
+			<point x="150" y="414"/>
+			<point x="150" y="334" type="curve" smooth="yes"/>
+			<point x="150" y="273"/>
+			<point x="159" y="199"/>
+			<point x="172" y="110" type="curve"/>
+			<point x="54" y="110" type="line"/>
+		</contour>
+		<contour>
+			<point x="530" y="0" type="line"/>
+			<point x="630" y="0" type="line"/>
+			<point x="630" y="351" type="line" smooth="yes"/>
+			<point x="630" y="502"/>
+			<point x="552" y="559"/>
+			<point x="436" y="559" type="curve" smooth="yes"/>
+			<point x="93" y="559" type="line"/>
+			<point x="93" y="444" type="line"/>
+			<point x="390" y="444" type="line" smooth="yes"/>
+			<point x="476" y="444"/>
+			<point x="530" y="411"/>
+			<point x="530" y="300" type="curve" smooth="yes"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="303" y="554"/>
+	<anchor name="belowPrimaryHE" x="316" y="-30"/>
+	<anchor name="centerHE" x="326" y="216"/>
+	<anchor name="aboveLeftHE" x="-6" y="554"/>
+</glyph>

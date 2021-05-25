@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pnAlf" format="2">
+	<advance width="451"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="201" y="0" type="line"/>
+			<point x="250" y="0" type="line"/>
+			<point x="457" y="548" type="line"/>
+			<point x="408" y="548" type="line"/>
+			<point x="351" y="391" type="line"/>
+			<point x="99" y="391" type="line"/>
+			<point x="41" y="548" type="line"/>
+			<point x="-6" y="548" type="line"/>
+		</contour>
+		<contour>
+			<point x="223" y="44" type="line"/>
+			<point x="203" y="104"/>
+			<point x="186" y="154"/>
+			<point x="164" y="214" type="curve"/>
+			<point x="112" y="354" type="line"/>
+			<point x="337" y="354" type="line"/>
+			<point x="286" y="214" type="line"/>
+			<point x="265" y="154"/>
+			<point x="247" y="103"/>
+			<point x="227" y="44" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 44</string>
+							<string>hstem 354 37</string>
+							<string>vstem -6 463</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w451l2010l2500l457548l408548l351391l99391l41548l-6548l22344203104186154c164214l112354l337354l286214265154247103c22744</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>
