@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="bulletoperator" format="2">
 	<unicode hex="2219"/>
-	<advance width="480"/>
+	<advance width="472"/>
 	<outline>
-		<component base="period" xOffset="130" yOffset="296"/>
+		<component base="period" xOffset="132" yOffset="296"/>
 	</outline>
 	<lib>
 		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
 			<key>public.markColor</key>
-			<string>0.0595,0.5019,0.9985,1</string>
+			<string>0,0.5,1,1</string>
 		</dict>
 	</lib>
 </glyph>
