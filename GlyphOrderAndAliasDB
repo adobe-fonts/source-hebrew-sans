@@ -27,9 +27,9 @@ uni05E7	heQof
 uni05E8	heResh
 uni05E9	heShin
 uni05EA	heTav
-uni05F0	heVavdbl
+uni05F0	heVavVav
 uni05F1	heVavYod
-uni05F2	heYoddbl
+uni05F2	heYodYod
 uni05D0.j	heAlefWide	uniFB21
 uni05D3.j	heDaletWide	uniFB22
 uni05D4.j	heHeWide	uniFB23
@@ -71,8 +71,9 @@ u05D105BF	heBetRafe	uniFB4C
 u05DB05BF	heKafRafe	uniFB4D
 u05E405BF	hePeRafe	uniFB4E
 u05D905B4	heYodHiriq	uniFB1D
-u05F205B7	heYodDblYidPatah	uniFB1F
+u05F205B7	heYodYodPatah	uniFB1F
 u05D005DC	heAlefLamed	uniFB4F
+uni0026	gampersand
 uni05B0	heSheva
 uni05B1	heHatafSegol
 uni05B2	heHatafPatah
@@ -215,13 +216,44 @@ u10912	pnQof
 u10913	pnRosh
 u10914	pnShin
 u10915	pnTau
+u1091F	pnword
 u10916	pn1
+u1091A	pn2
+u1091B	pn3
 u10917	pn10
 u10918	pn20
 u10919	pn100
-u1091A	pn2
-u1091B	pn3
-ampersand	ampersand.S
+u10380	ugAlpa
+u10381	ugBeta
+u10382	ugGamla
+u10383	ugKha
+u10384	ugDelta
+u10385	ugHo
+u10386	ugWo
+u10387	ugZeta
+u10388	ugHota
+u10389	ugTet
+u1038A	ugYod
+u1038B	ugKaf
+u1038C	ugShin
+u1038D	ugLamda
+u1038E	ugMem
+u1038F	ugDhal
+u10390	ugNun
+u10391	ugZu
+u10392	ugSamka
+u10393	ugAin
+u10394	ugPu
+u10395	ugSade
+u10396	ugQopa
+u10397	ugRasha
+u10398	ugThanna
+u10399	ugGhain
+u1039A	ugTo
+u1039B	ugI
+u1039C	ugU
+u1039D	ugSsu
+u1039F	ugword
 zero	zero.S
 one	one.S
 two	two.S
@@ -304,6 +336,7 @@ parenleft.N	parenleft.Numr
 parenright.N	parenright.Numr
 period.N	period.Numr
 comma.N	comma.Numr
+ampersand	ampersand.S
 exclam	exclam.S
 exclamdown	exclamdown.S
 question	question.S
@@ -319,7 +352,7 @@ guillemotright	guillemotright.S
 hyphen	hyphen.S	uni002D,uni00AD,uni2010,uni2011
 endash	endash.S
 emdash	emdash.S
-periodcentered	periodcentered.S	uni00B7, u1091F
+periodcentered	periodcentered.S
 bullet	bullet.S
 section	section.S
 paragraph	paragraph.S
@@ -330,9 +363,25 @@ uni20AA	newsheqel.S
 dollar	dollar.S
 sterling	sterling.S
 yen	yen.S
+yen.CN	yuan.S
 Euro	Euro.S
 cent	cent.S
-uni0192	florin.S
+colonmonetary	colonmonetary.S
+lira	lira.S
+uni20A6	naira.S
+peseta	peseta.S
+uni20A9	won.S
+dong	dong.S
+uni20B1	peso.S
+uni20B2	guarani.S
+uni20B4	hryvnia.S
+uni20B5	cedi.S
+uni20B9	rupeeindian.S
+uni20BA	liraturkish.S
+uni20AE	tugrik.S
+uni20B8	tenge.S
+uni20BD	ruble.S
+franc	franc.S
 fraction	fraction.S	uni2044, uni2215
 onehalf	onehalf.S
 onequarter	onequarter.S
@@ -405,6 +454,7 @@ Amacron	Amacron
 uni1EA0	Adotbelow
 uni1E06	Blinebelow
 Ccaron	Ccaron
+Dcaron	Dcaron
 uni1E0C	Ddotbelow
 uni1E0E	Dlinebelow
 Ebreve	Ebreve
@@ -418,6 +468,7 @@ Hbar	Hbar
 uni1E24	Hdotbelow
 uni1E2A	Hbrevebelow
 Imacron	Imacron
+uni01E8	Kcaron
 uni1E32	Kdotbelow
 uni1E34	Klinebelow
 Obreve	Obreve
@@ -425,6 +476,7 @@ Omacron	Omacron
 uni1ECC	Odotbelow
 Sacute	Sacute
 uni1E62	Sdotbelow
+Tcaron	Tcaron
 uni1E6C	Tdotbelow
 uni1E6E	Tlinebelow
 Umacron	Umacron
@@ -500,6 +552,7 @@ amacron	amacron
 uni1EA1	adotbelow
 uni1E07	blinebelow
 ccaron	ccaron
+dcaron	dcaron
 uni1E0D	ddotbelow
 uni1E0F	dlinebelow
 ebreve	ebreve
@@ -514,6 +567,7 @@ uni1E25	hdotbelow
 uni1E2B	hbrevebelow
 uni1E96	hlinebelow
 imacron	imacron
+uni01E9	kcaron
 uni1E33	kdotbelow
 uni1E35	klinebelow
 obreve	obreve
@@ -521,6 +575,7 @@ omacron	omacron
 uni1ECD	odotbelow
 sacute	sacute
 uni1E63	sdotbelow
+tcaron	tcaron
 uni1E6D	tdotbelow
 uni1E6F	tlinebelow
 umacron	umacron
@@ -529,16 +584,19 @@ uni1E93	zdotbelow
 uni1E95	zlinebelow
 uni0250	aturned
 uni0251	alphalatin
-uni0254	oopen
-uni0259	schwa
+uniAB53	chilatin
+uni0259	schwa	uni0258, uni01DD
 uni025B	eopen
 uni0261	gscript
 uni0263	gammalatin
 uni026A	ismall
 uni026B	lmiddletilde
+uni0254	oopen
+uni027E	rfishhook
 uni0280	rsmall
 uni0281	rsmallturned
 uni0283	esh
+theta	theta
 uni028A	upsilonlatin
 uni028E	yturned
 uni0292	ezh
@@ -547,8 +605,6 @@ uni0295	glottalstopreversed
 uni02A4	dezh
 uni02A6	ts
 uni02A7	tesh
-theta	theta
-chi	chi
 ordfeminine	a.sups	uni00AA, uni1D43
 uni1D49	e.sups
 uni02B2	j.sups
@@ -560,6 +616,7 @@ uni02BC	apostrophemod
 uni02BE	ringhalfrightmod
 uni02BF	ringhalfleftmod
 uni02C8	verticallinemod
+uni02CC	verticallinelowmod
 uni02D0	colontriangularmod
 uni02E4	glottalstopreversed.sups
 f_i	fi	uniFB01
@@ -696,9 +753,25 @@ uni20AA.l	newsheqel
 dollar.l	dollar
 sterling.l	sterling
 yen.l	yen
+yen.CN.l	yuan
 Euro.l	Euro
 cent.l	cent
-uni0192.l	florin
+colonmonetary.l	colonmonetary
+lira.l	lira
+uni20A6.l	naira
+peseta.l	peseta
+uni20A9.l	won
+dong.l	dong
+uni20B1.l	peso
+uni20B2.l	guarani
+uni20B4.l	hryvnia
+uni20B5.l	cedi
+uni20B9.l	rupeeindian
+uni20BA.l	liraturkish
+uni20AE.l	tugrik
+uni20B8.l	tenge
+uni20BD.l	ruble
+franc.l	franc
 degree	degree
 fraction.l	fraction
 onehalf.l	onehalf
@@ -785,13 +858,13 @@ uni0331	macronbelowcmb
 uni0361	breveinverteddoublecmb
 uni200C	ZWNJ
 uni200D	ZWJ
-uni200E	lefttorightmark
-uni200F	righttoleftmark
-uni202A	lefttorightembed
-uni202B	righttoleftembed
-uni202C	popdirectionformat
-uni202D	lefttorightoverride
-uni202E	righttoleftoverride
+uni200E	LTR
+uni200F	RTL
+uni202A	LTRE
+uni202B	RTLE
+uni202C	PopDF
+uni202D	LTRO
+uni202E	RTLO
 uni25CC	circledotted
 gravecomb.c	gravecmb.cap
 acutecomb.c	acutecmb.cap
@@ -807,3 +880,4 @@ uni0307.c	dotaccentcmb.cap
 uni0327.c	cedillacmb.cap
 uni0328	ogonekcmb
 uni0334	tildeoverlaycmb
+space.frac	space.frac

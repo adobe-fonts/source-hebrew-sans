@@ -102,12 +102,20 @@
 		<string>J_.glif</string>
 		<key>K</key>
 		<string>K_.glif</string>
+		<key>Kcaron</key>
+		<string>K_caron.glif</string>
 		<key>Kdotbelow</key>
 		<string>K_dotbelow.glif</string>
 		<key>Klinebelow</key>
 		<string>K_linebelow.glif</string>
 		<key>L</key>
 		<string>L_.glif</string>
+		<key>LTR</key>
+		<string>L_T_R_.glif</string>
+		<key>LTRE</key>
+		<string>L_T_R_E_.glif</string>
+		<key>LTRO</key>
+		<string>L_T_R_O_.glif</string>
 		<key>Lslash</key>
 		<string>L_slash.glif</string>
 		<key>M</key>
@@ -142,10 +150,18 @@
 		<string>O_tilde.glif</string>
 		<key>P</key>
 		<string>P_.glif</string>
+		<key>PopDF</key>
+		<string>P_opD_F_.glif</string>
 		<key>Q</key>
 		<string>Q_.glif</string>
 		<key>R</key>
 		<string>R_.glif</string>
+		<key>RTL</key>
+		<string>R_T_L_.glif</string>
+		<key>RTLE</key>
+		<string>R_T_L_E_.glif</string>
+		<key>RTLO</key>
+		<string>R_T_L_O_.glif</string>
 		<key>S</key>
 		<string>S_.glif</string>
 		<key>Sacute</key>
@@ -228,8 +244,12 @@
 		<string>agrave.glif</string>
 		<key>ai1</key>
 		<string>ai1.glif</string>
+		<key>ai10</key>
+		<string>ai10.glif</string>
 		<key>ai2</key>
 		<string>ai2.glif</string>
+		<key>ai20</key>
+		<string>ai20.glif</string>
 		<key>ai3</key>
 		<string>ai3.glif</string>
 		<key>aiAleph</key>
@@ -266,6 +286,8 @@
 		<string>aiS_amekh.glif</string>
 		<key>aiShin</key>
 		<string>aiS_hin.glif</string>
+		<key>aiShin.copy_1</key>
+		<string>aiS_hin.copy_1.glif</string>
 		<key>aiTaw</key>
 		<string>aiT_aw.glif</string>
 		<key>aiTeth</key>
@@ -322,6 +344,8 @@
 		<string>asterisk.glif</string>
 		<key>at</key>
 		<string>at.glif</string>
+		<key>at.S</key>
+		<string>at.S_.glif</string>
 		<key>atilde</key>
 		<string>atilde.glif</string>
 		<key>aturned</key>
@@ -372,6 +396,10 @@
 		<string>ccaron.glif</string>
 		<key>ccedilla</key>
 		<string>ccedilla.glif</string>
+		<key>cedi</key>
+		<string>cedi.glif</string>
+		<key>cedi.S</key>
+		<string>cedi.S_.glif</string>
 		<key>cedilla</key>
 		<string>cedilla.glif</string>
 		<key>cedillacmb</key>
@@ -382,8 +410,8 @@
 		<string>cent.glif</string>
 		<key>cent.S</key>
 		<string>cent.S_.glif</string>
-		<key>chi</key>
-		<string>chi.glif</string>
+		<key>chilatin</key>
+		<string>chilatin.glif</string>
 		<key>circledotted</key>
 		<string>circledotted.glif</string>
 		<key>circumflex</key>
@@ -394,12 +422,14 @@
 		<string>circumflexcmb.cap.glif</string>
 		<key>colon</key>
 		<string>colon.glif</string>
+		<key>colonmonetary</key>
+		<string>colonmonetary.glif</string>
+		<key>colonmonetary.S</key>
+		<string>colonmonetary.S_.glif</string>
 		<key>colontriangularmod</key>
 		<string>colontriangularmod.glif</string>
 		<key>comma</key>
 		<string>comma.glif</string>
-		<key>comma.Dnom</key>
-		<string>comma.D_nom.glif</string>
 		<key>comma.Numr</key>
 		<string>comma.N_umr.glif</string>
 		<key>comma.Subs</key>
@@ -448,6 +478,10 @@
 		<string>dollar.glif</string>
 		<key>dollar.S</key>
 		<string>dollar.S_.glif</string>
+		<key>dong</key>
+		<string>dong.glif</string>
+		<key>dong.S</key>
+		<string>dong.S_.glif</string>
 		<key>dotaccent</key>
 		<string>dotaccent.glif</string>
 		<key>dotaccentcmb</key>
@@ -482,6 +516,8 @@
 		<string>eight.D_nom.glif</string>
 		<key>eight.Numr</key>
 		<string>eight.N_umr.glif</string>
+		<key>eight.P</key>
+		<string>eight.P_.glif</string>
 		<key>eight.S</key>
 		<string>eight.S_.glif</string>
 		<key>eight.Subs</key>
@@ -538,6 +574,8 @@
 		<string>exclam.S_.glif</string>
 		<key>exclamdown</key>
 		<string>exclamdown.glif</string>
+		<key>exclamdown.S</key>
+		<string>exclamdown.S_.glif</string>
 		<key>ezh</key>
 		<string>ezh.glif</string>
 		<key>f</key>
@@ -550,6 +588,8 @@
 		<string>five.D_nom.glif</string>
 		<key>five.Numr</key>
 		<string>five.N_umr.glif</string>
+		<key>five.P</key>
+		<string>five.P_.glif</string>
 		<key>five.S</key>
 		<string>five.S_.glif</string>
 		<key>five.Subs</key>
@@ -568,14 +608,14 @@
 		<string>five.sups.glif</string>
 		<key>fl</key>
 		<string>fl.glif</string>
-		<key>florin</key>
-		<string>florin.glif</string>
 		<key>four</key>
 		<string>four.glif</string>
 		<key>four.Dnom</key>
 		<string>four.D_nom.glif</string>
 		<key>four.Numr</key>
 		<string>four.N_umr.glif</string>
+		<key>four.P</key>
+		<string>four.P_.glif</string>
 		<key>four.S</key>
 		<string>four.S_.glif</string>
 		<key>four.Subs</key>
@@ -596,10 +636,16 @@
 		<string>fraction.glif</string>
 		<key>fraction.S</key>
 		<string>fraction.S_.glif</string>
+		<key>franc</key>
+		<string>franc.glif</string>
+		<key>franc.S</key>
+		<string>franc.S_.glif</string>
 		<key>g</key>
 		<string>g.glif</string>
 		<key>gammalatin</key>
 		<string>gammalatin.glif</string>
+		<key>gampersand</key>
+		<string>gampersand.glif</string>
 		<key>gcaron</key>
 		<string>gcaron.glif</string>
 		<key>gdotaccent</key>
@@ -626,6 +672,10 @@
 		<string>greaterequal.glif</string>
 		<key>gscript</key>
 		<string>gscript.glif</string>
+		<key>guarani</key>
+		<string>guarani.glif</string>
+		<key>guarani.S</key>
+		<string>guarani.S_.glif</string>
 		<key>guillemotleft</key>
 		<string>guillemotleft.glif</string>
 		<key>guillemotleft.S</key>
@@ -840,20 +890,20 @@
 		<string>heV_avD_agesh.glif</string>
 		<key>heVavHolam</key>
 		<string>heV_avH_olam.glif</string>
+		<key>heVavVav</key>
+		<string>heV_avV_av.glif</string>
 		<key>heVavYod</key>
 		<string>heV_avY_od.glif</string>
-		<key>heVavdbl</key>
-		<string>heV_avdbl.glif</string>
 		<key>heYod</key>
 		<string>heY_od.glif</string>
 		<key>heYodDagesh</key>
 		<string>heY_odD_agesh.glif</string>
-		<key>heYodDblYidPatah</key>
-		<string>heY_odD_blY_idP_atah.glif</string>
 		<key>heYodHiriq</key>
 		<string>heY_odH_iriq.glif</string>
-		<key>heYoddbl</key>
-		<string>heY_oddbl.glif</string>
+		<key>heYodYod</key>
+		<string>heY_odY_od.glif</string>
+		<key>heYodYodPatah</key>
+		<string>heY_odY_odP_atah.glif</string>
 		<key>heZayin</key>
 		<string>heZ_ayin.glif</string>
 		<key>heZayinDagesh</key>
@@ -902,6 +952,10 @@
 		<string>hrY_odh.glif</string>
 		<key>hrZayn</key>
 		<string>hrZ_ayn.glif</string>
+		<key>hryvnia</key>
+		<string>hryvnia.glif</string>
+		<key>hryvnia.S</key>
+		<string>hryvnia.S_.glif</string>
 		<key>hungarumlaut</key>
 		<string>hungarumlaut.glif</string>
 		<key>hungarumlautcmb</key>
@@ -936,22 +990,26 @@
 		<string>j.sups.glif</string>
 		<key>k</key>
 		<string>k.glif</string>
+		<key>kcaron</key>
+		<string>kcaron.glif</string>
 		<key>kdotbelow</key>
 		<string>kdotbelow.glif</string>
 		<key>klinebelow</key>
 		<string>klinebelow.glif</string>
 		<key>l</key>
 		<string>l.glif</string>
-		<key>lefttorightembed</key>
-		<string>lefttorightembed.glif</string>
-		<key>lefttorightmark</key>
-		<string>lefttorightmark.glif</string>
-		<key>lefttorightoverride</key>
-		<string>lefttorightoverride.glif</string>
 		<key>less</key>
 		<string>less.glif</string>
 		<key>lessequal</key>
 		<string>lessequal.glif</string>
+		<key>lira</key>
+		<string>lira.glif</string>
+		<key>lira.S</key>
+		<string>lira.S_.glif</string>
+		<key>liraturkish</key>
+		<string>liraturkish.glif</string>
+		<key>liraturkish.S</key>
+		<string>liraturkish.S_.glif</string>
 		<key>litre</key>
 		<string>litre.glif</string>
 		<key>lmiddletilde</key>
@@ -988,6 +1046,10 @@
 		<string>multiply.glif</string>
 		<key>n</key>
 		<string>n.glif</string>
+		<key>naira</key>
+		<string>naira.glif</string>
+		<key>naira.S</key>
+		<string>naira.S_.glif</string>
 		<key>newsheqel</key>
 		<string>newsheqel.glif</string>
 		<key>newsheqel.S</key>
@@ -998,6 +1060,8 @@
 		<string>nine.D_nom.glif</string>
 		<key>nine.Numr</key>
 		<string>nine.N_umr.glif</string>
+		<key>nine.P</key>
+		<string>nine.P_.glif</string>
 		<key>nine.S</key>
 		<string>nine.S_.glif</string>
 		<key>nine.Subs</key>
@@ -1052,6 +1116,8 @@
 		<string>one.D_nom.glif</string>
 		<key>one.Numr</key>
 		<string>one.N_umr.glif</string>
+		<key>one.P</key>
+		<string>one.P_.glif</string>
 		<key>one.S</key>
 		<string>one.S_.glif</string>
 		<key>one.Subs</key>
@@ -1070,8 +1136,12 @@
 		<string>one.sups.glif</string>
 		<key>onehalf</key>
 		<string>onehalf.glif</string>
+		<key>onehalf.S</key>
+		<string>onehalf.S_.glif</string>
 		<key>onequarter</key>
 		<string>onequarter.glif</string>
+		<key>onequarter.S</key>
+		<string>onequarter.S_.glif</string>
 		<key>oopen</key>
 		<string>oopen.glif</string>
 		<key>oslash</key>
@@ -1128,8 +1198,6 @@
 		<string>percent.S_.glif</string>
 		<key>period</key>
 		<string>period.glif</string>
-		<key>period.Dnom</key>
-		<string>period.D_nom.glif</string>
 		<key>period.Numr</key>
 		<string>period.N_umr.glif</string>
 		<key>period.Subs</key>
@@ -1152,6 +1220,14 @@
 		<string>perthousand.glif</string>
 		<key>perthousand.S</key>
 		<string>perthousand.S_.glif</string>
+		<key>peseta</key>
+		<string>peseta.glif</string>
+		<key>peseta.S</key>
+		<string>peseta.S_.glif</string>
+		<key>peso</key>
+		<string>peso.glif</string>
+		<key>peso.S</key>
+		<string>peso.S_.glif</string>
 		<key>pi</key>
 		<string>pi.glif</string>
 		<key>plus</key>
@@ -1212,6 +1288,18 @@
 		<string>pmY_odh.glif</string>
 		<key>pmZayin</key>
 		<string>pmZ_ayin.glif</string>
+		<key>pn1</key>
+		<string>pn1.glif</string>
+		<key>pn10</key>
+		<string>pn10.glif</string>
+		<key>pn100</key>
+		<string>pn100.glif</string>
+		<key>pn2</key>
+		<string>pn2.glif</string>
+		<key>pn20</key>
+		<string>pn20.glif</string>
+		<key>pn3</key>
+		<string>pn3.glif</string>
 		<key>pnAin</key>
 		<string>pnA_in.glif</string>
 		<key>pnAlf</key>
@@ -1256,10 +1344,8 @@
 		<string>pnY_od.glif</string>
 		<key>pnZai</key>
 		<string>pnZ_ai.glif</string>
-		<key>pnhyphen</key>
-		<string>pnhyphen.glif</string>
-		<key>popdirectionformat</key>
-		<string>popdirectionformat.glif</string>
+		<key>pnword</key>
+		<string>pnword.glif</string>
 		<key>primemod</key>
 		<string>primemod.glif</string>
 		<key>product</key>
@@ -1272,6 +1358,8 @@
 		<string>question.S_.glif</string>
 		<key>questiondown</key>
 		<string>questiondown.glif</string>
+		<key>questiondown.S</key>
+		<string>questiondown.S_.glif</string>
 		<key>quotedbl</key>
 		<string>quotedbl.glif</string>
 		<key>quotedblbase</key>
@@ -1302,12 +1390,6 @@
 		<string>radical.glif</string>
 		<key>registered</key>
 		<string>registered.glif</string>
-		<key>righttoleftembed</key>
-		<string>righttoleftembed.glif</string>
-		<key>righttoleftmark</key>
-		<string>righttoleftmark.glif</string>
-		<key>righttoleftoverride</key>
-		<string>righttoleftoverride.glif</string>
 		<key>ring</key>
 		<string>ring.glif</string>
 		<key>ringcmb</key>
@@ -1322,6 +1404,14 @@
 		<string>rsmall.glif</string>
 		<key>rsmallturned</key>
 		<string>rsmallturned.glif</string>
+		<key>ruble</key>
+		<string>ruble.glif</string>
+		<key>ruble.S</key>
+		<string>ruble.S_.glif</string>
+		<key>rupeeindian</key>
+		<string>rupeeindian.glif</string>
+		<key>rupeeindian.S</key>
+		<string>rupeeindian.S_.glif</string>
 		<key>s</key>
 		<string>s.glif</string>
 		<key>sacute</key>
@@ -1344,6 +1434,8 @@
 		<string>seven.D_nom.glif</string>
 		<key>seven.Numr</key>
 		<string>seven.N_umr.glif</string>
+		<key>seven.P</key>
+		<string>seven.P_.glif</string>
 		<key>seven.S</key>
 		<string>seven.S_.glif</string>
 		<key>seven.Subs</key>
@@ -1366,6 +1458,8 @@
 		<string>six.D_nom.glif</string>
 		<key>six.Numr</key>
 		<string>six.N_umr.glif</string>
+		<key>six.P</key>
+		<string>six.P_.glif</string>
 		<key>six.S</key>
 		<string>six.S_.glif</string>
 		<key>six.Subs</key>
@@ -1386,6 +1480,8 @@
 		<string>slash.glif</string>
 		<key>space</key>
 		<string>space.glif</string>
+		<key>space.frac</key>
+		<string>space.frac.glif</string>
 		<key>sterling</key>
 		<string>sterling.glif</string>
 		<key>sterling.S</key>
@@ -1396,6 +1492,10 @@
 		<string>t.glif</string>
 		<key>tdotbelow</key>
 		<string>tdotbelow.glif</string>
+		<key>tenge</key>
+		<string>tenge.glif</string>
+		<key>tenge.S</key>
+		<string>tenge.S_.glif</string>
 		<key>tesh</key>
 		<string>tesh.glif</string>
 		<key>theta</key>
@@ -1408,6 +1508,8 @@
 		<string>three.D_nom.glif</string>
 		<key>three.Numr</key>
 		<string>three.N_umr.glif</string>
+		<key>three.P</key>
+		<string>three.P_.glif</string>
 		<key>three.S</key>
 		<string>three.S_.glif</string>
 		<key>three.Subs</key>
@@ -1426,6 +1528,8 @@
 		<string>three.sups.glif</string>
 		<key>threequarters</key>
 		<string>threequarters.glif</string>
+		<key>threequarters.S</key>
+		<string>threequarters.S_.glif</string>
 		<key>tilde</key>
 		<string>tilde.glif</string>
 		<key>tildecmb</key>
@@ -1440,12 +1544,18 @@
 		<string>trademark.glif</string>
 		<key>ts</key>
 		<string>ts.glif</string>
+		<key>tugrik</key>
+		<string>tugrik.glif</string>
+		<key>tugrik.S</key>
+		<string>tugrik.S_.glif</string>
 		<key>two</key>
 		<string>two.glif</string>
 		<key>two.Dnom</key>
 		<string>two.D_nom.glif</string>
 		<key>two.Numr</key>
 		<string>two.N_umr.glif</string>
+		<key>two.P</key>
+		<string>two.P_.glif</string>
 		<key>two.S</key>
 		<string>two.S_.glif</string>
 		<key>two.Subs</key>
@@ -1470,8 +1580,70 @@
 		<string>ucircumflex.glif</string>
 		<key>udieresis</key>
 		<string>udieresis.glif</string>
+		<key>ugAin</key>
+		<string>ugA_in.glif</string>
+		<key>ugAlpa</key>
+		<string>ugA_lpa.glif</string>
+		<key>ugBeta</key>
+		<string>ugB_eta.glif</string>
+		<key>ugDelta</key>
+		<string>ugD_elta.glif</string>
+		<key>ugDhal</key>
+		<string>ugD_hal.glif</string>
+		<key>ugGamla</key>
+		<string>ugG_amla.glif</string>
+		<key>ugGhain</key>
+		<string>ugG_hain.glif</string>
+		<key>ugHo</key>
+		<string>ugH_o.glif</string>
+		<key>ugHota</key>
+		<string>ugH_ota.glif</string>
+		<key>ugI</key>
+		<string>ugI_.glif</string>
+		<key>ugKaf</key>
+		<string>ugK_af.glif</string>
+		<key>ugKha</key>
+		<string>ugK_ha.glif</string>
+		<key>ugLamda</key>
+		<string>ugL_amda.glif</string>
+		<key>ugMem</key>
+		<string>ugM_em.glif</string>
+		<key>ugNun</key>
+		<string>ugN_un.glif</string>
+		<key>ugPu</key>
+		<string>ugP_u.glif</string>
+		<key>ugQopa</key>
+		<string>ugQ_opa.glif</string>
+		<key>ugRasha</key>
+		<string>ugR_asha.glif</string>
+		<key>ugSade</key>
+		<string>ugS_ade.glif</string>
+		<key>ugSamka</key>
+		<string>ugS_amka.glif</string>
+		<key>ugShin</key>
+		<string>ugS_hin.glif</string>
+		<key>ugSsu</key>
+		<string>ugS_su.glif</string>
+		<key>ugTet</key>
+		<string>ugT_et.glif</string>
+		<key>ugThanna</key>
+		<string>ugT_hanna.glif</string>
+		<key>ugTo</key>
+		<string>ugT_o.glif</string>
+		<key>ugU</key>
+		<string>ugU_.glif</string>
+		<key>ugWo</key>
+		<string>ugW_o.glif</string>
+		<key>ugYod</key>
+		<string>ugY_od.glif</string>
+		<key>ugZeta</key>
+		<string>ugZ_eta.glif</string>
+		<key>ugZu</key>
+		<string>ugZ_u.glif</string>
 		<key>ugrave</key>
 		<string>ugrave.glif</string>
+		<key>ugword</key>
+		<string>ugword.glif</string>
 		<key>umacron</key>
 		<string>umacron.glif</string>
 		<key>underscore</key>
@@ -1486,6 +1658,10 @@
 		<string>verticallinemod.glif</string>
 		<key>w</key>
 		<string>w.glif</string>
+		<key>won</key>
+		<string>won.glif</string>
+		<key>won.S</key>
+		<string>won.S_.glif</string>
 		<key>x</key>
 		<string>x.glif</string>
 		<key>y</key>
@@ -1500,6 +1676,10 @@
 		<string>yen.S_.glif</string>
 		<key>yturned</key>
 		<string>yturned.glif</string>
+		<key>yuan</key>
+		<string>yuan.glif</string>
+		<key>yuan.S</key>
+		<string>yuan.S_.glif</string>
 		<key>z</key>
 		<string>z.glif</string>
 		<key>zcaron</key>
@@ -1510,12 +1690,18 @@
 		<string>zero.glif</string>
 		<key>zero.0</key>
 		<string>zero.0.glif</string>
+		<key>zero.0P</key>
+		<string>zero.0P_.glif</string>
+		<key>zero.0S</key>
+		<string>zero.0S_.glif</string>
 		<key>zero.0p</key>
 		<string>zero.0p.glif</string>
 		<key>zero.Dnom</key>
 		<string>zero.D_nom.glif</string>
 		<key>zero.Numr</key>
 		<string>zero.N_umr.glif</string>
+		<key>zero.P</key>
+		<string>zero.P_.glif</string>
 		<key>zero.S</key>
 		<string>zero.S_.glif</string>
 		<key>zero.Subs</key>
