@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heZayin" format="2">
 	<unicode hex="05D6"/>
-	<advance width="272"/>
+	<advance width="262"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="4" y="518" type="line"/>
-			<point x="110" y="518" type="line"/>
-			<point x="102" y="489"/>
-			<point x="98" y="463"/>
-			<point x="98" y="426" type="curve"/>
-			<point x="98" y="360"/>
-			<point x="120" y="176"/>
+			<point name="hintRef0000" x="4" y="498" type="line"/>
+			<point x="110" y="498" type="line"/>
+			<point x="102" y="469"/>
+			<point x="98" y="443"/>
+			<point x="98" y="406" type="curve"/>
+			<point x="98" y="343"/>
+			<point x="121" y="168"/>
 			<point x="142" y="0" type="curve"/>
 			<point x="172" y="0" type="line"/>
-			<point x="148" y="184"/>
-			<point x="128" y="364"/>
-			<point x="128" y="426" type="curve"/>
-			<point x="128" y="457"/>
-			<point x="128" y="487"/>
-			<point x="134" y="518" type="curve"/>
-			<point x="228" y="518" type="line"/>
-			<point x="228" y="546" type="line"/>
-			<point x="4" y="546" type="line"/>
+			<point x="149" y="176"/>
+			<point x="128" y="347"/>
+			<point x="128" y="406" type="curve"/>
+			<point x="128" y="437"/>
+			<point x="128" y="467"/>
+			<point x="134" y="498" type="curve"/>
+			<point x="228" y="498" type="line"/>
+			<point x="228" y="526" type="line"/>
+			<point x="4" y="526" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -32,16 +32,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 518 28</string>
+							<string>hstem 498 28</string>
 							<string>vstem 98 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w272l4518l11051810248998463c9842698360120176c1420l1720148184128364c128426128457128487c134518l228518l228546l4546</string>
+				<string>w262l4498l11049810246998443c9840698343121168c1420l1720149176128347c128406128437128467c134498l228498l228526l4526</string>
 			</dict>
 		</dict>
 	</lib>

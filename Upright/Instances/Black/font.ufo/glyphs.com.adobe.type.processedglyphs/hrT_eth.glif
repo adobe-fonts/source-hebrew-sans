@@ -4,17 +4,17 @@
 	<advance width="620"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="324" y="-12" type="curve"/>
+			<point name="hintRef0000" x="324" y="-12" type="curve"/>
 			<point x="448" y="-12"/>
 			<point x="558" y="68"/>
 			<point x="558" y="204" type="curve"/>
 			<point x="558" y="302"/>
 			<point x="504" y="368"/>
 			<point x="380" y="368" type="curve"/>
-			<point x="328" y="368" type="line"/>
+			<point name="hintRef0001" x="328" y="368" type="line"/>
 			<point x="328" y="216" type="line"/>
-			<point name="hintSet0005" x="356" y="216" type="line"/>
-			<point x="396" y="216"/>
+			<point x="356" y="216" type="line"/>
+			<point name="hintRef0002" x="396" y="216"/>
 			<point x="410" y="207"/>
 			<point x="410" y="188" type="curve"/>
 			<point x="410" y="172"/>
@@ -30,7 +30,7 @@
 			<point x="236" y="530"/>
 			<point x="122" y="374"/>
 			<point x="122" y="210" type="curve"/>
-			<point name="hintSet0012" x="122" y="86"/>
+			<point x="122" y="86"/>
 			<point x="178" y="-12"/>
 		</contour>
 	</outline>
@@ -42,18 +42,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -12 172</string>
-							<string>hstem 216 152</string>
-							<string>vstem 122 148</string>
-							<string>vstem 328 230</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0005</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 172</string>
@@ -64,13 +53,24 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0012</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 172</string>
 							<string>hstem 216 152</string>
 							<string>vstem 122 148</string>
 							<string>vstem 328 230</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 172</string>
+							<string>hstem 216 152</string>
+							<string>vstem 122 148</string>
+							<string>vstem 410 148</string>
 						</array>
 					</dict>
 				</array>

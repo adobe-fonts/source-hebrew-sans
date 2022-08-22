@@ -4,7 +4,7 @@
 	<advance width="674"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="120" y="0" type="line"/>
+			<point name="hintRef0000" x="120" y="0" type="line"/>
 			<point x="152" y="0" type="line"/>
 			<point x="152" y="338" type="line"/>
 			<point x="522" y="338" type="line"/>
@@ -14,13 +14,13 @@
 			<point x="648" y="496" type="line"/>
 			<point x="648" y="524" type="line"/>
 			<point x="554" y="524" type="line"/>
-			<point name="hintSet0010" x="554" y="660" type="line"/>
+			<point name="hintRef0001" x="554" y="660" type="line"/>
 			<point x="522" y="660" type="line"/>
-			<point name="hintSet0012" x="522" y="524" type="line"/>
+			<point name="hintRef0002" x="522" y="524" type="line"/>
 			<point x="152" y="524" type="line"/>
-			<point name="hintSet0014" x="152" y="660" type="line"/>
+			<point name="hintRef0003" x="152" y="660" type="line"/>
 			<point x="120" y="660" type="line"/>
-			<point name="hintSet0016" x="120" y="524" type="line"/>
+			<point name="hintRef0004" x="120" y="524" type="line"/>
 			<point x="22" y="520" type="line"/>
 			<point x="22" y="496" type="line"/>
 			<point x="120" y="496" type="line"/>
@@ -40,7 +40,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 21 -21</string>
@@ -52,7 +52,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0010</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 21 -21</string>
@@ -64,7 +64,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0012</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 21 -21</string>
@@ -76,7 +76,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0014</string>
+						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 21 -21</string>
@@ -88,7 +88,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0016</string>
+						<string>hintRef0004</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 21 -21</string>

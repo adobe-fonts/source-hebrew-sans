@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heNunFin" format="2">
 	<unicode hex="05DF"/>
-	<advance width="274"/>
+	<advance width="240"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="144" y="-202" type="line"/>
-			<point x="174" y="-202" type="line"/>
-			<point x="174" y="380" type="line"/>
-			<point x="174" y="512"/>
-			<point x="128" y="546"/>
-			<point x="28" y="546" type="curve"/>
-			<point x="4" y="546" type="line"/>
-			<point x="4" y="518" type="line"/>
-			<point x="20" y="518" type="line"/>
-			<point x="106" y="518"/>
-			<point x="144" y="496"/>
-			<point x="144" y="376" type="curve"/>
+			<point name="hintRef0000" x="110" y="-202" type="line"/>
+			<point x="140" y="-202" type="line"/>
+			<point x="140" y="400" type="line"/>
+			<point x="140" y="500"/>
+			<point x="108" y="526"/>
+			<point x="24" y="526" type="curve"/>
+			<point x="14" y="526" type="line"/>
+			<point x="14" y="498" type="line"/>
+			<point x="16" y="498" type="line"/>
+			<point x="88" y="498"/>
+			<point x="110" y="482"/>
+			<point x="110" y="396" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="110" y="590"/>
-	<anchor name="belowRightHE" x="90" y="-30"/>
-	<anchor name="aboveLeftHE" x="0" y="590"/>
+	<anchor name="aboveHE" x="106" y="590"/>
+	<anchor name="belowRightHE" x="86" y="-30"/>
+	<anchor name="aboveLeftHE" x="-4" y="590"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -29,16 +29,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 518 28</string>
-							<string>vstem 144 30</string>
+							<string>hstem -181 -21</string>
+							<string>hstem 498 28</string>
+							<string>vstem 110 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w274l144-202l174-202l174380174512128546c28546l4546l4518l20518106518144496c144376</string>
+				<string>w240l110-202l140-202l140400140500108526c24526l14526l14498l1649888498110482c110396</string>
 			</dict>
 		</dict>
 	</lib>

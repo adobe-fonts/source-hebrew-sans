@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="quotedblright" format="2">
-	<unicode hex="201D"/>
 	<advance width="360"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="76" y="477" type="line"/>
+			<point name="hintRef0000" x="76" y="477" type="line"/>
 			<point x="130" y="512"/>
 			<point x="162" y="562"/>
 			<point x="162" y="633" type="curve"/>
@@ -54,7 +53,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 623 77</string>

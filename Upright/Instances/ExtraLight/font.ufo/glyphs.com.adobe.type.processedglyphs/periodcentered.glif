@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="periodcentered" format="2">
-	<unicode hex="00B7"/>
 	<advance width="208"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="104" y="284" type="curve"/>
+			<point name="hintRef0000" x="104" y="284" type="curve"/>
 			<point x="122" y="284"/>
 			<point x="140" y="298"/>
 			<point x="140" y="322" type="curve"/>
@@ -26,7 +25,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 284 78</string>

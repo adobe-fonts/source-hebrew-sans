@@ -3,21 +3,21 @@
 	<unicode hex="05B9"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="633" type="curve"/>
-			<point x="21" y="633"/>
-			<point x="36" y="648"/>
-			<point x="36" y="672" type="curve"/>
-			<point x="36" y="694"/>
-			<point x="21" y="709"/>
-			<point x="0" y="709" type="curve"/>
-			<point x="-21" y="709"/>
-			<point x="-36" y="694"/>
-			<point x="-36" y="672" type="curve"/>
-			<point x="-36" y="648"/>
-			<point x="-21" y="633"/>
+			<point name="hintRef0000" x="0" y="631" type="curve"/>
+			<point x="21" y="631"/>
+			<point x="36" y="646"/>
+			<point x="36" y="670" type="curve"/>
+			<point x="36" y="692"/>
+			<point x="21" y="707"/>
+			<point x="0" y="707" type="curve"/>
+			<point x="-21" y="707"/>
+			<point x="-36" y="692"/>
+			<point x="-36" y="670" type="curve"/>
+			<point x="-36" y="646"/>
+			<point x="-21" y="631"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveLeftHE" x="0" y="590"/>
+	<anchor name="_aboveLeftHE" x="0" y="588"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -26,16 +26,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 633 76</string>
+							<string>hstem 631 76</string>
 							<string>vstem -36 72</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0c06332163336648c366723669421709c0709-21709-36694c-36672-36648-21633</string>
+				<string>w0c06312163136646c366703669221707c0707-21707-36692c-36670-36646-21631</string>
 			</dict>
 		</dict>
 	</lib>

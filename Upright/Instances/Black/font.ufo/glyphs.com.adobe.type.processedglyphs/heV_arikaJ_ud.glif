@@ -3,23 +3,23 @@
 	<unicode hex="FB1E"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="568" type="curve"/>
-			<point x="99" y="568"/>
-			<point x="144" y="624"/>
-			<point x="146" y="703" type="curve"/>
-			<point x="66" y="716" type="line"/>
-			<point x="60" y="682"/>
-			<point x="40" y="657"/>
-			<point x="0" y="657" type="curve"/>
-			<point x="-40" y="657"/>
-			<point x="-60" y="682"/>
-			<point x="-66" y="716" type="curve"/>
-			<point x="-146" y="703" type="line"/>
-			<point x="-144" y="624"/>
-			<point x="-98" y="568"/>
+			<point name="hintRef0000" x="0" y="548" type="curve"/>
+			<point x="99" y="548"/>
+			<point x="144" y="604"/>
+			<point x="146" y="683" type="curve"/>
+			<point x="66" y="696" type="line"/>
+			<point x="60" y="662"/>
+			<point x="40" y="637"/>
+			<point x="0" y="637" type="curve"/>
+			<point x="-40" y="637"/>
+			<point x="-60" y="662"/>
+			<point x="-66" y="696" type="curve"/>
+			<point x="-146" y="683" type="line"/>
+			<point x="-144" y="604"/>
+			<point x="-98" y="548"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveHE" x="0" y="525"/>
+	<anchor name="_aboveHE" x="0" y="505"/>
 	<guideline y="629" identifier="004QOttTDm"/>
 	<lib>
 		<dict>
@@ -29,16 +29,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 568 89</string>
-							<string>vstem 66 80</string>
+							<string>hstem 548 89</string>
+							<string>vstem -146 292</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0c056899568144624c146703l667166068240657c0657-40657-60682c-66716l-146703-144624-98568</string>
+				<string>w0c054899548144604c146683l666966066240637c0637-40637-60662c-66696l-146683-144604-98548</string>
 			</dict>
 		</dict>
 	</lib>

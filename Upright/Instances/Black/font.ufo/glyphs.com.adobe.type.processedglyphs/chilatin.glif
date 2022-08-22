@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="chilatin" format="2">
-	<unicode hex="03C7"/>
+	<unicode hex="AB53"/>
 	<advance width="544"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="186" y="-188" type="line"/>
+			<point name="hintRef0000" x="186" y="-188" type="line"/>
 			<point x="278" y="30" type="line"/>
 			<point x="282" y="30" type="line"/>
 			<point x="390" y="-188" type="line"/>
@@ -17,7 +17,7 @@
 			<point x="176" y="512" type="line"/>
 			<point x="6" y="476" type="line"/>
 			<point x="195" y="166" type="line"/>
-			<point x="8" y="-176" type="line"/>
+			<point name="hintRef0001" x="8" y="-176" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveLC" x="280" y="522"/>
@@ -30,10 +30,19 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -188 700</string>
+							<string>hstem -167 -21</string>
+							<string>vstem 6 554</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -155 -21</string>
 							<string>vstem 6 554</string>
 						</array>
 					</dict>

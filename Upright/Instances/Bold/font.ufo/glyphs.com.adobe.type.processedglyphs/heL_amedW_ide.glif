@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heLamedWide" format="2">
 	<unicode hex="FB25"/>
-	<advance width="1315"/>
+	<advance width="1299"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="559" y="-12" type="line"/>
-			<point x="1060" y="130"/>
-			<point x="1274" y="216"/>
-			<point x="1274" y="406" type="curve"/>
-			<point x="1274" y="512"/>
-			<point x="1224" y="564"/>
-			<point x="1071" y="564" type="curve"/>
-			<point x="188" y="564" type="line"/>
-			<point x="188" y="724" type="line"/>
-			<point x="61" y="724" type="line"/>
-			<point x="61" y="417" type="line"/>
-			<point x="1056" y="417" type="line"/>
-			<point x="1122" y="417"/>
-			<point x="1147" y="404"/>
-			<point x="1147" y="355" type="curve"/>
-			<point x="1147" y="286"/>
-			<point x="966" y="211"/>
-			<point x="510" y="116" type="curve"/>
+			<point name="hintRef0000" x="852" y="-12" type="line"/>
+			<point x="1124" y="127"/>
+			<point x="1257" y="244"/>
+			<point x="1257" y="390" type="curve"/>
+			<point x="1257" y="483"/>
+			<point x="1194" y="544"/>
+			<point x="1046" y="544" type="curve"/>
+			<point x="193" y="544" type="line"/>
+			<point x="193" y="704" type="line"/>
+			<point x="46" y="704" type="line"/>
+			<point x="46" y="417" type="line"/>
+			<point x="1014" y="417" type="line"/>
+			<point x="1080" y="417"/>
+			<point x="1107" y="403"/>
+			<point x="1107" y="359" type="curve"/>
+			<point x="1107" y="280"/>
+			<point x="1015" y="210"/>
+			<point x="786" y="99" type="curve"/>
 		</contour>
 	</outline>
 	<anchor name="aboveHE" x="745" y="590"/>
@@ -36,17 +36,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 417 147</string>
-							<string>vstem 61 127</string>
-							<string>vstem 1147 127</string>
+							<string>hstem 417 127</string>
+							<string>vstem 46 147</string>
+							<string>vstem 1107 150</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>c0a9aa8cf1bc5744fbb200773c7766d56b50ca88b4c0bdebd9a5372be7a690f8ccf6d99bc01e392c10da446ff107d907025dc00918eae57367deadb5b10d981b</string>
+				<string>268983c89897571b733645862f279a58040b875f5f984fe76cefc1567327b5d189b4217718320b25efae5699b7c558cf83c0a44ab63cc1c5071d67db96a14d36</string>
 			</dict>
 		</dict>
 	</lib>

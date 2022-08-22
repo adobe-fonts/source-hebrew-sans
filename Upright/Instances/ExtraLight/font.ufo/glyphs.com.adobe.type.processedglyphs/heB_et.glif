@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heBet" format="2">
 	<unicode hex="05D1"/>
-	<advance width="522"/>
+	<advance width="492"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="54" y="0" type="line"/>
-			<point x="478" y="0" type="line"/>
-			<point x="478" y="28" type="line"/>
-			<point x="413" y="28" type="line"/>
-			<point x="417" y="123"/>
-			<point x="422" y="200"/>
-			<point x="422" y="300" type="curve"/>
-			<point x="422" y="480"/>
-			<point x="351" y="546"/>
-			<point x="214" y="546" type="curve"/>
-			<point x="74" y="546" type="line"/>
-			<point x="74" y="518" type="line"/>
-			<point x="208" y="518" type="line"/>
-			<point x="331" y="518"/>
-			<point x="392" y="466"/>
-			<point x="392" y="296" type="curve"/>
-			<point x="392" y="197"/>
-			<point x="389" y="126"/>
-			<point x="384" y="30" type="curve"/>
-			<point x="386" y="28" type="line"/>
+			<point name="hintRef0000" x="54" y="0" type="line"/>
+			<point x="448" y="0" type="line"/>
+			<point x="448" y="28" type="line"/>
+			<point x="383" y="28" type="line"/>
+			<point x="387" y="119"/>
+			<point x="392" y="193"/>
+			<point x="392" y="290" type="curve"/>
+			<point x="392" y="463"/>
+			<point x="324" y="526"/>
+			<point x="194" y="526" type="curve"/>
+			<point x="74" y="526" type="line"/>
+			<point x="74" y="498" type="line"/>
+			<point x="188" y="498" type="line"/>
+			<point x="304" y="498"/>
+			<point x="362" y="448"/>
+			<point x="362" y="286" type="curve"/>
+			<point x="362" y="190"/>
+			<point x="359" y="123"/>
+			<point x="354" y="30" type="curve"/>
+			<point x="356" y="28" type="line"/>
 			<point x="54" y="28" type="line"/>
 		</contour>
 	</outline>
@@ -35,17 +35,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 28</string>
-							<string>hstem 518 28</string>
-							<string>vstem 392 30</string>
+							<string>hstem 498 28</string>
+							<string>vstem 362 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>e3d2998afef73c7648aa4ce09b85a5ce1f9f7656c9edae96d7b8e6df0dab31c1dc82d3b7b25262775c2951309b30409117dbc9b7277a261af52679545fcbb81b</string>
+				<string>ecd8903c967f208c3ef92a4ab982674316554a59e79d30b320fedfe9b43d47610034288b8ef0beb13fd78ecb631b14bda79cb9962d94dab9e20a8be72338f500</string>
 			</dict>
 		</dict>
 	</lib>

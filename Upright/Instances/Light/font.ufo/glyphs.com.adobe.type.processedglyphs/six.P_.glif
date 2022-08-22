@@ -3,7 +3,7 @@
 	<advance width="504"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="265" y="331" type="curve"/>
+			<point name="hintRef0000" x="265" y="331" type="curve"/>
 			<point x="364" y="331"/>
 			<point x="401" y="266"/>
 			<point x="401" y="182" type="curve"/>
@@ -24,20 +24,20 @@
 			<point x="442" y="304"/>
 			<point x="380" y="369"/>
 			<point x="269" y="369" type="curve"/>
-			<point name="hintSet0008" x="209" y="369"/>
+			<point name="hintRef0001" x="209" y="369"/>
 			<point x="153" y="343"/>
 			<point x="110" y="295" type="curve"/>
 			<point x="114" y="488"/>
 			<point x="191" y="561"/>
 			<point x="296" y="561" type="curve"/>
 			<point x="337" y="561"/>
-			<point x="367" y="555"/>
-			<point x="411" y="532" type="curve"/>
+			<point x="367" y="557"/>
+			<point x="413" y="534" type="curve"/>
 			<point x="426" y="566" type="line"/>
-			<point x="384" y="589"/>
+			<point x="384" y="591"/>
 			<point x="349" y="600"/>
 			<point x="295" y="600" type="curve"/>
-			<point name="hintSet0013" x="165" y="600"/>
+			<point x="165" y="600"/>
 			<point x="67" y="511"/>
 			<point x="67" y="280" type="curve"/>
 			<point x="67" y="93"/>
@@ -52,7 +52,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 38</string>
@@ -64,7 +64,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0008</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 38</string>
@@ -74,21 +74,9 @@
 							<string>vstem 401 41</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0013</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -12 38</string>
-							<string>hstem 331 38</string>
-							<string>hstem 561 39</string>
-							<string>vstem 67 44</string>
-							<string>vstem 401 41</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>d8159f5e40f4201bb12f5384970367570550437eb5fc7d6c76155f9b13045dc6802e68a327e1b957d5f7fc451ac23fc83cdf9f67d9e0fa5ffe52b87549262748</string>
+				<string>73ac24aa76a71ceb5f019999269d4d75934950ee9db6c03ae2c297d707419b08514084db8bc76891751cb6e23fd688843e449dcaa20bb2edc49ac9d6f013433b</string>
 			</dict>
 		</dict>
 	</lib>

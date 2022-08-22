@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heReshWide" format="2">
 	<unicode hex="FB27"/>
-	<advance width="1312"/>
+	<advance width="1292"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="1092" y="0" type="line"/>
-			<point x="1240" y="0" type="line"/>
-			<point x="1240" y="352" type="line"/>
-			<point x="1240" y="508"/>
-			<point x="1156" y="568"/>
-			<point x="1034" y="568" type="curve"/>
-			<point x="14" y="568" type="line"/>
-			<point x="14" y="396" type="line"/>
-			<point x="962" y="396" type="line"/>
-			<point x="1042" y="396"/>
-			<point x="1092" y="368"/>
-			<point x="1092" y="270" type="curve"/>
+			<point name="hintRef0000" x="1058" y="0" type="line"/>
+			<point x="1230" y="0" type="line"/>
+			<point x="1230" y="322" type="line"/>
+			<point x="1230" y="488"/>
+			<point x="1142" y="548"/>
+			<point x="1004" y="548" type="curve"/>
+			<point x="24" y="548" type="line"/>
+			<point x="24" y="400" type="line"/>
+			<point x="958" y="400" type="line"/>
+			<point x="1028" y="400"/>
+			<point x="1058" y="382"/>
+			<point x="1058" y="304" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="630" y="590"/>
-	<anchor name="belowSecondaryHE" x="1170" y="-22"/>
-	<anchor name="centerHE" x="550" y="220"/>
-	<anchor name="aboveLeftHE" x="-10" y="590"/>
+	<anchor name="aboveHE" x="660" y="590"/>
+	<anchor name="belowSecondaryHE" x="1200" y="-22"/>
+	<anchor name="centerHE" x="580" y="220"/>
+	<anchor name="aboveLeftHE" x="20" y="590"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -30,16 +30,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 396 172</string>
-							<string>vstem 1092 148</string>
+							<string>hstem 400 148</string>
+							<string>vstem 1058 172</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w1312l10920l12400l124035212405081156568c1034568l14568l14396l96239610423961092368c1092270</string>
+				<string>w1292l10580l12300l123032212304881142548c1004548l24548l24400l95840010284001058382c1058304</string>
 			</dict>
 		</dict>
 	</lib>

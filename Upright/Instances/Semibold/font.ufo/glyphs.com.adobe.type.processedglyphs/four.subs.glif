@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="four.subs" format="2">
-	<unicode hex="2084"/>
 	<advance width="372"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="122" y="-28" type="line"/>
+			<point name="hintRef0000" x="122" y="-28" type="line"/>
 			<point x="173" y="61" type="line"/>
 			<point x="218" y="140" type="line"/>
 			<point x="222" y="140" type="line"/>
@@ -14,14 +13,14 @@
 		<contour>
 			<point x="217" y="-182" type="line"/>
 			<point x="294" y="-182" type="line"/>
-			<point x="294" y="-87" type="line"/>
+			<point name="hintRef0001" x="294" y="-87" type="line"/>
 			<point x="352" y="-87" type="line"/>
-			<point x="352" y="-28" type="line"/>
+			<point name="hintRef0002" x="352" y="-28" type="line"/>
 			<point x="294" y="-28" type="line"/>
 			<point x="294" y="208" type="line"/>
 			<point x="190" y="208" type="line"/>
 			<point x="38" y="-43" type="line"/>
-			<point x="38" y="-87" type="line"/>
+			<point name="hintRef0003" x="38" y="-87" type="line"/>
 			<point x="217" y="-87" type="line"/>
 		</contour>
 	</outline>
@@ -33,7 +32,37 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -182 154</string>
+							<string>hstem 140 68</string>
+							<string>vstem 217 77</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -87 59</string>
+							<string>hstem 140 68</string>
+							<string>vstem 217 77</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -182 154</string>
+							<string>hstem 140 68</string>
+							<string>vstem 217 77</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -87 59</string>

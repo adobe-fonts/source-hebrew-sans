@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="franc" format="2">
-	<unicode hex="20A3"/>
 	<advance width="497"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="131" y="0" type="line"/>
+			<point name="hintRef0000" x="131" y="0" type="line"/>
 			<point x="210" y="0" type="line"/>
 			<point x="210" y="124" type="line"/>
 			<point x="358" y="124" type="line"/>
@@ -19,8 +18,8 @@
 			<point x="467" y="638" type="line"/>
 			<point x="131" y="638" type="line"/>
 			<point x="131" y="180" type="line"/>
-			<point name="hintSet0015" x="52" y="176" type="line"/>
-			<point name="hintSet0016" x="52" y="124" type="line"/>
+			<point x="52" y="176" type="line"/>
+			<point x="52" y="124" type="line"/>
 			<point x="131" y="124" type="line"/>
 		</contour>
 	</outline>
@@ -32,29 +31,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 124 56</string>
-							<string>hstem 300 70</string>
-							<string>hstem 567 71</string>
-							<string>vstem 131 79</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0015</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 124 54</string>
-							<string>hstem 300 70</string>
-							<string>hstem 567 71</string>
-							<string>vstem 131 79</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0016</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 124 56</string>

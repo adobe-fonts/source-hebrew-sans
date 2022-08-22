@@ -3,23 +3,23 @@
 	<unicode hex="FB1E"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="611" type="curve"/>
-			<point x="87" y="611"/>
-			<point x="123" y="673"/>
-			<point x="127" y="734" type="curve"/>
-			<point x="81" y="741" type="line"/>
-			<point x="75" y="700"/>
-			<point x="50" y="663"/>
-			<point x="0" y="663" type="curve"/>
-			<point x="-50" y="663"/>
-			<point x="-75" y="700"/>
-			<point x="-81" y="741" type="curve"/>
-			<point x="-127" y="734" type="line"/>
-			<point x="-123" y="673"/>
-			<point x="-87" y="611"/>
+			<point name="hintRef0000" x="0" y="604" type="curve"/>
+			<point x="87" y="604"/>
+			<point x="123" y="666"/>
+			<point x="127" y="727" type="curve"/>
+			<point name="hintRef0001" x="81" y="734" type="line"/>
+			<point x="75" y="692"/>
+			<point x="50" y="655"/>
+			<point x="0" y="655" type="curve"/>
+			<point x="-50" y="655"/>
+			<point x="-75" y="692"/>
+			<point x="-81" y="734" type="curve"/>
+			<point name="hintRef0002" x="-127" y="727" type="line"/>
+			<point x="-123" y="666"/>
+			<point x="-87" y="604"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveHE" x="0" y="566"/>
+	<anchor name="_aboveHE" x="0" y="559"/>
 	<guideline y="629" identifier="004QOttTDm"/>
 	<lib>
 		<dict>
@@ -29,17 +29,35 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 611 52</string>
+							<string>hstem 604 51</string>
+							<string>vstem -127 254</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 604 51</string>
 							<string>vstem -127 46</string>
 							<string>vstem 81 46</string>
 						</array>
 					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 604 51</string>
+							<string>vstem -127 254</string>
+						</array>
+					</dict>
 				</array>
 				<key>id</key>
-				<string>w0c061187611123673c127734l817417570050663c0663-50663-75700c-81741l-127734-123673-87611</string>
+				<string>w0c060487604123666c127727l817347569250655c0655-50655-75692c-81734l-127727-123666-87604</string>
 			</dict>
 		</dict>
 	</lib>

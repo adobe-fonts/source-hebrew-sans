@@ -3,31 +3,31 @@
 	<advance width="580"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="290" y="-12" type="curve"/>
+			<point name="hintRef0000" x="290" y="-12" type="curve"/>
 			<point x="432" y="-12"/>
 			<point x="526" y="99"/>
 			<point x="526" y="286" type="curve"/>
 			<point x="526" y="471"/>
 			<point x="432" y="576"/>
 			<point x="290" y="576" type="curve"/>
-			<point x="147" y="576"/>
+			<point x="148" y="576"/>
 			<point x="53" y="471"/>
 			<point x="53" y="286" type="curve"/>
 			<point x="53" y="99"/>
-			<point x="147" y="-12"/>
+			<point x="148" y="-12"/>
 		</contour>
 		<contour>
 			<point x="290" y="102" type="curve"/>
-			<point x="235" y="102"/>
-			<point x="200" y="143"/>
-			<point x="200" y="286" type="curve"/>
-			<point x="200" y="427"/>
-			<point x="235" y="462"/>
+			<point x="236" y="102"/>
+			<point x="201" y="142"/>
+			<point x="201" y="286" type="curve"/>
+			<point x="201" y="427"/>
+			<point x="236" y="462"/>
 			<point x="290" y="462" type="curve"/>
 			<point x="344" y="462"/>
-			<point x="380" y="427"/>
-			<point x="380" y="286" type="curve"/>
-			<point x="380" y="143"/>
+			<point x="379" y="427"/>
+			<point x="379" y="286" type="curve"/>
+			<point x="379" y="142"/>
 			<point x="344" y="102"/>
 		</contour>
 	</outline>
@@ -39,18 +39,18 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 114</string>
 							<string>hstem 462 114</string>
-							<string>vstem 53 147</string>
-							<string>vstem 380 146</string>
+							<string>vstem 53 148</string>
+							<string>vstem 379 147</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>e205679942162970a46d81a87d42011673d41719a34fca6ae457f67dd9a386a806302e61268206940771e99ea350f98c94bfed77918c378806afd85faaeb7fdd</string>
+				<string>5fdd28318c0bf9f418c4bbfde1ae8ab6a685ccb30a434baba5d3617d21f5713ac99aee46882cdbb25ea61b90bbf10ee1d689418984fe7073377ca835a2be1cf0</string>
 			</dict>
 		</dict>
 	</lib>

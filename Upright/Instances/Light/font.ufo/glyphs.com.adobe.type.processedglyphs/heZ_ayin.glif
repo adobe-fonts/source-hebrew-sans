@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heZayin" format="2">
 	<unicode hex="05D6"/>
-	<advance width="287"/>
+	<advance width="276"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="6" y="508" type="line"/>
-			<point x="116" y="508" type="line"/>
-			<point x="104" y="476"/>
-			<point x="99" y="449"/>
-			<point x="99" y="410" type="curve"/>
-			<point x="99" y="346"/>
-			<point x="120" y="171"/>
-			<point x="142" y="0" type="curve"/>
-			<point x="186" y="0" type="line"/>
-			<point x="162" y="180"/>
-			<point x="143" y="348"/>
-			<point x="143" y="412" type="curve"/>
-			<point x="143" y="445"/>
-			<point x="143" y="477"/>
-			<point x="150" y="508" type="curve"/>
-			<point x="243" y="508" type="line"/>
-			<point x="243" y="548" type="line"/>
-			<point x="6" y="548" type="line"/>
+			<point name="hintRef0000" x="6" y="488" type="line"/>
+			<point x="115" y="488" type="line"/>
+			<point x="103" y="456"/>
+			<point x="98" y="429"/>
+			<point x="98" y="390" type="curve"/>
+			<point x="98" y="329"/>
+			<point x="120" y="163"/>
+			<point x="140" y="0" type="curve"/>
+			<point x="185" y="0" type="line"/>
+			<point x="162" y="171"/>
+			<point x="142" y="332"/>
+			<point x="142" y="392" type="curve"/>
+			<point x="142" y="425"/>
+			<point x="142" y="457"/>
+			<point x="149" y="488" type="curve"/>
+			<point x="243" y="488" type="line"/>
+			<point x="243" y="528" type="line"/>
+			<point x="6" y="528" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -32,16 +32,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 508 40</string>
-							<string>vstem 99 44</string>
+							<string>hstem 488 40</string>
+							<string>vstem 98 44</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w287l6508l11650810447699449c9941099346120171c1420l1860162180143348c143412143445143477c150508l243508l243548l6548</string>
+				<string>w276l6488l11548810345698429c9839098329120163c1400l1850162171142332c142392142425142457c149488l243488l243528l6528</string>
 			</dict>
 		</dict>
 	</lib>

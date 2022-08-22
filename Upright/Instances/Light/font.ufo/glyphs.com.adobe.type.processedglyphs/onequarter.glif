@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="onequarter" format="2">
-	<unicode hex="00BC"/>
 	<advance width="764"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="155" y="269" type="line"/>
+			<point name="hintRef0000" x="155" y="269" type="line"/>
 			<point x="193" y="269" type="line"/>
 			<point x="193" y="659" type="line"/>
 			<point x="160" y="659" type="line"/>
-			<point name="hintSet0004" x="137" y="640"/>
+			<point name="hintRef0001" x="137" y="640"/>
 			<point x="111" y="628"/>
 			<point x="73" y="620" type="curve"/>
-			<point name="hintSet0005" x="73" y="593" type="line"/>
+			<point name="hintRef0002" x="73" y="593" type="line"/>
 			<point x="155" y="593" type="line"/>
 		</contour>
 		<contour>
@@ -29,9 +28,9 @@
 			<point x="625" y="146" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0017" x="625" y="0" type="line"/>
+			<point name="hintRef0003" x="625" y="0" type="line"/>
 			<point x="661" y="0" type="line"/>
-			<point name="hintSet0019" x="661" y="114" type="line"/>
+			<point name="hintRef0004" x="661" y="114" type="line"/>
 			<point x="719" y="114" type="line"/>
 			<point x="719" y="146" type="line"/>
 			<point x="661" y="146" type="line"/>
@@ -50,7 +49,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 9 -21</string>
@@ -63,7 +62,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0004</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 9 -21</string>
@@ -76,7 +75,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0005</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 9 -21</string>
@@ -89,7 +88,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0017</string>
+						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 146</string>
@@ -101,7 +100,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0019</string>
+						<string>hintRef0004</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 9 -21</string>

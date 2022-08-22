@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="one.sups" format="2">
-	<unicode hex="00B9"/>
 	<advance width="372"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="168" y="385" type="line"/>
+			<point name="hintRef0000" x="168" y="385" type="line"/>
 			<point x="255" y="385" type="line"/>
 			<point x="255" y="775" type="line"/>
 			<point x="186" y="775" type="line"/>
@@ -23,7 +22,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 679 96</string>

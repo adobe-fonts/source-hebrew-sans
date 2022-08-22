@@ -3,7 +3,7 @@
 	<unicode hex="05B1"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-140" y="-159" type="curve"/>
+			<point name="hintRef0000" x="-140" y="-159" type="curve"/>
 			<point x="-121" y="-159"/>
 			<point x="-107" y="-146"/>
 			<point x="-107" y="-124" type="curve"/>
@@ -31,8 +31,8 @@
 			<point x="-19" y="-159"/>
 		</contour>
 		<contour>
-			<point name="hintSet0010" x="-70" y="-270" type="curve"/>
-			<point x="-51" y="-270"/>
+			<point x="-70" y="-270" type="curve"/>
+			<point name="hintRef0001" x="-51" y="-270"/>
 			<point x="-37" y="-257"/>
 			<point x="-37" y="-235" type="curve"/>
 			<point x="-37" y="-215"/>
@@ -85,7 +85,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -270 68</string>
@@ -97,7 +97,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0010</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -270 68</string>

@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heHet" format="2">
 	<unicode hex="05D7"/>
-	<advance width="635"/>
+	<advance width="594"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="494" y="0" type="line"/>
-			<point x="538" y="0" type="line"/>
-			<point x="538" y="350" type="line"/>
-			<point x="538" y="495"/>
-			<point x="469" y="548"/>
-			<point x="359" y="548" type="curve"/>
-			<point x="37" y="548" type="line"/>
-			<point x="37" y="508" type="line"/>
-			<point x="122" y="508" type="line"/>
-			<point x="114" y="481"/>
-			<point x="112" y="448"/>
-			<point x="112" y="410" type="curve"/>
-			<point x="112" y="0" type="line"/>
-			<point x="156" y="0" type="line"/>
-			<point x="156" y="508" type="line"/>
-			<point x="342" y="508" type="line"/>
-			<point x="435" y="508"/>
-			<point x="494" y="469"/>
-			<point x="494" y="341" type="curve"/>
+			<point name="hintRef0000" x="454" y="0" type="line"/>
+			<point x="498" y="0" type="line"/>
+			<point x="498" y="338" type="line"/>
+			<point x="498" y="475"/>
+			<point x="430" y="528"/>
+			<point x="326" y="528" type="curve"/>
+			<point x="36" y="528" type="line"/>
+			<point x="36" y="488" type="line"/>
+			<point x="121" y="488" type="line"/>
+			<point x="113" y="460"/>
+			<point x="111" y="427"/>
+			<point x="111" y="386" type="curve"/>
+			<point x="111" y="0" type="line"/>
+			<point x="155" y="0" type="line"/>
+			<point x="155" y="488" type="line"/>
+			<point x="314" y="488" type="line"/>
+			<point x="401" y="488"/>
+			<point x="454" y="452"/>
+			<point x="454" y="333" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -33,17 +33,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 508 40</string>
-							<string>vstem 112 44</string>
-							<string>vstem 494 44</string>
+							<string>hstem 488 40</string>
+							<string>vstem 111 44</string>
+							<string>vstem 454 44</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w635l4940l5380l538350538495469548c359548l37548l37508l122508114481112448c112410l1120l1560l156508l342508435508494469c494341</string>
+				<string>w594l4540l4980l498338498475430528c326528l36528l36488l121488113460111427c111386l1110l1550l155488l314488401488454452c454333</string>
 			</dict>
 		</dict>
 	</lib>

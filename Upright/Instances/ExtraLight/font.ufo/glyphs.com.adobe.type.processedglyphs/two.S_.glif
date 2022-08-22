@@ -4,32 +4,32 @@
 	<advance width="472"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="47" y="0" type="line"/>
-			<point x="422" y="0" type="line"/>
-			<point x="422" y="28" type="line"/>
-			<point x="204" y="28" type="line"/>
-			<point x="168" y="28"/>
-			<point x="132" y="26"/>
-			<point x="96" y="24" type="curve"/>
-			<point x="231" y="145"/>
-			<point x="384" y="282"/>
-			<point x="384" y="404" type="curve"/>
-			<point x="384" y="500"/>
-			<point x="323" y="558"/>
-			<point x="224" y="558" type="curve"/>
-			<point x="152" y="558"/>
-			<point x="108" y="540"/>
-			<point x="52" y="504" type="curve"/>
-			<point x="64" y="480" type="line"/>
-			<point x="124" y="518"/>
-			<point x="164" y="530"/>
-			<point x="222" y="530" type="curve"/>
-			<point x="312" y="530"/>
-			<point x="354" y="479"/>
-			<point x="354" y="404" type="curve"/>
-			<point x="354" y="294"/>
-			<point x="211" y="162"/>
-			<point x="47" y="20" type="curve"/>
+			<point name="hintRef0000" x="57" y="0" type="line"/>
+			<point x="412" y="0" type="line"/>
+			<point x="412" y="28" type="line"/>
+			<point x="214" y="28" type="line"/>
+			<point x="178" y="28"/>
+			<point x="142" y="26"/>
+			<point x="106" y="24" type="curve"/>
+			<point x="241" y="145"/>
+			<point x="394" y="282"/>
+			<point x="394" y="404" type="curve"/>
+			<point x="394" y="500"/>
+			<point x="333" y="558"/>
+			<point x="234" y="558" type="curve"/>
+			<point x="162" y="558"/>
+			<point x="118" y="540"/>
+			<point x="62" y="504" type="curve"/>
+			<point x="74" y="480" type="line"/>
+			<point x="136" y="518"/>
+			<point x="174" y="530"/>
+			<point x="232" y="530" type="curve"/>
+			<point x="322" y="530"/>
+			<point x="364" y="479"/>
+			<point x="364" y="404" type="curve"/>
+			<point x="364" y="294"/>
+			<point x="221" y="162"/>
+			<point x="57" y="20" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -40,17 +40,18 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 28</string>
 							<string>hstem 530 28</string>
-							<string>vstem 354 30</string>
+							<string>vstem 57 49</string>
+							<string>vstem 364 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>97e5891267611f25037a2865b5256c6d95afadf3ddbfdb0b9b29666738b2f2b922dca6003c2d9606551322563872dd60bcb18b515a305bf6f4e4a5eeea6b2c49</string>
+				<string>8b59ca9e0ca85fbed529a69dc3671e3e0be1ae7d0702f9248c1a27a31240be2f1246a635701d328c40904825fc483a5bddf4d7feb6c54e45d9af68b99eb2cc93</string>
 			</dict>
 		</dict>
 	</lib>

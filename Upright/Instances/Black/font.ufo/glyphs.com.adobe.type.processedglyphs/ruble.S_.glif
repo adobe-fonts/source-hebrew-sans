@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="ruble.S" format="2">
+	<unicode hex="20BD"/>
 	<advance width="540"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="106" y="0" type="line"/>
+			<point name="hintRef0000" x="106" y="0" type="line"/>
 			<point x="278" y="0" type="line"/>
-			<point name="hintSet0002" x="278" y="102" type="line"/>
+			<point name="hintRef0001" x="278" y="102" type="line"/>
 			<point x="450" y="102" type="line"/>
 			<point x="450" y="186" type="line"/>
 			<point x="278" y="186" type="line"/>
@@ -18,13 +19,13 @@
 			<point x="426" y="568"/>
 			<point x="312" y="568" type="curve"/>
 			<point x="106" y="568" type="line"/>
-			<point name="hintSet0011" x="106" y="314" type="line"/>
+			<point name="hintRef0002" x="106" y="314" type="line"/>
 			<point x="32" y="308" type="line"/>
 			<point x="32" y="230" type="line"/>
 			<point x="106" y="230" type="line"/>
 			<point x="106" y="186" type="line"/>
 			<point x="32" y="180" type="line"/>
-			<point name="hintSet0017" x="32" y="102" type="line"/>
+			<point name="hintRef0003" x="32" y="102" type="line"/>
 			<point x="106" y="102" type="line"/>
 		</contour>
 		<contour>
@@ -47,7 +48,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 186</string>
@@ -58,7 +59,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0002</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 102 84</string>
@@ -70,7 +71,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0011</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 102 81</string>
@@ -81,7 +82,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0017</string>
+						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 102 84</string>

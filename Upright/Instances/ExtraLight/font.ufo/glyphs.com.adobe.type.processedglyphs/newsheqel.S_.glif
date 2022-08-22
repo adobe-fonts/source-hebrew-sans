@@ -1,38 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="newsheqel.S" format="2">
+	<unicode hex="20AA"/>
 	<advance width="472"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="42" y="0" type="line"/>
+			<point name="hintRef0000" x="42" y="0" type="line"/>
 			<point x="72" y="0" type="line"/>
 			<point x="72" y="518" type="line"/>
-			<point x="168" y="518" type="line"/>
-			<point x="238" y="518"/>
-			<point x="282" y="489"/>
-			<point x="282" y="396" type="curve"/>
-			<point x="282" y="160" type="line"/>
-			<point x="312" y="160" type="line"/>
-			<point x="312" y="400" type="line"/>
-			<point x="312" y="507"/>
-			<point x="259" y="546"/>
-			<point x="176" y="546" type="curve"/>
+			<point x="178" y="518" type="line"/>
+			<point x="241" y="518"/>
+			<point x="282" y="491"/>
+			<point x="282" y="406" type="curve"/>
+			<point x="282" y="188" type="line"/>
+			<point x="312" y="188" type="line"/>
+			<point x="312" y="410" type="line"/>
+			<point x="312" y="510"/>
+			<point x="263" y="546"/>
+			<point x="186" y="546" type="curve"/>
 			<point x="42" y="546" type="line"/>
 		</contour>
 		<contour>
 			<point x="160" y="0" type="line"/>
-			<point x="284" y="0" type="line"/>
-			<point x="373" y="0"/>
-			<point x="430" y="39"/>
-			<point x="430" y="146" type="curve"/>
+			<point x="294" y="0" type="line"/>
+			<point x="377" y="0"/>
+			<point x="430" y="36"/>
+			<point x="430" y="136" type="curve"/>
 			<point x="430" y="546" type="line"/>
 			<point x="400" y="546" type="line"/>
-			<point x="400" y="150" type="line"/>
-			<point x="400" y="57"/>
-			<point x="352" y="28"/>
-			<point x="276" y="28" type="curve"/>
+			<point x="400" y="140" type="line"/>
+			<point x="400" y="55"/>
+			<point x="356" y="28"/>
+			<point x="286" y="28" type="curve"/>
 			<point x="190" y="28" type="line"/>
-			<point x="190" y="386" type="line"/>
-			<point x="160" y="386" type="line"/>
+			<point x="190" y="358" type="line"/>
+			<point x="160" y="358" type="line"/>
 		</contour>
 	</outline>
 	<guideline x="236" y="272" angle="90" identifier="51LWLohGsJ"/>
@@ -44,7 +45,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 28</string>
@@ -57,7 +58,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>9b30c1e4d77440de445ee4f34c9c198e43a10af6cf1de55b5697cf23f6606e49577e286be5bbf7a61f00399a221f7bdcdf3245dfe078543ee1b7bcb3c3bf580f</string>
+				<string>d1f594c2203a641abb88e4f2434db5c0523bae140565b600b5548ceb5f292cd20f4f74a3de2cce168b176c44942c522c3973e5ebc6bb706fd032b828f4398536</string>
 			</dict>
 		</dict>
 	</lib>

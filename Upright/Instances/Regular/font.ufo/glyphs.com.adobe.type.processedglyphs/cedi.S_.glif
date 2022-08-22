@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="cedi.S" format="2">
+	<unicode hex="20B5"/>
 	<advance width="497"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="275" y="-110" type="line"/>
+			<point name="hintRef0000" x="275" y="-110" type="line"/>
 			<point x="326" y="-110" type="line"/>
-			<point x="326" y="-11" type="line"/>
+			<point name="hintRef0001" x="326" y="-11" type="line"/>
 			<point x="386" y="-6"/>
 			<point x="432" y="22"/>
 			<point x="470" y="70" type="curve"/>
@@ -21,7 +22,7 @@
 			<point x="431" y="536"/>
 			<point x="382" y="561"/>
 			<point x="326" y="565" type="curve"/>
-			<point x="326" y="660" type="line"/>
+			<point name="hintRef0002" x="326" y="660" type="line"/>
 			<point x="275" y="660" type="line"/>
 			<point x="275" y="564" type="line"/>
 			<point x="147" y="549"/>
@@ -49,11 +50,31 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -110 770</string>
+							<string>vstem 63 71</string>
+							<string>vstem 275 51</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -11 75</string>
 							<string>hstem 490 75</string>
+							<string>vstem 63 71</string>
+							<string>vstem 275 51</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -110 770</string>
 							<string>vstem 63 71</string>
 							<string>vstem 275 51</string>
 						</array>

@@ -4,22 +4,22 @@
 	<advance width="304"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="143" y="0" type="line"/>
-			<point x="226" y="0" type="line"/>
-			<point x="226" y="383" type="line"/>
-			<point x="226" y="514"/>
-			<point x="170" y="554"/>
-			<point x="71" y="554" type="curve"/>
-			<point x="11" y="554" type="line"/>
-			<point x="11" y="482" type="line"/>
-			<point x="31" y="482" type="line"/>
-			<point x="105" y="482"/>
-			<point x="143" y="460"/>
-			<point x="143" y="360" type="curve"/>
+			<point name="hintRef0000" x="109" y="0" type="line"/>
+			<point x="191" y="0" type="line"/>
+			<point x="191" y="390" type="line"/>
+			<point x="191" y="501"/>
+			<point x="146" y="534"/>
+			<point x="55" y="534" type="curve"/>
+			<point x="18" y="534" type="line"/>
+			<point x="18" y="462" type="line"/>
+			<point x="22" y="462" type="line"/>
+			<point x="88" y="462"/>
+			<point x="109" y="444"/>
+			<point x="109" y="366" type="curve"/>
 		</contour>
 		<contour>
 			<point x="40" y="204" type="curve"/>
-			<point x="66" y="204"/>
+			<point name="hintRef0001" x="66" y="204"/>
 			<point x="85" y="221"/>
 			<point x="85" y="248" type="curve"/>
 			<point x="85" y="274"/>
@@ -40,18 +40,27 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 204 88</string>
-							<string>hstem 482 72</string>
+							<string>hstem 462 72</string>
+							<string>vstem 109 82</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 204 88</string>
+							<string>hstem 462 72</string>
 							<string>vstem -5 90</string>
-							<string>vstem 143 83</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>b2588dc75a426de73cdfcc625d6c7a727fcec615a383ded90fa4474fb6781d9fa66718dbe4d21a3d413050ad77d452d0e2582e356966d6422dbee2a849326b84</string>
+				<string>620bb55e6e6fa4506529487451988e9de98fd65cc04b592134c237cd8ac35377c9056d24e04023f473e778c330e3524c56e924da47cc9c984b721d452014f3d3</string>
 			</dict>
 		</dict>
 	</lib>

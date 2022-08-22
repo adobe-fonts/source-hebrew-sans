@@ -4,11 +4,11 @@
 	<advance width="560"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="212" y="-10" type="line"/>
-			<point x="348" y="-10" type="line"/>
+			<point name="hintRef0000" x="212" y="-10" type="line"/>
+			<point name="hintRef0001" x="348" y="-10" type="line"/>
 			<point x="510" y="330" type="line"/>
 			<point x="348" y="670" type="line"/>
-			<point x="212" y="670" type="line"/>
+			<point name="hintRef0002" x="212" y="670" type="line"/>
 			<point x="50" y="330" type="line"/>
 		</contour>
 		<contour>
@@ -32,7 +32,25 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -10 144</string>
+							<string>vstem 50 460</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -10 680</string>
+							<string>vstem 50 460</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -10 144</string>

@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heHe" format="2">
 	<unicode hex="05D4"/>
-	<advance width="620"/>
+	<advance width="590"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="490" y="0" type="line"/>
-			<point x="520" y="0" type="line"/>
-			<point x="520" y="350" type="line"/>
-			<point x="520" y="494"/>
-			<point x="452" y="546"/>
-			<point x="344" y="546" type="curve"/>
-			<point x="94" y="546" type="line"/>
-			<point x="94" y="518" type="line"/>
-			<point x="336" y="518" type="line"/>
-			<point x="430" y="518"/>
-			<point x="490" y="478"/>
-			<point x="490" y="346" type="curve"/>
-		</contour>
-		<contour>
-			<point x="114" y="0" type="line"/>
+			<point name="hintRef0000" x="114" y="0" type="line"/>
 			<point x="144" y="0" type="line"/>
 			<point x="144" y="338" type="line"/>
 			<point x="120" y="338" type="line"/>
 			<point x="114" y="312"/>
 			<point x="114" y="284"/>
 			<point x="114" y="248" type="curve"/>
+		</contour>
+		<contour>
+			<point x="460" y="0" type="line"/>
+			<point x="490" y="0" type="line"/>
+			<point x="490" y="340" type="line"/>
+			<point x="490" y="474"/>
+			<point x="424" y="526"/>
+			<point x="324" y="526" type="curve"/>
+			<point x="94" y="526" type="line"/>
+			<point x="94" y="498" type="line"/>
+			<point x="316" y="498" type="line"/>
+			<point x="404" y="498"/>
+			<point x="460" y="460"/>
+			<point x="460" y="336" type="curve"/>
 		</contour>
 	</outline>
 	<anchor name="aboveHE" x="300" y="590"/>
@@ -39,17 +39,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 518 28</string>
+							<string>hstem 498 28</string>
 							<string>vstem 114 30</string>
-							<string>vstem 490 30</string>
+							<string>vstem 460 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w620l4900l5200l520350520494452546c344546l94546l94518l336518430518490478c490346l1140l1440l144338l120338114312114284c114248</string>
+				<string>w590l1140l1440l144338l120338114312114284c114248l4600l4900l490340490474424526c324526l94526l94498l316498404498460460c460336</string>
 			</dict>
 		</dict>
 	</lib>

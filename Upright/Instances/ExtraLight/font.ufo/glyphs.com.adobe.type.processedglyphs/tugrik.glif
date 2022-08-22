@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="tugrik" format="2">
-	<unicode hex="20AE"/>
 	<advance width="472"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="220" y="0" type="line"/>
+			<point name="hintRef0000" x="220" y="0" type="line"/>
 			<point x="250" y="0" type="line"/>
 			<point x="250" y="257" type="line"/>
 			<point x="400" y="336" type="line"/>
@@ -38,7 +37,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 612 28</string>

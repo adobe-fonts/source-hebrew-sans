@@ -4,7 +4,7 @@
 	<advance width="782"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="188" y="-12" type="curve"/>
+			<point name="hintRef0000" x="188" y="-12" type="curve"/>
 			<point x="255" y="-12"/>
 			<point x="304" y="5"/>
 			<point x="376" y="60" type="curve"/>
@@ -37,8 +37,8 @@
 			<point x="192" y="512"/>
 			<point x="124" y="488"/>
 			<point x="54" y="446" type="curve"/>
-			<point name="hintSet0013" x="114" y="336" type="line"/>
-			<point x="166" y="364"/>
+			<point x="114" y="336" type="line"/>
+			<point name="hintRef0001" x="166" y="364"/>
 			<point x="204" y="376"/>
 			<point x="240" y="376" type="curve"/>
 			<point x="285" y="376"/>
@@ -47,11 +47,11 @@
 			<point x="118" y="304"/>
 			<point x="38" y="246"/>
 			<point x="38" y="142" type="curve"/>
-			<point name="hintSet0017" x="38" y="60"/>
+			<point x="38" y="60"/>
 			<point x="94" y="-12"/>
 		</contour>
 		<contour>
-			<point name="hintSet0018" x="248" y="120" type="curve"/>
+			<point x="248" y="120" type="curve"/>
 			<point x="218" y="120"/>
 			<point x="202" y="133"/>
 			<point x="202" y="156" type="curve"/>
@@ -67,7 +67,7 @@
 		</contour>
 		<contour>
 			<point x="464" y="308" type="line"/>
-			<point x="474" y="358"/>
+			<point name="hintRef0002" x="474" y="358"/>
 			<point x="500" y="382"/>
 			<point x="538" y="382" type="curve"/>
 			<point x="576" y="382"/>
@@ -85,7 +85,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 130</string>
@@ -97,10 +97,10 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0013</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -12 130</string>
+							<string>hstem -12 132</string>
 							<string>hstem 200 108</string>
 							<string>hstem 376 136</string>
 							<string>vstem 38 164</string>
@@ -109,22 +109,10 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0017</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 130</string>
-							<string>hstem 200 108</string>
-							<string>hstem 382 130</string>
-							<string>vstem 38 164</string>
-							<string>vstem 600 146</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0018</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -12 132</string>
 							<string>hstem 200 108</string>
 							<string>hstem 382 130</string>
 							<string>vstem 38 164</string>

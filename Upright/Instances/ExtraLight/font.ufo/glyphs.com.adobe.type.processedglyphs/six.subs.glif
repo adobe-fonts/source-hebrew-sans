@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="six.subs" format="2">
-	<unicode hex="2086"/>
 	<advance width="360"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="190" y="46" type="curve"/>
+			<point name="hintRef0000" x="190" y="46" type="curve"/>
 			<point x="252" y="46"/>
 			<point x="284" y="2"/>
 			<point x="284" y="-54" type="curve"/>
@@ -53,7 +52,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -182 26</string>

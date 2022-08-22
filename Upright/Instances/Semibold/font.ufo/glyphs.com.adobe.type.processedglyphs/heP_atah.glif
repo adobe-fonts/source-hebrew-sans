@@ -3,10 +3,10 @@
 	<unicode hex="05B7"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-100" y="-142" type="line"/>
-			<point x="100" y="-142" type="line"/>
-			<point x="100" y="-83" type="line"/>
-			<point x="-100" y="-83" type="line"/>
+			<point name="hintRef0000" x="-100" y="-154" type="line"/>
+			<point x="100" y="-154" type="line"/>
+			<point x="100" y="-95" type="line"/>
+			<point x="-100" y="-95" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="_belowPrimaryHE" x="0" y="-25"/>
@@ -23,16 +23,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -142 59</string>
+							<string>hstem -154 59</string>
 							<string>vstem -100 200</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-100-142l100-142l100-83l-100-83</string>
+				<string>w0l-100-154l100-154l100-95l-100-95</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="tenge" format="2">
-	<unicode hex="20B8"/>
 	<advance width="540"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="184" y="0" type="line"/>
+			<point name="hintRef0000" x="184" y="0" type="line"/>
 			<point x="356" y="0" type="line"/>
 			<point x="356" y="422" type="line"/>
 			<point x="508" y="422" type="line"/>
@@ -29,7 +28,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 422 84</string>

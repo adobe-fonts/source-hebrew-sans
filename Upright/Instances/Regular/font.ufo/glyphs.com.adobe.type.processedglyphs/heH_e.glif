@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heHe" format="2">
 	<unicode hex="05D4"/>
-	<advance width="643"/>
+	<advance width="605"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="471" y="0" type="line"/>
-			<point x="553" y="0" type="line"/>
-			<point x="553" y="351" type="line"/>
-			<point x="553" y="499"/>
-			<point x="479" y="554"/>
-			<point x="366" y="554" type="curve"/>
-			<point x="83" y="554" type="line"/>
-			<point x="83" y="482" type="line"/>
-			<point x="326" y="482" type="line"/>
-			<point x="415" y="482"/>
-			<point x="471" y="446"/>
-			<point x="471" y="327" type="curve"/>
+			<point name="hintRef0000" x="103" y="0" type="line"/>
+			<point x="185" y="0" type="line"/>
+			<point x="185" y="331" type="line"/>
+			<point x="123" y="331" type="line"/>
+			<point x="109" y="298"/>
+			<point x="103" y="252"/>
+			<point x="103" y="197" type="curve"/>
 		</contour>
 		<contour>
-			<point x="107" y="0" type="line"/>
-			<point x="189" y="0" type="line"/>
-			<point x="189" y="339" type="line"/>
-			<point x="127" y="339" type="line"/>
-			<point x="113" y="307"/>
-			<point x="107" y="263"/>
-			<point x="107" y="219" type="curve"/>
+			<point x="437" y="0" type="line"/>
+			<point x="519" y="0" type="line"/>
+			<point x="519" y="333" type="line"/>
+			<point x="519" y="478"/>
+			<point x="445" y="534"/>
+			<point x="331" y="534" type="curve"/>
+			<point x="79" y="534" type="line"/>
+			<point x="79" y="462" type="line"/>
+			<point x="309" y="462" type="line"/>
+			<point x="391" y="462"/>
+			<point x="437" y="431"/>
+			<point x="437" y="324" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="311" y="590"/>
-	<anchor name="belowPrimaryHE" x="321" y="-27"/>
-	<anchor name="centerHE" x="321" y="245"/>
-	<anchor name="aboveLeftHE" x="27" y="590"/>
+	<anchor name="aboveHE" x="307" y="583"/>
+	<anchor name="belowPrimaryHE" x="317" y="-27"/>
+	<anchor name="centerHE" x="317" y="245"/>
+	<anchor name="aboveLeftHE" x="24" y="583"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -39,17 +39,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 482 72</string>
-							<string>vstem 107 82</string>
-							<string>vstem 471 82</string>
+							<string>hstem 462 72</string>
+							<string>vstem 103 82</string>
+							<string>vstem 437 82</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w643l4710l5530l553351553499479554c366554l83554l83482l326482415482471446c471327l1070l1890l189339l127339113307107263c107219</string>
+				<string>w605l1030l1850l185331l123331109298103252c103197l4370l5190l519333519478445534c331534l79534l79462l309462391462437431c437324</string>
 			</dict>
 		</dict>
 	</lib>

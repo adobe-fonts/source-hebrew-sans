@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heKafFin" format="2">
 	<unicode hex="05DA"/>
-	<advance width="494"/>
+	<advance width="476"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="296" y="-174" type="line"/>
-			<point x="411" y="-174" type="line"/>
-			<point x="411" y="351" type="line"/>
-			<point x="411" y="502"/>
-			<point x="333" y="559"/>
-			<point x="217" y="559" type="curve"/>
-			<point x="16" y="559" type="line"/>
-			<point x="16" y="459" type="line"/>
-			<point x="156" y="459" type="line"/>
-			<point x="242" y="459"/>
-			<point x="296" y="426"/>
-			<point x="296" y="315" type="curve"/>
+			<point name="hintRef0000" x="276" y="-174" type="line"/>
+			<point x="391" y="-174" type="line"/>
+			<point x="391" y="329" type="line"/>
+			<point x="391" y="481"/>
+			<point x="310" y="539"/>
+			<point x="189" y="539" type="curve"/>
+			<point x="16" y="539" type="line"/>
+			<point x="16" y="439" type="line"/>
+			<point x="158" y="439" type="line"/>
+			<point x="235" y="439"/>
+			<point x="276" y="413"/>
+			<point x="276" y="317" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="200" y="590"/>
-	<anchor name="centerSecondaryHE" x="156" y="336"/>
-	<anchor name="aboveLeftHE" x="0" y="590"/>
-	<anchor name="belowPrimaryHE" x="156" y="-25"/>
-	<anchor name="centerHE" x="156" y="236"/>
+	<anchor name="aboveHE" x="212" y="578"/>
+	<anchor name="centerSecondaryHE" x="168" y="336"/>
+	<anchor name="aboveLeftHE" x="12" y="578"/>
+	<anchor name="belowPrimaryHE" x="168" y="-25"/>
+	<anchor name="centerHE" x="168" y="236"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -31,16 +31,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 459 100</string>
-							<string>vstem 296 115</string>
+							<string>hstem -153 -21</string>
+							<string>hstem 439 100</string>
+							<string>vstem 276 115</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w494l296-174l411-174l411351411502333559c217559l16559l16459l156459242459296426c296315</string>
+				<string>w476l276-174l391-174l391329391481310539c189539l16539l16439l158439235439276413c276317</string>
 			</dict>
 		</dict>
 	</lib>

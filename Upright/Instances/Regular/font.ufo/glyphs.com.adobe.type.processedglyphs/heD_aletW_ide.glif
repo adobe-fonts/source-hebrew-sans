@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heDaletWide" format="2">
 	<unicode hex="FB22"/>
-	<advance width="1295"/>
+	<advance width="1259"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="8" y="472" type="line"/>
-			<point x="1102" y="472" type="line"/>
-			<point x="1093" y="439"/>
-			<point x="1089" y="405"/>
-			<point x="1089" y="360" type="curve"/>
-			<point x="1089" y="0" type="line"/>
-			<point x="1161" y="0" type="line"/>
-			<point x="1161" y="472" type="line"/>
-			<point x="1255" y="472" type="line"/>
-			<point x="1255" y="554" type="line"/>
-			<point x="8" y="554" type="line"/>
+			<point name="hintRef0000" x="11" y="462" type="line"/>
+			<point x="974" y="462" type="line"/>
+			<point x="959" y="429"/>
+			<point x="954" y="383"/>
+			<point x="954" y="328" type="curve"/>
+			<point x="954" y="0" type="line"/>
+			<point x="1036" y="0" type="line"/>
+			<point x="1036" y="462" type="line"/>
+			<point x="1229" y="462" type="line"/>
+			<point x="1229" y="534" type="line"/>
+			<point x="11" y="534" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -25,16 +25,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 472 82</string>
-							<string>vstem 1089 72</string>
+							<string>hstem 462 72</string>
+							<string>vstem 954 82</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w1295l8472l110247210934391089405c1089360l10890l11610l1161472l1255472l1255554l8554</string>
+				<string>w1259l11462l974462959429954383c954328l9540l10360l1036462l1229462l1229534l11534</string>
 			</dict>
 		</dict>
 	</lib>

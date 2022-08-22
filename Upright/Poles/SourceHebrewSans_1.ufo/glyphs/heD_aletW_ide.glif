@@ -1,32 +1,30 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="heDaletWide" format="2">
-	<unicode hex="FB22"/>
-	<advance width="1338"/>
-	<outline>
-		<contour>
-			<point x="14" y="396" type="line"/>
-			<point x="1304" y="396" type="line"/>
-			<point x="1304" y="568" type="line"/>
-			<point x="14" y="568" type="line"/>
-		</contour>
-		<contour>
-			<point x="1064" y="0" type="line"/>
-			<point x="1212" y="0" type="line"/>
-			<point x="1212" y="396" type="line"/>
-			<point x="1088" y="396" type="line"/>
-			<point x="1074" y="352"/>
-			<point x="1064" y="306"/>
-			<point x="1064" y="246" type="curve" smooth="yes"/>
-		</contour>
-	</outline>
-	<anchor name="belowSecondaryHE" x="1140" y="-22"/>
-	<anchor name="aboveHE" x="630" y="590"/>
-	<anchor name="centerHE" x="540" y="220"/>
-	<anchor name="aboveLeftHE" x="-10" y="590"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,0,0,1</string>
-		</dict>
-	</lib>
+  <advance width="1310"/>
+  <unicode hex="FB22"/>
+  <anchor x="1160" y="-22" name="belowSecondaryHE"/>
+  <anchor x="650" y="590" name="aboveHE"/>
+  <anchor x="560" y="220" name="centerHE"/>
+  <anchor x="10" y="590" name="aboveLeftHE"/>
+  <outline>
+    <contour>
+      <point x="922" y="0" type="line"/>
+      <point x="1094" y="0" type="line"/>
+      <point x="1094" y="400" type="line"/>
+      <point x="1286" y="400" type="line"/>
+      <point x="1286" y="548" type="line"/>
+      <point x="24" y="548" type="line"/>
+      <point x="24" y="400" type="line"/>
+      <point x="966" y="400" type="line"/>
+      <point x="938" y="354"/>
+      <point x="922" y="278"/>
+      <point x="922" y="190" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>1,1,0.4,1</string>
+    </dict>
+  </lib>
 </glyph>

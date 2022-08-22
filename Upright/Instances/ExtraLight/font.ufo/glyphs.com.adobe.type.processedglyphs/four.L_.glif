@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="four.L" format="2">
+	<advance width="486"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="76" y="190" type="line"/>
+			<point x="276" y="450" type="line"/>
+			<point x="297" y="479"/>
+			<point x="315" y="503"/>
+			<point x="332" y="528" type="curve"/>
+			<point x="336" y="528" type="line"/>
+			<point x="334" y="499"/>
+			<point x="330" y="447"/>
+			<point x="330" y="418" type="curve"/>
+			<point x="330" y="190" type="line"/>
+		</contour>
+		<contour>
+			<point x="330" y="0" type="line"/>
+			<point x="358" y="0" type="line"/>
+			<point x="358" y="162" type="line"/>
+			<point x="456" y="162" type="line"/>
+			<point x="456" y="190" type="line"/>
+			<point x="358" y="190" type="line"/>
+			<point x="358" y="572" type="line"/>
+			<point x="338" y="572" type="line"/>
+			<point x="36" y="178" type="line"/>
+			<point x="36" y="162" type="line"/>
+			<point x="330" y="162" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 162 28</string>
+							<string>hstem 528 44</string>
+							<string>vstem 330 28</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c820096a0800b2862d39efc00c43e4765f83cf7cb4ca3162dba02285a2d597ae6a08954bedc9b2c6631d526a3774e385ad2f4ec41aa982b0dc656e117e6308a5</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heBet" format="2">
 	<unicode hex="05D1"/>
-	<advance width="525"/>
+	<advance width="496"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="53" y="0" type="line"/>
-			<point x="482" y="0" type="line"/>
-			<point x="482" y="40" type="line"/>
-			<point x="419" y="40" type="line"/>
-			<point x="423" y="129"/>
-			<point x="428" y="204"/>
-			<point x="428" y="300" type="curve"/>
-			<point x="428" y="481"/>
-			<point x="356" y="548"/>
-			<point x="217" y="548" type="curve"/>
-			<point x="73" y="548" type="line"/>
-			<point x="73" y="508" type="line"/>
-			<point x="201" y="508" type="line"/>
-			<point x="325" y="508"/>
-			<point x="383" y="457"/>
-			<point x="383" y="291" type="curve"/>
-			<point x="383" y="198"/>
-			<point x="381" y="131"/>
-			<point x="376" y="40" type="curve"/>
-			<point x="53" y="40" type="line"/>
+			<point name="hintRef0000" x="54" y="0" type="line"/>
+			<point x="453" y="0" type="line"/>
+			<point x="453" y="40" type="line"/>
+			<point x="388" y="40" type="line"/>
+			<point x="392" y="128"/>
+			<point x="397" y="198"/>
+			<point x="397" y="290" type="curve"/>
+			<point x="397" y="462"/>
+			<point x="327" y="528"/>
+			<point x="192" y="528" type="curve"/>
+			<point x="73" y="528" type="line"/>
+			<point x="73" y="488" type="line"/>
+			<point x="182" y="488" type="line"/>
+			<point x="297" y="488"/>
+			<point x="353" y="440"/>
+			<point x="353" y="285" type="curve"/>
+			<point x="353" y="194"/>
+			<point x="350" y="128"/>
+			<point x="345" y="40" type="curve"/>
+			<point x="54" y="40" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -34,17 +34,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 40</string>
-							<string>hstem 508 40</string>
-							<string>vstem 383 45</string>
+							<string>hstem 488 40</string>
+							<string>vstem 353 44</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w525l530l4820l48240l41940423129428204c428300428481356548c217548l73548l73508l201508325508383457c383291383198381131c37640l5340</string>
+				<string>w496l540l4530l45340l38840392128397198c397290397462327528c192528l73528l73488l182488297488353440c353285353194350128c34540l5440</string>
 			</dict>
 		</dict>
 	</lib>

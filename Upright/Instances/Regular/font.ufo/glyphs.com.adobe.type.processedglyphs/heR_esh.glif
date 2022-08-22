@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heResh" format="2">
 	<unicode hex="05E8"/>
-	<advance width="474"/>
+	<advance width="448"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="302" y="0" type="line"/>
-			<point x="384" y="0" type="line"/>
-			<point x="384" y="351" type="line"/>
-			<point x="384" y="499"/>
-			<point x="310" y="554"/>
-			<point x="197" y="554" type="curve"/>
-			<point x="8" y="554" type="line"/>
-			<point x="8" y="482" type="line"/>
-			<point x="157" y="482" type="line"/>
-			<point x="246" y="482"/>
-			<point x="302" y="446"/>
-			<point x="302" y="327" type="curve"/>
+			<point name="hintRef0000" x="279" y="0" type="line"/>
+			<point x="362" y="0" type="line"/>
+			<point x="362" y="333" type="line"/>
+			<point x="362" y="478"/>
+			<point x="287" y="534"/>
+			<point x="174" y="534" type="curve"/>
+			<point x="11" y="534" type="line"/>
+			<point x="11" y="462" type="line"/>
+			<point x="152" y="462" type="line"/>
+			<point x="233" y="462"/>
+			<point x="279" y="431"/>
+			<point x="279" y="324" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="192" y="590"/>
-	<anchor name="belowSecondaryHE" x="351" y="-27"/>
-	<anchor name="centerHE" x="150" y="245"/>
-	<anchor name="aboveLeftHE" x="-4" y="590"/>
+	<anchor name="aboveHE" x="203" y="583"/>
+	<anchor name="belowSecondaryHE" x="362" y="-27"/>
+	<anchor name="centerHE" x="161" y="245"/>
+	<anchor name="aboveLeftHE" x="7" y="583"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -30,16 +30,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 482 72</string>
-							<string>vstem 302 82</string>
+							<string>hstem 462 72</string>
+							<string>vstem 279 83</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w474l3020l3840l384351384499310554c197554l8554l8482l157482246482302446c302327</string>
+				<string>w448l2790l3620l362333362478287534c174534l11534l11462l152462233462279431c279324</string>
 			</dict>
 		</dict>
 	</lib>

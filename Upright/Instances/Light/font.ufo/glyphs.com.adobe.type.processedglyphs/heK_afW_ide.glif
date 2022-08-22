@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heKafWide" format="2">
 	<unicode hex="FB24"/>
-	<advance width="1321"/>
+	<advance width="1285"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="53" y="0" type="line"/>
-			<point x="1206" y="0" type="line"/>
-			<point x="1218" y="98"/>
-			<point x="1228" y="190"/>
-			<point x="1228" y="300" type="curve"/>
-			<point x="1228" y="481"/>
-			<point x="1155" y="548"/>
-			<point x="1017" y="548" type="curve"/>
-			<point x="73" y="548" type="line"/>
-			<point x="73" y="504" type="line"/>
-			<point x="1004" y="504" type="line"/>
-			<point x="1128" y="504"/>
-			<point x="1188" y="452"/>
-			<point x="1188" y="285" type="curve"/>
-			<point x="1188" y="194"/>
-			<point x="1180" y="121"/>
-			<point x="1170" y="42" type="curve"/>
-			<point x="53" y="42" type="line"/>
+			<point name="hintRef0000" x="54" y="0" type="line"/>
+			<point x="1163" y="0" type="line"/>
+			<point x="1182" y="96"/>
+			<point x="1193" y="183"/>
+			<point x="1193" y="289" type="curve"/>
+			<point x="1193" y="462"/>
+			<point x="1120" y="528"/>
+			<point x="980" y="528" type="curve"/>
+			<point x="64" y="528" type="line"/>
+			<point x="64" y="488" type="line"/>
+			<point x="967" y="488" type="line"/>
+			<point x="1090" y="488"/>
+			<point x="1149" y="440"/>
+			<point x="1149" y="284" type="curve"/>
+			<point x="1149" y="192"/>
+			<point x="1142" y="121"/>
+			<point x="1125" y="40" type="curve"/>
+			<point x="54" y="40" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveHE" x="624" y="590"/>
@@ -36,17 +36,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 42</string>
-							<string>hstem 504 44</string>
-							<string>vstem 1188 40</string>
+							<string>hstem 0 40</string>
+							<string>hstem 488 40</string>
+							<string>vstem 1149 44</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w1321l530l120601218981228190c122830012284811155548c1017548l73548l73504l100450411285041188452c118828511881941180121c117042l5342</string>
+				<string>w1285l540l116301182961193183c119328911934621120528c980528l64528l64488l96748810904881149440c114928411491921142121c112540l5440</string>
 			</dict>
 		</dict>
 	</lib>

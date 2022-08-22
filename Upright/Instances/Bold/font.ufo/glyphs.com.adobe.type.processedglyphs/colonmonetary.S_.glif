@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="colonmonetary.S" format="2">
+	<unicode hex="20A1"/>
 	<advance width="528"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="336" y="447" type="curve"/>
+			<point name="hintRef0000" x="336" y="447" type="curve"/>
 			<point x="343" y="447"/>
 			<point x="350" y="447"/>
 			<point x="357" y="445" type="curve"/>
@@ -17,7 +18,7 @@
 		</contour>
 		<contour>
 			<point x="194" y="-106" type="line"/>
-			<point x="243" y="-114" type="line"/>
+			<point name="hintRef0001" x="243" y="-114" type="line"/>
 			<point x="257" y="-3" type="line"/>
 			<point x="270" y="-6"/>
 			<point x="284" y="-9"/>
@@ -43,7 +44,7 @@
 			<point x="436" y="670" type="line"/>
 			<point x="387" y="678" type="line"/>
 			<point x="373" y="573" type="line"/>
-			<point x="360" y="575"/>
+			<point name="hintRef0002" x="360" y="575"/>
 			<point x="347" y="576"/>
 			<point x="333" y="576" type="curve"/>
 			<point x="345" y="670" type="line"/>
@@ -74,7 +75,25 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 447 129</string>
+							<string>vstem 56 124</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -114 792</string>
+							<string>vstem 56 124</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 447 129</string>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="j" format="2">
+	<unicode hex="006A"/>
+	<advance width="222"/>
+	<outline>
+		<contour>
+			<point x="28" y="-234" type="curve" smooth="yes"/>
+			<point x="94" y="-234"/>
+			<point x="126" y="-194"/>
+			<point x="126" y="-102" type="curve" smooth="yes"/>
+			<point x="126" y="478" type="line"/>
+			<point x="96" y="478" type="line"/>
+			<point x="96" y="-98" type="line" smooth="yes"/>
+			<point x="96" y="-160"/>
+			<point x="86" y="-206"/>
+			<point x="30" y="-206" type="curve" smooth="yes"/>
+			<point x="12" y="-206"/>
+			<point x="-10" y="-200"/>
+			<point x="-22" y="-196" type="curve"/>
+			<point x="-30" y="-220" type="line"/>
+			<point x="-16" y="-228"/>
+			<point x="10" y="-234"/>
+		</contour>
+		<component base="dotaccentcmb" xOffset="110"/>
+	</outline>
+	<anchor name="aboveLC" x="110" y="682"/>
+	<anchor name="belowLC" x="50" y="-222"/>
+	<lib>
+		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
+			<key>public.markColor</key>
+			<string>0.79412,0.3,1,1</string>
+		</dict>
+	</lib>
+</glyph>

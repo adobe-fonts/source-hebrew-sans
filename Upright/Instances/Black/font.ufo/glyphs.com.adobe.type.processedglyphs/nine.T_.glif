@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nine.T" format="2">
+	<advance width="540"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="190" y="400" type="curve"/>
+			<point x="190" y="444"/>
+			<point x="218" y="472"/>
+			<point x="256" y="472" type="curve"/>
+			<point x="295" y="472"/>
+			<point x="327" y="449"/>
+			<point x="337" y="371" type="curve"/>
+			<point x="312" y="347"/>
+			<point x="284" y="336"/>
+			<point x="252" y="336" type="curve"/>
+			<point x="214" y="336"/>
+			<point x="190" y="358"/>
+		</contour>
+		<contour>
+			<point x="224" y="-12" type="curve"/>
+			<point x="369" y="-12"/>
+			<point x="498" y="84"/>
+			<point x="498" y="312" type="curve"/>
+			<point x="498" y="526"/>
+			<point x="374" y="600"/>
+			<point x="252" y="600" type="curve"/>
+			<point x="136" y="600"/>
+			<point x="42" y="528"/>
+			<point x="42" y="396" type="curve"/>
+			<point x="42" y="270"/>
+			<point x="126" y="212"/>
+			<point x="224" y="212" type="curve"/>
+			<point x="265" y="212"/>
+			<point x="305" y="222"/>
+			<point x="335" y="244" type="curve"/>
+			<point x="319" y="152"/>
+			<point x="270" y="126"/>
+			<point x="214" y="126" type="curve"/>
+			<point x="174" y="126"/>
+			<point x="148" y="130"/>
+			<point x="102" y="148" type="curve"/>
+			<point x="64" y="24" type="line"/>
+			<point x="122" y="-6"/>
+			<point x="162" y="-12"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 138</string>
+							<string>hstem 212 124</string>
+							<string>hstem 472 128</string>
+							<string>vstem 42 148</string>
+							<string>vstem 337 161</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>faf85c623207c252afe196a7cea686f0bee769e251895fb8c08f0e01179647a6771ffc29cd97120dbf865c3741f6aa13b35b1b9b6acd3d66d15a1510561d891d</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

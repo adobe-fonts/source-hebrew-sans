@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pn20" format="2">
+	<unicode hex="10918"/>
 	<advance width="452"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="96" y="-12" type="line"/>
+			<point name="hintRef0000" x="96" y="-12" type="line"/>
 			<point x="282" y="-8"/>
 			<point x="383" y="64"/>
 			<point x="383" y="160" type="curve"/>
 			<point x="383" y="218"/>
 			<point x="338" y="264"/>
 			<point x="244" y="281" type="curve"/>
-			<point name="hintSet0003" x="327" y="305"/>
+			<point name="hintRef0001" x="327" y="305"/>
 			<point x="365" y="366"/>
 			<point x="365" y="428" type="curve"/>
 			<point x="365" y="508"/>
@@ -24,7 +25,7 @@
 			<point x="250" y="300"/>
 			<point x="133" y="298" type="curve"/>
 			<point x="133" y="258" type="line"/>
-			<point name="hintSet0009" x="274" y="258"/>
+			<point name="hintRef0002" x="274" y="258"/>
 			<point x="337" y="221"/>
 			<point x="337" y="160" type="curve"/>
 			<point x="337" y="87"/>
@@ -40,7 +41,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 43</string>
@@ -51,7 +52,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0003</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 43</string>
@@ -62,7 +63,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0009</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 43</string>

@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heKafWide" format="2">
 	<unicode hex="FB24"/>
-	<advance width="1316"/>
+	<advance width="1282"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="54" y="0" type="line"/>
-			<point x="1198" y="0" type="line"/>
-			<point x="1210" y="98"/>
-			<point x="1220" y="190"/>
-			<point x="1220" y="300" type="curve"/>
-			<point x="1220" y="480"/>
-			<point x="1148" y="546"/>
-			<point x="1012" y="546" type="curve"/>
-			<point x="74" y="546" type="line"/>
-			<point x="74" y="516" type="line"/>
-			<point x="1006" y="516" type="line"/>
-			<point x="1130" y="516"/>
-			<point x="1192" y="464"/>
-			<point x="1192" y="294" type="curve"/>
-			<point x="1192" y="195"/>
-			<point x="1184" y="115"/>
-			<point x="1173" y="28" type="curve"/>
+			<point name="hintRef0000" x="54" y="0" type="line"/>
+			<point x="1154" y="0" type="line"/>
+			<point x="1174" y="94"/>
+			<point x="1186" y="182"/>
+			<point x="1186" y="290" type="curve"/>
+			<point x="1186" y="463"/>
+			<point x="1114" y="526"/>
+			<point x="978" y="526" type="curve"/>
+			<point x="64" y="526" type="line"/>
+			<point x="64" y="498" type="line"/>
+			<point x="970" y="498" type="line"/>
+			<point x="1094" y="498"/>
+			<point x="1156" y="448"/>
+			<point x="1156" y="286" type="curve"/>
+			<point x="1156" y="188"/>
+			<point x="1148" y="112"/>
+			<point x="1130" y="28" type="curve"/>
 			<point x="54" y="28" type="line"/>
 		</contour>
 	</outline>
@@ -36,17 +36,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 28</string>
-							<string>hstem 516 30</string>
-							<string>vstem 1192 28</string>
+							<string>hstem 498 28</string>
+							<string>vstem 1156 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w1316l540l119801210981220190c122030012204801148546c1012546l74546l74516l100651611305161192464c119229411921951184115c117328l5428</string>
+				<string>w1282l540l115401174941186182c118629011864631114526c978526l64526l64498l97049810944981156448c115628611561881148112c113028l5428</string>
 			</dict>
 		</dict>
 	</lib>

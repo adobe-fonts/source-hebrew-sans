@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pnword" format="2">
+	<unicode hex="1091F"/>
 	<advance width="320"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="160" y="162" type="curve"/>
-			<point x="218" y="162"/>
-			<point x="260" y="208"/>
-			<point x="260" y="266" type="curve"/>
-			<point x="260" y="324"/>
-			<point x="218" y="370"/>
-			<point x="160" y="370" type="curve"/>
-			<point x="102" y="370"/>
-			<point x="60" y="324"/>
-			<point x="60" y="266" type="curve"/>
-			<point x="60" y="208"/>
-			<point x="102" y="162"/>
+			<point name="hintRef0000" x="160" y="152" type="curve"/>
+			<point x="218" y="152"/>
+			<point x="260" y="198"/>
+			<point x="260" y="256" type="curve"/>
+			<point x="260" y="314"/>
+			<point x="218" y="360"/>
+			<point x="160" y="360" type="curve"/>
+			<point x="102" y="360"/>
+			<point x="60" y="314"/>
+			<point x="60" y="256" type="curve"/>
+			<point x="60" y="198"/>
+			<point x="102" y="152"/>
 		</contour>
 	</outline>
 	<lib>
@@ -25,16 +26,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 162 208</string>
+							<string>hstem 152 208</string>
 							<string>vstem 60 200</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w320c160162218162260208c260266260324218370c16037010237060324c6026660208102162</string>
+				<string>w320c160152218152260198c260256260314218360c16036010236060314c6025660198102152</string>
 			</dict>
 		</dict>
 	</lib>

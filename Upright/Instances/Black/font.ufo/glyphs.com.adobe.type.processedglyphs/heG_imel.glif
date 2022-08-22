@@ -4,26 +4,27 @@
 	<advance width="430"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="216" y="0" type="line"/>
+			<point name="hintRef0000" x="216" y="0" type="line"/>
 			<point x="388" y="0" type="line"/>
-			<point x="354" y="388" type="line"/>
-			<point x="344" y="506"/>
-			<point x="292" y="568"/>
-			<point x="162" y="568" type="curve"/>
-			<point x="64" y="568" type="line"/>
-			<point x="64" y="420" type="line"/>
-			<point x="108" y="420" type="line"/>
-			<point x="156" y="420"/>
-			<point x="187" y="392"/>
-			<point x="192" y="330" type="curve"/>
-			<point x="201" y="210" type="line"/>
-			<point x="169" y="173"/>
-			<point x="112" y="156"/>
-			<point x="44" y="152" type="curve"/>
+			<point x="356" y="338" type="line"/>
+			<point x="344" y="470"/>
+			<point x="284" y="548"/>
+			<point x="152" y="548" type="curve"/>
+			<point x="64" y="548" type="line"/>
+			<point x="64" y="400" type="line"/>
+			<point x="108" y="400" type="line"/>
+			<point x="162" y="400"/>
+			<point x="186" y="376"/>
+			<point x="192" y="310" type="curve"/>
+			<point x="196" y="255" type="line"/>
+			<point x="196" y="256" type="line"/>
+			<point x="194" y="184"/>
+			<point x="124" y="150"/>
+			<point x="44" y="146" type="curve"/>
 			<point x="44" y="-8" type="line"/>
-			<point x="114" y="-5"/>
-			<point x="174" y="30"/>
-			<point x="211" y="75" type="curve"/>
+			<point x="123" y="-7"/>
+			<point x="182" y="34"/>
+			<point x="209" y="89" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -34,17 +35,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -8 160</string>
-							<string>hstem 420 148</string>
+							<string>hstem -8 154</string>
+							<string>hstem 400 148</string>
 							<string>vstem 44 344</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w430l2160l3880l354388344506292568c162568l64568l64420l108420156420187392c192330l201210169173112156c44152l44-8114-517430c21175</string>
+				<string>faed37a444b83d654e40e8d93944cdcffc8516ab1f9950e21eb0f23f75f36c16ac06e4faefd0dfeaafcc9c4c5d94a8db76f07b59d7199b02da065cee949805a9</string>
 			</dict>
 		</dict>
 	</lib>

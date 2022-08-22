@@ -4,25 +4,25 @@
 	<advance width="275"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="95" y="351" type="line"/>
-			<point x="178" y="394"/>
-			<point x="220" y="460"/>
-			<point x="220" y="547" type="curve"/>
-			<point x="220" y="617"/>
-			<point x="192" y="658"/>
-			<point x="141" y="658" type="curve"/>
-			<point x="103" y="658"/>
-			<point x="76" y="631"/>
-			<point x="76" y="589" type="curve"/>
-			<point x="76" y="550"/>
-			<point x="106" y="527"/>
-			<point x="141" y="527" type="curve"/>
-			<point x="144" y="527"/>
-			<point x="147" y="527"/>
-			<point x="150" y="528" type="curve"/>
-			<point x="150" y="470"/>
-			<point x="122" y="434"/>
-			<point x="67" y="402" type="curve"/>
+			<point name="hintRef0000" x="95" y="339" type="line"/>
+			<point x="178" y="382"/>
+			<point x="220" y="448"/>
+			<point x="220" y="535" type="curve"/>
+			<point x="220" y="605"/>
+			<point x="192" y="646"/>
+			<point x="141" y="646" type="curve"/>
+			<point x="103" y="646"/>
+			<point x="76" y="619"/>
+			<point x="76" y="577" type="curve"/>
+			<point x="76" y="538"/>
+			<point x="106" y="515"/>
+			<point x="141" y="515" type="curve"/>
+			<point x="144" y="515"/>
+			<point x="147" y="515"/>
+			<point x="150" y="516" type="curve"/>
+			<point x="150" y="458"/>
+			<point x="122" y="422"/>
+			<point x="67" y="390" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -33,16 +33,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 527 131</string>
+							<string>hstem 515 131</string>
 							<string>vstem 150 70</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w275l95351178394220460c220547220617192658c14165810365876631c7658976550106527c141527144527147527c150528150470122434c67402</string>
+				<string>w275l95339178382220448c220535220605192646c14164610364676619c7657776538106515c141515144515147515c150516150458122422c67390</string>
 			</dict>
 		</dict>
 	</lib>

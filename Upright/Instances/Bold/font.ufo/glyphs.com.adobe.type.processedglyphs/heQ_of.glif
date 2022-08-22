@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heQof" format="2">
 	<unicode hex="05E7"/>
-	<advance width="619"/>
+	<advance width="617"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="367" y="-12" type="line"/>
-			<point x="509" y="138"/>
-			<point x="577" y="267"/>
-			<point x="577" y="406" type="curve"/>
-			<point x="577" y="511"/>
-			<point x="527" y="564"/>
-			<point x="374" y="564" type="curve"/>
-			<point x="69" y="564" type="line"/>
-			<point x="69" y="437" type="line"/>
-			<point x="335" y="437" type="line"/>
-			<point x="400" y="437"/>
-			<point x="425" y="421"/>
-			<point x="425" y="357" type="curve"/>
-			<point x="425" y="267"/>
-			<point x="381" y="168"/>
-			<point x="277" y="71" type="curve"/>
+			<point name="hintRef0000" x="372" y="-12" type="line"/>
+			<point x="508" y="109"/>
+			<point x="576" y="238"/>
+			<point x="576" y="388" type="curve"/>
+			<point x="576" y="485"/>
+			<point x="511" y="544"/>
+			<point x="366" y="544" type="curve"/>
+			<point x="69" y="544" type="line"/>
+			<point x="69" y="417" type="line"/>
+			<point x="327" y="417" type="line"/>
+			<point x="405" y="417"/>
+			<point x="425" y="401"/>
+			<point x="425" y="339" type="curve"/>
+			<point x="425" y="238"/>
+			<point x="379" y="149"/>
+			<point x="282" y="71" type="curve"/>
 		</contour>
 		<contour>
 			<point x="98" y="-164" type="line"/>
 			<point x="245" y="-164" type="line"/>
-			<point x="245" y="339" type="line"/>
-			<point x="135" y="339" type="line"/>
-			<point x="112" y="300"/>
-			<point x="98" y="237"/>
-			<point x="98" y="183" type="curve"/>
+			<point x="245" y="323" type="line"/>
+			<point x="135" y="323" type="line"/>
+			<point x="111" y="280"/>
+			<point x="98" y="213"/>
+			<point x="98" y="134" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="313" y="590"/>
+	<anchor name="aboveHE" x="313" y="574"/>
 	<anchor name="belowLeftHE" x="258" y="-23"/>
 	<anchor name="centerHE" x="315" y="304"/>
-	<anchor name="aboveLeftHE" x="33" y="590"/>
+	<anchor name="aboveLeftHE" x="33" y="574"/>
 	<anchor name="belowLeftHECXT" x="339" y="-23"/>
 	<lib>
 		<dict>
@@ -44,17 +44,18 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 437 127</string>
+							<string>hstem -143 -21</string>
+							<string>hstem 417 127</string>
 							<string>vstem 98 147</string>
-							<string>vstem 425 152</string>
+							<string>vstem 425 151</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>fd9f6f5072816d40174306af2fb746a5c778ae5401317c3886074443b5325075af00ef600cdd66e4d536ba28dd14c2b7052887e0e13aac30e2392725a2a714ee</string>
+				<string>48d4cad0e4d72dcd720d547d05a1e5e90c8020d4599a4242f3cce7e686cf3a96c30ff886ac96c0be78ef06bf85bc328e9df1a1caeb86f5f23b09d71f49faa1dd</string>
 			</dict>
 		</dict>
 	</lib>

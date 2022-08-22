@@ -1,32 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="heDalet" format="2">
-	<unicode hex="05D3"/>
-	<advance width="470"/>
-	<outline>
-		<contour>
-			<point x="4" y="518" type="line"/>
-			<point x="426" y="518" type="line"/>
-			<point x="426" y="546" type="line"/>
-			<point x="4" y="546" type="line"/>
-		</contour>
-		<contour>
-			<point x="302" y="0" type="line"/>
-			<point x="332" y="0" type="line"/>
-			<point x="332" y="518" type="line"/>
-			<point x="308" y="518" type="line"/>
-			<point x="302" y="492"/>
-			<point x="302" y="464"/>
-			<point x="302" y="428" type="curve" smooth="yes"/>
-		</contour>
-	</outline>
-	<anchor name="aboveHE" x="210" y="590"/>
-	<anchor name="belowSecondaryHE" x="320" y="-30"/>
-	<anchor name="centerHE" x="160" y="260"/>
-	<anchor name="aboveLeftHE" x="0" y="590"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,0,1</string>
-		</dict>
-	</lib>
+  <advance width="430"/>
+  <unicode hex="05D3"/>
+  <anchor x="210" y="590" name="aboveHE"/>
+  <anchor x="320" y="-30" name="belowSecondaryHE"/>
+  <anchor x="160" y="260" name="centerHE"/>
+  <anchor x="0" y="590" name="aboveLeftHE"/>
+  <outline>
+    <contour>
+      <point x="272" y="0" type="line"/>
+      <point x="302" y="0" type="line"/>
+      <point x="302" y="498" type="line"/>
+      <point x="396" y="498" type="line"/>
+      <point x="396" y="526" type="line"/>
+      <point x="4" y="526" type="line"/>
+      <point x="4" y="498" type="line"/>
+      <point x="278" y="498" type="line"/>
+      <point x="272" y="472"/>
+      <point x="272" y="444"/>
+      <point x="272" y="408" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
 </glyph>

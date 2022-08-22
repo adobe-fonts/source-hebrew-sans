@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="dollar" format="2">
-	<unicode hex="0024"/>
 	<advance width="479"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="226" y="-110" type="line"/>
+			<point name="hintRef0000" x="226" y="-110" type="line"/>
 			<point x="265" y="-110" type="line"/>
 			<point x="265" y="-11" type="line"/>
 			<point x="354" y="-2"/>
@@ -52,7 +51,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -11 38</string>

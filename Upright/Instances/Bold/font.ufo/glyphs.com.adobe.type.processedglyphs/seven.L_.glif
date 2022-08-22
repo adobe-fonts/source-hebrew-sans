@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="seven.L" format="2">
+	<advance width="516"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="157" y="0" type="curve"/>
+			<point x="304" y="0" type="line"/>
+			<point name="hintRef0001" x="316" y="228"/>
+			<point x="335" y="335"/>
+			<point x="472" y="494" type="curve"/>
+			<point x="472" y="584" type="line"/>
+			<point x="44" y="584" type="line"/>
+			<point x="44" y="460" type="line"/>
+			<point x="315" y="460" type="line"/>
+			<point x="207" y="313"/>
+			<point x="169" y="194"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 460 124</string>
+							<string>vstem 157 147</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 460 124</string>
+							<string>vstem 44 428</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w516c1570l3040316228335335c472494l472584l44584l44460l315460207313169194</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

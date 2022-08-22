@@ -4,26 +4,26 @@
 	<advance width="419"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="224" y="0" type="line"/>
+			<point name="hintRef0000" x="224" y="0" type="line"/>
 			<point x="371" y="0" type="line"/>
-			<point x="337" y="394" type="line"/>
-			<point x="327" y="505"/>
-			<point x="278" y="564"/>
-			<point x="157" y="564" type="curve"/>
-			<point x="66" y="564" type="line"/>
-			<point x="66" y="437" type="line"/>
-			<point x="111" y="437" type="line"/>
-			<point x="163" y="437"/>
-			<point x="194" y="409"/>
-			<point x="199" y="344" type="curve"/>
-			<point x="210" y="198" type="line"/>
-			<point x="178" y="155"/>
-			<point x="117" y="133"/>
-			<point x="46" y="129" type="curve"/>
+			<point x="338" y="349" type="line"/>
+			<point x="327" y="472"/>
+			<point x="271" y="544"/>
+			<point x="149" y="544" type="curve"/>
+			<point x="66" y="544" type="line"/>
+			<point x="66" y="417" type="line"/>
+			<point x="111" y="417" type="line"/>
+			<point x="168" y="417"/>
+			<point x="193" y="393"/>
+			<point x="199" y="324" type="curve"/>
+			<point x="205" y="246" type="line"/>
+			<point x="201" y="170"/>
+			<point x="128" y="129"/>
+			<point x="46" y="124" type="curve"/>
 			<point x="46" y="-8" type="line"/>
-			<point x="119" y="-5"/>
-			<point x="182" y="33"/>
-			<point x="218" y="81" type="curve"/>
+			<point x="127" y="-6"/>
+			<point x="189" y="39"/>
+			<point x="216" y="98" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -34,17 +34,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -8 137</string>
-							<string>hstem 437 127</string>
+							<string>hstem -8 132</string>
+							<string>hstem 417 127</string>
 							<string>vstem 46 325</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w419l2240l3710l337394327505278564c157564l66564l66437l111437163437194409c199344l210198178155117133c46129l46-8119-518233c21881</string>
+				<string>w419l2240l3710l338349327472271544c149544l66544l66417l111417168417193393c199324l205246201170128129c46124l46-8127-618939c21698</string>
 			</dict>
 		</dict>
 	</lib>

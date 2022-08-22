@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heAlefWide" format="2">
 	<unicode hex="FB21"/>
-	<advance width="1418"/>
+	<advance width="1378"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="1263" y="-9" type="curve"/>
-			<point x="1410" y="29" type="line"/>
-			<point x="1332" y="59"/>
-			<point x="1260" y="86"/>
-			<point x="1194" y="111" type="curve"/>
-			<point x="1335" y="252"/>
-			<point x="1382" y="325"/>
-			<point x="1382" y="434" type="curve"/>
-			<point x="1382" y="523"/>
-			<point x="1337" y="559"/>
-			<point x="1235" y="559" type="curve"/>
-			<point name="hintSet0005" x="1158" y="559" type="line"/>
-			<point x="1158" y="444" type="line"/>
-			<point name="hintSet0007" x="1191" y="444" type="line"/>
-			<point x="1257" y="444"/>
-			<point x="1282" y="428"/>
-			<point x="1282" y="389" type="curve"/>
-			<point x="1282" y="334"/>
-			<point x="1242" y="262"/>
-			<point x="1119" y="141" type="curve"/>
-			<point x="726" y="294"/>
-			<point x="533" y="386"/>
-			<point x="191" y="566" type="curve"/>
-			<point x="46" y="534" type="line"/>
-			<point x="100" y="504"/>
-			<point x="151" y="476"/>
-			<point x="200" y="450" type="curve"/>
-			<point x="112" y="347"/>
-			<point x="72" y="217"/>
-			<point x="72" y="52" type="curve"/>
-			<point x="72" y="34"/>
-			<point x="72" y="18"/>
+			<point name="hintRef0000" x="1239" y="-9" type="curve"/>
+			<point x="1353" y="42" type="line"/>
+			<point x="1286" y="68"/>
+			<point x="1221" y="93"/>
+			<point x="1158" y="118" type="curve"/>
+			<point x="1272" y="244"/>
+			<point x="1332" y="339"/>
+			<point x="1332" y="418" type="curve"/>
+			<point x="1332" y="498"/>
+			<point x="1292" y="539"/>
+			<point x="1182" y="539" type="curve"/>
+			<point x="1035" y="539" type="line"/>
+			<point x="1035" y="439" type="line"/>
+			<point x="1148" y="439" type="line"/>
+			<point x="1197" y="439"/>
+			<point x="1214" y="424"/>
+			<point x="1214" y="386" type="curve"/>
+			<point x="1214" y="334"/>
+			<point x="1176" y="263"/>
+			<point x="1074" y="151" type="curve"/>
+			<point x="729" y="287"/>
+			<point x="439" y="414"/>
+			<point x="162" y="546" type="curve"/>
+			<point x="51" y="501" type="line"/>
+			<point x="104" y="475"/>
+			<point x="156" y="450"/>
+			<point x="208" y="426" type="curve"/>
+			<point x="112" y="324"/>
+			<point x="72" y="204"/>
+			<point x="72" y="48" type="curve"/>
+			<point x="72" y="31"/>
+			<point x="72" y="17"/>
 			<point x="74" y="0" type="curve"/>
-			<point x="192" y="0" type="line"/>
-			<point x="188" y="32"/>
-			<point x="185" y="63"/>
-			<point x="185" y="92" type="curve"/>
-			<point x="185" y="214"/>
-			<point x="200" y="305"/>
-			<point x="261" y="417" type="curve"/>
-			<point x="605" y="235"/>
-			<point x="839" y="132"/>
+			<point x="195" y="0" type="line"/>
+			<point x="190" y="30"/>
+			<point x="187" y="60"/>
+			<point x="187" y="88" type="curve"/>
+			<point x="187" y="202"/>
+			<point x="194" y="288"/>
+			<point x="276" y="394" type="curve"/>
+			<point x="594" y="247"/>
+			<point x="900" y="120"/>
 		</contour>
 	</outline>
 	<lib>
@@ -56,37 +56,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 444 115</string>
-							<string>vstem 72 113</string>
-							<string>vstem 1282 100</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0005</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 444 115</string>
-							<string>vstem 72 113</string>
-							<string>vstem 1158 224</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0007</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 444 115</string>
-							<string>vstem 72 113</string>
-							<string>vstem 1282 100</string>
+							<string>hstem 439 100</string>
+							<string>vstem 72 115</string>
+							<string>vstem 1214 118</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>266f6b0fe1a6f3e662829f13f9ce10a6eac5db4c80b9c696b5d01a2d39663e889356576d5b2562933c3d0045e992d18c0d735b6ab208a9f0eeb5366a404dab01</string>
+				<string>49ea447cfc0b4f00990894f717027aacbd79e3d950e4e43c9d4281809e88854307cba453d42d559270071048608495502fb70337e5547c78f36ec42ba066c6a4</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heLamed" format="2">
 	<unicode hex="05DC"/>
-	<advance width="528"/>
+	<advance width="508"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="158" y="-12" type="line"/>
-			<point x="402" y="118"/>
-			<point x="490" y="258"/>
-			<point x="490" y="408" type="curve"/>
-			<point x="490" y="514"/>
-			<point x="438" y="568"/>
-			<point x="278" y="568" type="curve"/>
-			<point x="236" y="568" type="line"/>
-			<point x="236" y="722" type="line"/>
-			<point x="64" y="722" type="line"/>
-			<point x="64" y="420" type="line"/>
-			<point x="232" y="420" type="line"/>
-			<point x="290" y="420"/>
-			<point x="312" y="406"/>
-			<point x="312" y="350" type="curve"/>
-			<point x="312" y="278"/>
-			<point x="247" y="195"/>
+			<point name="hintRef0000" x="158" y="-12" type="line"/>
+			<point x="388" y="92"/>
+			<point x="470" y="218"/>
+			<point x="470" y="388" type="curve"/>
+			<point x="470" y="486"/>
+			<point x="400" y="548"/>
+			<point x="248" y="548" type="curve"/>
+			<point x="216" y="548" type="line"/>
+			<point x="216" y="702" type="line"/>
+			<point x="44" y="702" type="line"/>
+			<point x="44" y="400" type="line"/>
+			<point x="212" y="400" type="line"/>
+			<point x="274" y="400"/>
+			<point x="294" y="388"/>
+			<point x="294" y="330" type="curve"/>
+			<point x="294" y="254"/>
+			<point x="234" y="169"/>
 			<point x="82" y="118" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="360" y="590"/>
-	<anchor name="belowLeftHE" x="150" y="-22"/>
-	<anchor name="centerHE" x="190" y="300"/>
-	<anchor name="aboveLeftHE" x="-20" y="590"/>
+	<anchor name="aboveHE" x="340" y="570"/>
+	<anchor name="belowLeftHE" x="130" y="-22"/>
+	<anchor name="centerHE" x="170" y="300"/>
+	<anchor name="aboveLeftHE" x="-40" y="570"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -36,17 +36,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 420 148</string>
-							<string>vstem 64 172</string>
-							<string>vstem 312 178</string>
+							<string>hstem 400 148</string>
+							<string>vstem 44 172</string>
+							<string>vstem 294 176</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w528l158-12402118490258c490408490514438568c278568l236568l236722l64722l64420l232420290420312406c312350312278247195c82118</string>
+				<string>w508l158-1238892470218c470388470486400548c248548l216548l216702l44702l44400l212400274400294388c294330294254234169c82118</string>
 			</dict>
 		</dict>
 	</lib>

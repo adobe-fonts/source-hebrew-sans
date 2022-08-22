@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="cent" format="2">
-	<unicode hex="00A2"/>
 	<advance width="540"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="280" y="-44" type="line"/>
+			<point name="hintRef0000" x="280" y="-44" type="line"/>
 			<point x="372" y="-44" type="line"/>
 			<point x="372" y="48" type="line"/>
 			<point x="422" y="57"/>
@@ -50,7 +49,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -44 700</string>

@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="naira.S" format="2">
+	<unicode hex="20A6"/>
 	<advance width="479"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="93" y="0" type="line"/>
+			<point name="hintRef0000" x="93" y="0" type="line"/>
 			<point x="131" y="0" type="line"/>
 			<point x="131" y="201" type="line"/>
 			<point x="251" y="201" type="line"/>
@@ -24,8 +25,8 @@
 			<point x="145" y="548" type="line"/>
 			<point x="93" y="548" type="line"/>
 			<point x="93" y="345" type="line"/>
-			<point name="hintSet0021" x="16" y="341" type="line"/>
-			<point name="hintSet0022" x="16" y="311" type="line"/>
+			<point x="16" y="341" type="line"/>
+			<point x="16" y="311" type="line"/>
 			<point x="93" y="311" type="line"/>
 			<point x="93" y="235" type="line"/>
 			<point x="16" y="231" type="line"/>
@@ -47,7 +48,7 @@
 			<point x="348" y="311" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0038" x="122" y="504" type="line"/>
+			<point name="hintRef0001" x="122" y="504" type="line"/>
 			<point x="126" y="504" type="line"/>
 			<point x="190" y="347" type="line"/>
 			<point x="191" y="345" type="line"/>
@@ -68,7 +69,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 45</string>
@@ -81,33 +82,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0021</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 45</string>
-							<string>hstem 201 34</string>
-							<string>hstem 311 32</string>
-							<string>hstem 504 44</string>
-							<string>vstem 93 38</string>
-							<string>vstem 348 38</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0022</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 45</string>
-							<string>hstem 201 34</string>
-							<string>hstem 311 34</string>
-							<string>hstem 504 44</string>
-							<string>vstem 93 38</string>
-							<string>vstem 348 38</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0038</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 45</string>

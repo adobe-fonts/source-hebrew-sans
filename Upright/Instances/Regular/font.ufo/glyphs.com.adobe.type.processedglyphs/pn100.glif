@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pn100" format="2">
+	<unicode hex="10919"/>
 	<advance width="453"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="275" y="0" type="line"/>
+			<point name="hintRef0000" x="275" y="0" type="line"/>
 			<point x="356" y="0" type="line"/>
 			<point x="356" y="518" type="line"/>
 			<point x="36" y="518" type="line"/>
@@ -19,7 +20,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 445 73</string>

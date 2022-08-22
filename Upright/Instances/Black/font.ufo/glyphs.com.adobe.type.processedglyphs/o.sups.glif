@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="o.sups" format="2">
 	<unicode hex="00BA"/>
-	<unicode hex="1D52"/>
 	<advance width="376"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="188" y="360" type="curve"/>
+			<point name="hintRef0000" x="188" y="360" type="curve"/>
 			<point x="274" y="360"/>
 			<point x="354" y="424"/>
 			<point x="354" y="533" type="curve"/>
@@ -41,7 +40,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 360 94</string>

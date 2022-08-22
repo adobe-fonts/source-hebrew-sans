@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heVav" format="2">
 	<unicode hex="05D5"/>
-	<advance width="285"/>
+	<advance width="250"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="144" y="0" type="line"/>
-			<point x="188" y="0" type="line"/>
-			<point x="188" y="388" type="line"/>
-			<point x="188" y="514"/>
-			<point x="141" y="548"/>
-			<point x="47" y="548" type="curve"/>
-			<point x="6" y="548" type="line"/>
-			<point x="6" y="508" type="line"/>
-			<point x="30" y="508" type="line"/>
-			<point x="107" y="508"/>
-			<point x="144" y="487"/>
-			<point x="144" y="379" type="curve"/>
+			<point name="hintRef0000" x="110" y="0" type="line"/>
+			<point x="154" y="0" type="line"/>
+			<point x="154" y="397" type="line"/>
+			<point x="154" y="501"/>
+			<point x="118" y="528"/>
+			<point x="32" y="528" type="curve"/>
+			<point x="15" y="528" type="line"/>
+			<point x="15" y="488" type="line"/>
+			<point x="18" y="488" type="line"/>
+			<point x="88" y="488"/>
+			<point x="110" y="472"/>
+			<point x="110" y="388" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="98" y="590"/>
-	<anchor name="belowSecondaryHE" x="166" y="-29"/>
-	<anchor name="centerHE" x="41" y="256"/>
-	<anchor name="holamHE" x="0" y="590"/>
-	<anchor name="aboveLeftHE" x="98" y="590"/>
+	<anchor name="aboveHE" x="75" y="588"/>
+	<anchor name="belowSecondaryHE" x="143" y="-29"/>
+	<anchor name="centerHE" x="18" y="256"/>
+	<anchor name="holamHE" x="-23" y="588"/>
+	<anchor name="aboveLeftHE" x="75" y="588"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -31,16 +31,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 508 40</string>
-							<string>vstem 144 44</string>
+							<string>hstem 488 40</string>
+							<string>vstem 110 44</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w285l1440l1880l188388188514141548c47548l6548l6508l30508107508144487c144379</string>
+				<string>w250l1100l1540l154397154501118528c32528l15528l15488l1848888488110472c110388</string>
 			</dict>
 		</dict>
 	</lib>

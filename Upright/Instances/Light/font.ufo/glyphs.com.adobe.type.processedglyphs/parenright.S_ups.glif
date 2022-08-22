@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="parenright.Sups" format="2">
-	<unicode hex="207E"/>
 	<advance width="219"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="68" y="285" type="line"/>
+			<point name="hintRef0000" x="68" y="285" type="line"/>
 			<point x="123" y="362"/>
 			<point x="153" y="442"/>
 			<point x="153" y="551" type="curve"/>
@@ -28,7 +27,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 285 531</string>

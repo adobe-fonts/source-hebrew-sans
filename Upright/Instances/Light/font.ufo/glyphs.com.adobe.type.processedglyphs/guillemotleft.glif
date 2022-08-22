@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="guillemotleft" format="2">
-	<unicode hex="00AB"/>
 	<advance width="399"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="180" y="72" type="line"/>
+			<point name="hintRef0000" x="180" y="72" type="line"/>
 			<point x="205" y="91" type="line"/>
 			<point x="82" y="252" type="line"/>
 			<point x="205" y="411" type="line"/>
@@ -30,7 +29,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 72 360</string>

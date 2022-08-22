@@ -4,15 +4,15 @@
 	<advance width="808"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="148" y="197" type="line"/>
-			<point x="212" y="197" type="line"/>
-			<point x="212" y="587" type="line"/>
-			<point x="160" y="587" type="line"/>
-			<point x="133" y="567"/>
-			<point x="107" y="555"/>
-			<point x="63" y="547" type="curve"/>
-			<point x="63" y="505" type="line"/>
-			<point x="148" y="505" type="line"/>
+			<point name="hintRef0000" x="148" y="171" type="line"/>
+			<point x="212" y="171" type="line"/>
+			<point x="212" y="561" type="line"/>
+			<point x="160" y="561" type="line"/>
+			<point x="133" y="541"/>
+			<point x="107" y="529"/>
+			<point x="63" y="521" type="curve"/>
+			<point x="63" y="479" type="line"/>
+			<point x="148" y="479" type="line"/>
 		</contour>
 		<contour>
 			<point x="171" y="-12" type="line"/>
@@ -54,19 +54,19 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 55</string>
 							<string>hstem 348 54</string>
-							<string>hstem 505 82</string>
+							<string>hstem 479 82</string>
 							<string>vstem 148 64</string>
 							<string>vstem 678 63</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>5b792ac5316588a6676960457aaa42949d3087ab75aeb4b9de8f12feccb2a03d064d4e8a491d39daba0740beeda2c60e87739ad233665c76f587917b9d7b2ae8</string>
+				<string>ba7738f3c59403ccc03a2fe8a824cef8004dfbe052ab23c73e69267265759a0bc3a67bf58e8fa7a73684a56836f69086b7836ce6c56eba984058238e430c95c8</string>
 			</dict>
 		</dict>
 	</lib>

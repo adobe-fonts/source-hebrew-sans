@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="questiondown" format="2">
-	<unicode hex="00BF"/>
 	<advance width="394"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="202" y="-204" type="curve"/>
+			<point name="hintRef0000" x="202" y="-204" type="curve"/>
 			<point x="270" y="-204"/>
 			<point x="320" y="-170"/>
 			<point x="358" y="-128" type="curve"/>
@@ -26,7 +25,7 @@
 			<point x="106" y="-204"/>
 		</contour>
 		<contour>
-			<point name="hintSet0009" x="212" y="412" type="curve"/>
+			<point x="212" y="412" type="curve"/>
 			<point x="230" y="412"/>
 			<point x="248" y="426"/>
 			<point x="248" y="452" type="curve"/>
@@ -48,18 +47,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -204 28</string>
-							<string>hstem 490 -20</string>
-							<string>vstem 52 32</string>
-							<string>vstem 176 72</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0009</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -204 28</string>

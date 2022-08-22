@@ -4,24 +4,24 @@
 	<advance width="456"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="102" y="-12" type="line"/>
-			<point x="306" y="114"/>
-			<point x="398" y="262"/>
-			<point x="398" y="396" type="curve"/>
-			<point x="398" y="500"/>
-			<point x="358" y="546"/>
-			<point x="236" y="546" type="curve"/>
-			<point x="84" y="546" type="line"/>
-			<point x="84" y="736" type="line"/>
-			<point x="54" y="736" type="line"/>
-			<point x="54" y="518" type="line"/>
-			<point x="226" y="518" type="line"/>
-			<point x="326" y="518"/>
-			<point x="366" y="492"/>
-			<point x="366" y="398" type="curve"/>
-			<point x="366" y="270"/>
-			<point x="287" y="139"/>
-			<point x="84" y="14" type="curve"/>
+			<point name="hintRef0000" x="122" y="-12" type="line"/>
+			<point x="312" y="106"/>
+			<point x="398" y="248"/>
+			<point x="398" y="376" type="curve"/>
+			<point x="398" y="480"/>
+			<point x="358" y="526"/>
+			<point x="236" y="526" type="curve"/>
+			<point x="84" y="526" type="line"/>
+			<point x="84" y="716" type="line"/>
+			<point x="54" y="716" type="line"/>
+			<point x="54" y="498" type="line"/>
+			<point x="226" y="498" type="line"/>
+			<point x="326" y="498"/>
+			<point x="366" y="472"/>
+			<point x="366" y="378" type="curve"/>
+			<point x="366" y="256"/>
+			<point x="294" y="126"/>
+			<point x="104" y="12" type="curve"/>
 		</contour>
 	</outline>
 	<anchor name="aboveHE" x="230" y="590"/>
@@ -36,17 +36,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 518 28</string>
+							<string>hstem 498 28</string>
 							<string>vstem 54 30</string>
 							<string>vstem 366 32</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w456l102-12306114398262c398396398500358546c236546l84546l84736l54736l54518l226518326518366492c366398366270287139c8414</string>
+				<string>w456l122-12312106398248c398376398480358526c236526l84526l84716l54716l54498l226498326498366472c366378366256294126c10412</string>
 			</dict>
 		</dict>
 	</lib>

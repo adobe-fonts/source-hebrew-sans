@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="exclamdown.S" format="2">
+	<unicode hex="00A1"/>
 	<advance width="259"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="146" y="369" type="line"/>
+			<point name="hintRef0000" x="146" y="369" type="line"/>
 			<point x="113" y="369" type="line"/>
 			<point x="107" y="64" type="line"/>
 			<point x="106" y="-30" type="line"/>
@@ -11,8 +12,8 @@
 			<point x="152" y="64" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0006" x="129" y="560" type="curve"/>
-			<point x="107" y="560"/>
+			<point x="129" y="560" type="curve"/>
+			<point name="hintRef0001" x="107" y="560"/>
 			<point x="87" y="543"/>
 			<point x="87" y="515" type="curve"/>
 			<point x="87" y="486"/>
@@ -33,7 +34,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 469 91</string>
@@ -42,7 +43,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0006</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 469 91</string>

@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="ugword" format="2">
+	<unicode hex="1039F"/>
 	<advance width="251"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="126" y="194" type="curve"/>
+			<point name="hintRef0000" x="126" y="194" type="curve"/>
 			<point x="149" y="194" type="line"/>
 			<point x="149" y="263"/>
 			<point x="162" y="321"/>
@@ -21,7 +22,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 194 151</string>

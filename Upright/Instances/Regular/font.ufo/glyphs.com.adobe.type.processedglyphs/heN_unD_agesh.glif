@@ -4,20 +4,20 @@
 	<advance width="413"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="50" y="0" type="line"/>
-			<point x="323" y="0" type="line"/>
-			<point x="323" y="377" type="line"/>
-			<point x="323" y="513"/>
-			<point x="264" y="554"/>
-			<point x="159" y="554" type="curve"/>
-			<point x="78" y="554" type="line"/>
-			<point x="78" y="481" type="line"/>
-			<point x="122" y="481" type="line"/>
-			<point x="201" y="481"/>
-			<point x="241" y="459"/>
-			<point x="241" y="353" type="curve"/>
-			<point x="241" y="72" type="line"/>
-			<point x="50" y="72" type="line"/>
+			<point name="hintRef0000" x="54" y="0" type="line"/>
+			<point x="307" y="0" type="line"/>
+			<point x="307" y="352" type="line"/>
+			<point x="307" y="491"/>
+			<point x="246" y="534"/>
+			<point x="138" y="534" type="curve"/>
+			<point x="68" y="534" type="line"/>
+			<point x="68" y="462" type="line"/>
+			<point x="116" y="462" type="line"/>
+			<point x="191" y="462"/>
+			<point x="225" y="443"/>
+			<point x="225" y="343" type="curve"/>
+			<point x="225" y="72" type="line"/>
+			<point x="54" y="72" type="line"/>
 		</contour>
 		<contour>
 			<point x="144" y="238" type="curve"/>
@@ -42,19 +42,19 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 72</string>
 							<string>hstem 238 88</string>
-							<string>hstem 481 73</string>
+							<string>hstem 462 72</string>
 							<string>vstem 99 90</string>
-							<string>vstem 241 82</string>
+							<string>vstem 225 82</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>851296666791c78221276240942776a0c1dde3e92fab0c98a24e78e685ce0857ddb1cfa89e97f70f945348390d7dcd84f7cc2350cab2ced33c40a9bb0c35e92a</string>
+				<string>0e327356e49ebf12bbcc2786cd03a89596d0ee4a753d39e6ce7b9242168c87caac830707e07c9fe86f367d0e3261c03cc5cfca75d7f41a9d3b491e2e1d09903b</string>
 			</dict>
 		</dict>
 	</lib>

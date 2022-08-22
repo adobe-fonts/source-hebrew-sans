@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="three.subs" format="2">
-	<unicode hex="2083"/>
 	<advance width="380"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="188" y="-202" type="curve"/>
+			<point name="hintRef0000" x="188" y="-202" type="curve"/>
 			<point x="270" y="-202"/>
 			<point x="344" y="-152"/>
 			<point x="344" y="-80" type="curve"/>
 			<point x="344" y="-36"/>
 			<point x="316" y="-4"/>
 			<point x="278" y="14" type="curve"/>
-			<point name="hintSet0003" x="312" y="36"/>
+			<point name="hintRef0001" x="312" y="36"/>
 			<point x="330" y="62"/>
 			<point x="330" y="102" type="curve"/>
 			<point x="330" y="170"/>
@@ -27,11 +26,11 @@
 			<point x="192" y="118"/>
 			<point x="208" y="106"/>
 			<point x="208" y="84" type="curve"/>
-			<point name="hintSet0009" x="208" y="54"/>
+			<point x="208" y="54"/>
 			<point x="181" y="44"/>
 			<point x="140" y="44" type="curve"/>
-			<point x="140" y="-26" type="line"/>
-			<point name="hintSet0011" x="197" y="-26"/>
+			<point name="hintRef0002" x="140" y="-26" type="line"/>
+			<point name="hintRef0003" x="197" y="-26"/>
 			<point x="222" y="-40"/>
 			<point x="222" y="-70" type="curve"/>
 			<point x="222" y="-94"/>
@@ -53,7 +52,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -202 94</string>
@@ -64,7 +63,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0003</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -202 94</string>
@@ -75,7 +74,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0009</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -202 94</string>
@@ -86,7 +85,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0011</string>
+						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -202 94</string>

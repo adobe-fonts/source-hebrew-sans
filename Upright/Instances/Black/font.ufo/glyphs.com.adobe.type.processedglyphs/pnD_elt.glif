@@ -4,7 +4,7 @@
 	<advance width="566"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="314" y="136" type="line"/>
+			<point name="hintRef0000" x="314" y="136" type="line"/>
 			<point x="249" y="136"/>
 			<point x="208" y="174"/>
 			<point x="208" y="264" type="curve"/>
@@ -35,9 +35,10 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -135 -21</string>
 							<string>hstem 384 148</string>
 							<string>vstem 48 160</string>
 							<string>vstem 322 172</string>

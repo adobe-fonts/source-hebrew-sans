@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="emdash" format="2">
-	<unicode hex="2014"/>
 	<advance width="800"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="43" y="206" type="line"/>
+			<point name="hintRef0000" x="43" y="206" type="line"/>
 			<point x="757" y="206" type="line"/>
 			<point x="757" y="300" type="line"/>
 			<point x="43" y="300" type="line"/>
@@ -18,7 +17,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 206 94</string>

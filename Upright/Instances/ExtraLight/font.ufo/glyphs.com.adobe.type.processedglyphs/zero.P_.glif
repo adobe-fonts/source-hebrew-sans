@@ -3,32 +3,32 @@
 	<advance width="504"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="252" y="-12" type="curve"/>
-			<point x="378" y="-12"/>
+			<point name="hintRef0000" x="252" y="-12" type="curve"/>
+			<point x="374" y="-12"/>
 			<point x="444" y="94"/>
 			<point x="444" y="276" type="curve"/>
 			<point x="444" y="458"/>
-			<point x="378" y="558"/>
+			<point x="374" y="558"/>
 			<point x="252" y="558" type="curve"/>
-			<point x="126" y="558"/>
+			<point x="130" y="558"/>
 			<point x="60" y="458"/>
 			<point x="60" y="276" type="curve"/>
 			<point x="60" y="94"/>
-			<point x="126" y="-12"/>
+			<point x="130" y="-12"/>
 		</contour>
 		<contour>
-			<point x="252" y="20" type="curve"/>
-			<point x="148" y="20"/>
-			<point x="86" y="114"/>
-			<point x="86" y="276" type="curve"/>
-			<point x="86" y="440"/>
-			<point x="148" y="526"/>
-			<point x="252" y="526" type="curve"/>
-			<point x="356" y="526"/>
-			<point x="418" y="440"/>
-			<point x="418" y="276" type="curve"/>
-			<point x="418" y="114"/>
-			<point x="356" y="20"/>
+			<point x="252" y="16" type="curve"/>
+			<point x="152" y="16"/>
+			<point x="92" y="111"/>
+			<point x="92" y="276" type="curve"/>
+			<point x="92" y="443"/>
+			<point x="152" y="530"/>
+			<point x="252" y="530" type="curve"/>
+			<point x="352" y="530"/>
+			<point x="412" y="443"/>
+			<point x="412" y="276" type="curve"/>
+			<point x="412" y="111"/>
+			<point x="352" y="16"/>
 		</contour>
 	</outline>
 	<lib>
@@ -39,18 +39,18 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -12 32</string>
-							<string>hstem 526 32</string>
-							<string>vstem 60 26</string>
-							<string>vstem 418 26</string>
+							<string>hstem -12 28</string>
+							<string>hstem 530 28</string>
+							<string>vstem 60 32</string>
+							<string>vstem 412 32</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>ec34fd39bce98108aed8aa5c55306e191264684f7486e1f50073b26d6a97cee9ada72973455893e771fc55d5ae02e66e5c1e6028d59830517a9f542b50c88fe2</string>
+				<string>6f4f63bcbfa7a6cd15fd52acf2b6b138e07c1f2129ba7f79be47d82a8ea4de8039fa481dec2e1c9ec89270f12b093d53ba1e1e5b185f39a717308530d670e63f</string>
 			</dict>
 		</dict>
 	</lib>

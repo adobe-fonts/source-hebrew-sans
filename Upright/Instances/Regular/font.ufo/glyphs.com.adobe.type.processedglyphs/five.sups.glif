@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="five.sups" format="2">
-	<unicode hex="2075"/>
 	<advance width="367"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="183" y="383" type="curve"/>
+			<point name="hintRef0000" x="183" y="383" type="curve"/>
 			<point x="262" y="383"/>
 			<point x="323" y="438"/>
 			<point x="323" y="518" type="curve"/>
@@ -45,7 +44,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 383 51</string>

@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heKafWide" format="2">
 	<unicode hex="FB24"/>
-	<advance width="1362"/>
+	<advance width="1312"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="44" y="0" type="line"/>
-			<point x="1278" y="0" type="line"/>
-			<point x="1290" y="102"/>
-			<point x="1298" y="190"/>
-			<point x="1298" y="302" type="curve"/>
-			<point x="1298" y="486"/>
-			<point x="1220" y="568"/>
-			<point x="1062" y="568" type="curve"/>
-			<point x="64" y="568" type="line"/>
-			<point x="64" y="396" type="line"/>
-			<point x="982" y="396" type="line"/>
-			<point x="1112" y="396"/>
-			<point x="1150" y="344"/>
-			<point x="1150" y="200" type="curve"/>
-			<point x="1150" y="188"/>
-			<point x="1149" y="178"/>
-			<point x="1148" y="166" type="curve"/>
-			<point x="44" y="166" type="line"/>
+			<point name="hintRef0000" x="54" y="0" type="line"/>
+			<point x="1240" y="0" type="line"/>
+			<point x="1254" y="114"/>
+			<point x="1260" y="188"/>
+			<point x="1260" y="278" type="curve"/>
+			<point x="1260" y="458"/>
+			<point x="1174" y="548"/>
+			<point x="994" y="548" type="curve"/>
+			<point x="66" y="548" type="line"/>
+			<point x="66" y="400" type="line"/>
+			<point x="940" y="400" type="line"/>
+			<point x="1052" y="400"/>
+			<point x="1086" y="370"/>
+			<point x="1086" y="270" type="curve"/>
+			<point x="1086" y="230"/>
+			<point x="1086" y="200"/>
+			<point x="1078" y="148" type="curve"/>
+			<point x="54" y="148" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveHE" x="660" y="590"/>
@@ -36,17 +36,17 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 166</string>
-							<string>hstem 396 172</string>
-							<string>vstem 1150 148</string>
+							<string>hstem 0 148</string>
+							<string>hstem 400 148</string>
+							<string>vstem 1086 174</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>81056e3dda36124e7281c399688b818187fa76c757f163bea252e0be056d36badc5c36444a982e33fae3dd642a53ef80339bff523e5dfed016d8d571050d9b83</string>
+				<string>w1312l540l1240012541141260188c126027812604581174548c994548l66548l66400l94040010524001086370c108627010862301086200c1078148l54148</string>
 			</dict>
 		</dict>
 	</lib>

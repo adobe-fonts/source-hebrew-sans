@@ -4,18 +4,18 @@
 	<advance width="512"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="268" y="0" type="line"/>
-			<point x="440" y="0" type="line"/>
-			<point x="440" y="352" type="line"/>
-			<point x="440" y="508"/>
-			<point x="356" y="568"/>
-			<point x="234" y="568" type="curve"/>
-			<point x="14" y="568" type="line"/>
-			<point x="14" y="420" type="line"/>
-			<point x="138" y="420" type="line"/>
-			<point x="218" y="420"/>
-			<point x="268" y="392"/>
-			<point x="268" y="294" type="curve"/>
+			<point name="hintRef0000" x="258" y="0" type="line"/>
+			<point x="430" y="0" type="line"/>
+			<point x="430" y="322" type="line"/>
+			<point x="430" y="486"/>
+			<point x="340" y="548"/>
+			<point x="204" y="548" type="curve"/>
+			<point x="24" y="548" type="line"/>
+			<point x="24" y="400" type="line"/>
+			<point x="158" y="400" type="line"/>
+			<point x="228" y="400"/>
+			<point x="258" y="382"/>
+			<point x="258" y="304" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -26,16 +26,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 420 148</string>
-							<string>vstem 268 172</string>
+							<string>hstem 400 148</string>
+							<string>vstem 258 172</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w512l2680l4400l440352440508356568c234568l14568l14420l138420218420268392c268294</string>
+				<string>w512l2580l4300l430322430486340548c204548l24548l24400l158400228400258382c258304</string>
 			</dict>
 		</dict>
 	</lib>
