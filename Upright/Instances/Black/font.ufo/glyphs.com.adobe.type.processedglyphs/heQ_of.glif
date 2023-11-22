@@ -4,7 +4,16 @@
 	<advance width="630"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="398" y="-12" type="line"/>
+			<point name="hintRef0000" x="94" y="-156" type="line"/>
+			<point x="266" y="-156" type="line"/>
+			<point x="266" y="320" type="line"/>
+			<point x="138" y="320" type="line"/>
+			<point x="110" y="274"/>
+			<point x="94" y="198"/>
+			<point x="94" y="110" type="curve"/>
+		</contour>
+		<contour>
+			<point x="398" y="-12" type="line"/>
 			<point x="524" y="110"/>
 			<point x="592" y="234"/>
 			<point x="592" y="388" type="curve"/>
@@ -20,15 +29,6 @@
 			<point x="416" y="232"/>
 			<point x="372" y="154"/>
 			<point x="292" y="84" type="curve"/>
-		</contour>
-		<contour>
-			<point x="94" y="-156" type="line"/>
-			<point x="266" y="-156" type="line"/>
-			<point x="266" y="320" type="line"/>
-			<point x="138" y="320" type="line"/>
-			<point x="110" y="274"/>
-			<point x="94" y="198"/>
-			<point x="94" y="110" type="curve"/>
 		</contour>
 	</outline>
 	<anchor name="aboveHE" x="320" y="570"/>
@@ -55,7 +55,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>1318011660d3f5493d01e15462890778255da5db3ab2f00bf173007212d3311ff8340436f4f41c06cf549cd20cf493314dbd97fe2d4c4824bdaa9b429d85ffcc</string>
+				<string>a59027a8c200a6a19fe3066cc228f205768a75e1ad91168a117e95e0417c1a4159089429dbfacaf607d8c54229d38374bea26061b2f6a02c9c91ce9cf7b6d364</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heHet" format="2">
+	<unicode hex="05D7"/>
+	<advance width="624"/>
+	<outline>
+		<contour>
+			<point x="80" y="0" type="line"/>
+			<point x="252" y="0" type="line"/>
+			<point x="252" y="400" type="line"/>
+			<point x="298" y="400" type="line" smooth="yes"/>
+			<point x="362" y="400"/>
+			<point x="398" y="376"/>
+			<point x="398" y="304" type="curve" smooth="yes"/>
+			<point x="398" y="0" type="line"/>
+			<point x="570" y="0" type="line"/>
+			<point x="570" y="322" type="line" smooth="yes"/>
+			<point x="570" y="486"/>
+			<point x="480" y="548"/>
+			<point x="344" y="548" type="curve" smooth="yes"/>
+			<point x="30" y="548" type="line"/>
+			<point x="30" y="400" type="line"/>
+			<point x="124" y="400" type="line"/>
+			<point x="96" y="354"/>
+			<point x="80" y="278"/>
+			<point x="80" y="190" type="curve" smooth="yes"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="316" y="570"/>
+	<anchor name="belowPrimaryHE" x="326" y="-22"/>
+	<anchor name="centerHE" x="326" y="200"/>
+	<anchor name="aboveLeftHE" x="16" y="570"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,1,1,1</string>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<designspace format="3">
+	<axes>
+		<axis default="0.0" maximum="1000.0" minimum="0.0" name="weight" tag="wght"/>
+	</axes>
+	<sources>
+		<source familyname="Source Hebrew Sans" filename="Sources/wt0/SourceHebrewSans-wt0.ufo" name="wt0">
+			<lib copy="1"/>
+			<groups copy="1"/>
+			<info copy="1"/>
+			<location>
+				<dimension name="weight" xvalue="0"/>
+			</location>
+		</source>
+		<source filename="Sources/wt1000/SourceHebrewSans-wt1000.ufo" name="wt1000">
+			<location>
+				<dimension name="weight" xvalue="1000"/>
+			</location>
+		</source>
+	</sources>
+	<instances>
+		<instance familyname="Source Hebrew Sans" filename="Instances/ExtraLight/font.ufo" postscriptfontname="SourceHebrewSans-ExtraLight" stylename="ExtraLight">
+			<location>
+				<dimension name="weight" xvalue="0"/>
+			</location>
+			<kerning/>
+			<info/>
+		</instance>
+		<instance familyname="Source Hebrew Sans" filename="Instances/Light/font.ufo" postscriptfontname="SourceHebrewSans-Light" stylename="Light">
+			<location>
+				<dimension name="weight" xvalue="100"/>
+			</location>
+			<kerning/>
+			<info/>
+		</instance>
+		<instance familyname="Source Hebrew Sans" filename="Instances/Regular/font.ufo" postscriptfontname="SourceHebrewSans-Regular" stylename="Regular">
+			<location>
+				<dimension name="weight" xvalue="368"/>
+			</location>
+			<kerning/>
+			<info/>
+		</instance>
+		<instance familyname="Source Hebrew Sans" filename="Instances/Semibold/font.ufo" postscriptfontname="SourceHebrewSans-Semibold" stylename="Semibold">
+			<location>
+				<dimension name="weight" xvalue="600"/>
+			</location>
+			<kerning/>
+			<info/>
+		</instance>
+		<instance familyname="Source Hebrew Sans" filename="Instances/Bold/font.ufo" postscriptfontname="SourceHebrewSans-Bold" stylename="Bold">
+			<location>
+				<dimension name="weight" xvalue="824"/>
+			</location>
+			<kerning/>
+			<info/>
+		</instance>
+		<instance familyname="Source Hebrew Sans" filename="Instances/Black/font.ufo" postscriptfontname="SourceHebrewSans-Black" stylename="Black">
+			<location>
+				<dimension name="weight" xvalue="1000"/>
+			</location>
+			<kerning/>
+			<info/>
+		</instance>
+	</instances>
+</designspace>

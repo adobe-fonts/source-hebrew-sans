@@ -4,7 +4,18 @@
 	<advance width="625"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="485" y="0" type="line"/>
+			<point name="hintRef0000" x="53" y="0" type="line"/>
+			<point x="201" y="0" type="line"/>
+			<point x="207" y="32" type="line"/>
+			<point x="192" y="170"/>
+			<point x="186" y="295"/>
+			<point x="186" y="396" type="curve"/>
+			<point x="186" y="488" type="line"/>
+			<point x="345" y="488" type="line"/>
+			<point x="431" y="488"/>
+			<point x="485" y="452"/>
+			<point x="485" y="333" type="curve"/>
+			<point x="485" y="0" type="line"/>
 			<point x="529" y="0" type="line"/>
 			<point x="529" y="338" type="line"/>
 			<point x="529" y="475"/>
@@ -20,19 +31,12 @@
 			<point x="150" y="167"/>
 			<point x="160" y="40" type="curve"/>
 			<point x="53" y="40" type="line"/>
-			<point x="53" y="0" type="line"/>
-			<point x="201" y="0" type="line"/>
-			<point x="207" y="32" type="line"/>
-			<point x="192" y="170"/>
-			<point x="186" y="295"/>
-			<point x="186" y="396" type="curve"/>
-			<point x="186" y="488" type="line"/>
-			<point x="345" y="488" type="line"/>
-			<point x="431" y="488"/>
-			<point x="485" y="452"/>
-			<point x="485" y="333" type="curve"/>
 		</contour>
 	</outline>
+	<anchor name="aboveHE" x="332" y="588"/>
+	<anchor name="belowPrimaryHE" x="351" y="-29"/>
+	<anchor name="centerHE" x="351" y="256"/>
+	<anchor name="aboveLeftHE" x="24" y="588"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -52,7 +56,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>323e02b3472af56ee1ed09c10e90d07d49772473a955453a0949e641bf7e65aa7b43bde508f3c10fe778847ccc04202d7b3878db5021dc069cb955d2e0eddaa2</string>
+				<string>fe6617717874ea8aed1f228944f14e5a836ba82eb2d5be7e2531afdc2f90c703ec302be69501241534571516b281bf009267a785bfb1341dcc04e98f091cb451</string>
 			</dict>
 		</dict>
 	</lib>

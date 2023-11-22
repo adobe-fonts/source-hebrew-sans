@@ -4,19 +4,23 @@
 	<advance width="510"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="24" y="400" type="line"/>
-			<point x="266" y="400" type="line"/>
-			<point x="238" y="354"/>
-			<point x="222" y="278"/>
-			<point x="222" y="190" type="curve"/>
-			<point x="222" y="0" type="line"/>
+			<point name="hintRef0000" x="222" y="0" type="line"/>
 			<point x="394" y="0" type="line"/>
 			<point x="394" y="400" type="line"/>
 			<point x="486" y="400" type="line"/>
 			<point x="486" y="548" type="line"/>
 			<point x="24" y="548" type="line"/>
+			<point x="24" y="400" type="line"/>
+			<point x="266" y="400" type="line"/>
+			<point x="238" y="354"/>
+			<point x="222" y="278"/>
+			<point x="222" y="190" type="curve"/>
 		</contour>
 	</outline>
+	<anchor name="aboveHE" x="260" y="570"/>
+	<anchor name="belowSecondaryHE" x="370" y="-22"/>
+	<anchor name="centerHE" x="170" y="220"/>
+	<anchor name="aboveLeftHE" x="20" y="570"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -34,7 +38,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w510l24400l266400238354222278c222190l2220l3940l394400l486400l486548l24548</string>
+				<string>w510l2220l3940l394400l486400l486548l24548l24400l266400238354222278c222190</string>
 			</dict>
 		</dict>
 	</lib>

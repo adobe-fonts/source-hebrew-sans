@@ -1,18 +1,18 @@
 # inlcuded by /SourceHebrewSans/features.fea
 
-include (../markclasses.fea);
+#include (../markclasses.fea);
 
-feature mark {
-	include (../mark.fea);
-} mark;
-
-feature mkmk {
-	include (../mkmk.fea);
-} mkmk;
+#feature mark {
+#	include (../mark.fea);
+#} mark;
+#
+#feature mkmk {
+#	include (../mkmk.fea);
+#} mkmk;
 
 feature kern {
-lookupflag IgnoreMarks;
-#   lookup KERN useExtension {
+	lookupflag IgnoreMarks;
+	#   lookup KERN useExtension {
 	include (../kern.fea);
-#   } KERN;
+	#   } KERN;
 } kern;

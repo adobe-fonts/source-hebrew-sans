@@ -18,15 +18,19 @@
 			<point x="98" y="228" type="curve"/>
 		</contour>
 		<contour>
+			<point x="245" y="127" type="line"/>
+			<point x="245" y="417" type="line"/>
 			<point x="316" y="417" type="line"/>
 			<point x="389" y="417"/>
 			<point x="423" y="395"/>
 			<point x="423" y="310" type="curve"/>
 			<point x="423" y="127" type="line"/>
-			<point x="245" y="127" type="line"/>
-			<point x="245" y="417" type="line"/>
 		</contour>
 	</outline>
+	<anchor name="aboveHE" x="336" y="574"/>
+	<anchor name="belowPrimaryHE" x="338" y="-23"/>
+	<anchor name="centerHE" x="338" y="280"/>
+	<anchor name="aboveLeftHE" x="33" y="574"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -68,7 +72,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w639l980l5700l570333570484485544c363544l59544l59417l13541711137598307c98228l316417389417423395c423310l423127l245127l245417</string>
+				<string>w639l980l5700l570333570484485544c363544l59544l59417l13541711137598307c98228l245127l245417l316417389417423395c423310l423127</string>
 			</dict>
 		</dict>
 	</lib>

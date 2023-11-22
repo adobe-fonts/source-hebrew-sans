@@ -4,20 +4,17 @@
 	<advance width="671"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="354" y="204" type="curve"/>
-			<point x="380" y="204"/>
-			<point x="399" y="221"/>
-			<point x="399" y="248" type="curve"/>
-			<point x="399" y="274"/>
-			<point x="380" y="292"/>
-			<point x="354" y="292" type="curve"/>
-			<point x="328" y="292"/>
-			<point x="309" y="274"/>
-			<point x="309" y="248" type="curve"/>
-			<point x="309" y="221"/>
-			<point x="328" y="204"/>
-		</contour>
-		<contour>
+			<point name="hintRef0000" x="50" y="0" type="line"/>
+			<point x="227" y="0" type="line"/>
+			<point x="236" y="55" type="line"/>
+			<point x="223" y="169"/>
+			<point x="217" y="273"/>
+			<point x="217" y="368" type="curve"/>
+			<point x="217" y="462" type="line"/>
+			<point x="343" y="462" type="line"/>
+			<point x="424" y="462"/>
+			<point x="471" y="431"/>
+			<point x="471" y="324" type="curve"/>
 			<point x="471" y="0" type="line"/>
 			<point x="553" y="0" type="line"/>
 			<point x="553" y="333" type="line"/>
@@ -34,17 +31,20 @@
 			<point x="143" y="167"/>
 			<point x="151" y="72" type="curve"/>
 			<point x="50" y="72" type="line"/>
-			<point x="50" y="0" type="line"/>
-			<point x="227" y="0" type="line"/>
-			<point x="236" y="55" type="line"/>
-			<point x="223" y="169"/>
-			<point x="217" y="273"/>
-			<point x="217" y="368" type="curve"/>
-			<point x="217" y="462" type="line"/>
-			<point x="343" y="462" type="line"/>
-			<point x="424" y="462"/>
-			<point x="471" y="431"/>
-			<point x="471" y="324" type="curve"/>
+		</contour>
+		<contour>
+			<point x="354" y="204" type="curve"/>
+			<point x="380" y="204"/>
+			<point x="399" y="221"/>
+			<point x="399" y="248" type="curve"/>
+			<point x="399" y="274"/>
+			<point x="380" y="292"/>
+			<point x="354" y="292" type="curve"/>
+			<point x="328" y="292"/>
+			<point x="309" y="274"/>
+			<point x="309" y="248" type="curve"/>
+			<point x="309" y="221"/>
+			<point x="328" y="204"/>
 		</contour>
 	</outline>
 	<lib>
@@ -68,7 +68,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>7e5425050a632526d7b1239bc665637c64145aa106712d967cf90c1ca551d83781a04a444bda96049bbaca4c19f2247dd48782ad1fc582e526cb409e355cb9b9</string>
+				<string>0320ac8d9bf601e51344fe34cd3d9050013c524e075d490d748a897e65a382fcb328dbc3414e92f497875fb4bbf2df870711725458bc47cf92ff54c7905a2c6e</string>
 			</dict>
 		</dict>
 	</lib>

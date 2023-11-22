@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heMemFin" format="2">
+	<unicode hex="05DD"/>
+	<advance width="616"/>
+	<outline>
+		<contour>
+			<point x="70" y="0" type="line"/>
+			<point x="562" y="0" type="line"/>
+			<point x="562" y="322" type="line" smooth="yes"/>
+			<point x="562" y="486"/>
+			<point x="472" y="548"/>
+			<point x="336" y="548" type="curve" smooth="yes"/>
+			<point x="30" y="548" type="line"/>
+			<point x="30" y="400" type="line"/>
+			<point x="114" y="400" type="line"/>
+			<point x="86" y="354"/>
+			<point x="70" y="278"/>
+			<point x="70" y="190" type="curve" smooth="yes"/>
+		</contour>
+		<contour>
+			<point x="242" y="148" type="line"/>
+			<point x="242" y="400" type="line"/>
+			<point x="290" y="400" type="line" smooth="yes"/>
+			<point x="354" y="400"/>
+			<point x="390" y="376"/>
+			<point x="390" y="304" type="curve" smooth="yes"/>
+			<point x="390" y="148" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="316" y="570"/>
+	<anchor name="belowPrimaryHE" x="316" y="-22"/>
+	<anchor name="centerHE" x="316" y="280"/>
+	<anchor name="aboveLeftHE" x="16" y="570"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,1,1,1</string>
+		</dict>
+	</lib>
+</glyph>

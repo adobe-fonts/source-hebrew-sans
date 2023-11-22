@@ -4,7 +4,14 @@
 	<advance width="594"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="454" y="0" type="line"/>
+			<point name="hintRef0000" x="111" y="0" type="line"/>
+			<point x="155" y="0" type="line"/>
+			<point x="155" y="488" type="line"/>
+			<point x="314" y="488" type="line"/>
+			<point x="401" y="488"/>
+			<point x="454" y="452"/>
+			<point x="454" y="333" type="curve"/>
+			<point x="454" y="0" type="line"/>
 			<point x="498" y="0" type="line"/>
 			<point x="498" y="338" type="line"/>
 			<point x="498" y="475"/>
@@ -16,15 +23,12 @@
 			<point x="113" y="460"/>
 			<point x="111" y="427"/>
 			<point x="111" y="386" type="curve"/>
-			<point x="111" y="0" type="line"/>
-			<point x="155" y="0" type="line"/>
-			<point x="155" y="488" type="line"/>
-			<point x="314" y="488" type="line"/>
-			<point x="401" y="488"/>
-			<point x="454" y="452"/>
-			<point x="454" y="333" type="curve"/>
 		</contour>
 	</outline>
+	<anchor name="aboveHE" x="312" y="588"/>
+	<anchor name="belowPrimaryHE" x="322" y="-29"/>
+	<anchor name="centerHE" x="322" y="254"/>
+	<anchor name="aboveLeftHE" x="21" y="588"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,7 +47,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w594l4540l4980l498338498475430528c326528l36528l36488l121488113460111427c111386l1110l1550l155488l314488401488454452c454333</string>
+				<string>w594l1110l1550l155488l314488401488454452c454333l4540l4980l498338498475430528c326528l36528l36488l121488113460111427c111386</string>
 			</dict>
 		</dict>
 	</lib>

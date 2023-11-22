@@ -82,18 +82,18 @@ lookup DECOMPOSE_HEBREW {
 	sub heGimelDagesh by heGimel heDagesh;
 	sub heDaletDagesh by heDalet heDagesh;
 	sub heHeMapiq by heHe heDagesh;
-	sub heVavDagesh by heVav heDagesh;
-	sub heZayinDagesh by heZayin heDagesh;
+# 	sub heVavDagesh by heVav heDagesh;
+# 	sub heZayinDagesh by heZayin heDagesh;
 	sub heTetDagesh by heTet heDagesh;
-	sub heYodDagesh by heYod heDagesh;
+# 	sub heYodDagesh by heYod heDagesh;
 	sub heKafDageshFin by heKafFin heDagesh;
 	sub heKafDagesh by heKaf heDagesh;
 	sub heLamedDagesh by heLamed heDagesh;
 	sub heMemDagesh by heMem heDagesh;
 	sub heNunDagesh by heNun heDagesh;
 	sub heSamekhDagesh by heSamekh heDagesh;
-	sub hePeDageshFin by hePeFin heDagesh;
-	sub hePeDagesh by hePe heDagesh;
+# 	sub hePeDageshFin by hePeFin heDagesh;
+# 	sub hePeDagesh by hePe heDagesh;
 	sub heTsadiDagesh by heTsadi heDagesh;
 	sub heQofDagesh by heQof heDagesh;
 	sub heReshDagesh by heResh heDagesh;
@@ -104,6 +104,14 @@ lookup DECOMPOSE_HEBREW {
 	sub heKafRafe by heKaf heRafe;
 	sub hePeRafe by hePe heRafe;
 } DECOMPOSE_HEBREW;
+	
+lookup COMPOSE_HEBREW {
+	sub heVav heDagesh by heVavDagesh;
+	sub heZayin heDagesh by heZayinDagesh;
+	sub heYod heDagesh by heYodDagesh;
+	sub hePeFin heDagesh by hePeDageshFin;
+	sub hePe heDagesh by hePeDagesh;
+} COMPOSE_HEBREW;
 	
 #lookup SUB_HEBREW_MARKS {
 #	lookupflag RightToLeft;

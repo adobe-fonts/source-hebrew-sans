@@ -4,6 +4,15 @@
 	<advance width="565"/>
 	<outline>
 		<contour>
+			<point x="112" y="-197" type="line"/>
+			<point x="156" y="-197" type="line"/>
+			<point x="156" y="334" type="line"/>
+			<point x="122" y="334" type="line"/>
+			<point x="114" y="306"/>
+			<point x="112" y="274"/>
+			<point x="112" y="232" type="curve" smooth="yes"/>
+		</contour>
+		<contour>
 			<point x="265" y="-12" type="line"/>
 			<point x="440" y="104"/>
 			<point x="509" y="254"/>
@@ -20,15 +29,6 @@
 			<point x="463" y="261"/>
 			<point x="410" y="129"/>
 			<point x="240" y="19" type="curve"/>
-		</contour>
-		<contour>
-			<point x="112" y="-197" type="line"/>
-			<point x="156" y="-197" type="line"/>
-			<point x="156" y="334" type="line"/>
-			<point x="122" y="334" type="line"/>
-			<point x="114" y="306"/>
-			<point x="112" y="274"/>
-			<point x="112" y="232" type="curve" smooth="yes"/>
 		</contour>
 	</outline>
 	<anchor name="aboveHE" x="284" y="588"/>
