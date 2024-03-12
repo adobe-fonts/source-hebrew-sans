@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heHatafSegol" format="2">
+	<unicode hex="05B1"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-70" y="-273" type="curve"/>
+			<point x="-48" y="-273"/>
+			<point x="-33" y="-257"/>
+			<point x="-33" y="-234" type="curve"/>
+			<point x="-33" y="-213"/>
+			<point x="-48" y="-196"/>
+			<point x="-70" y="-196" type="curve"/>
+			<point x="-92" y="-196"/>
+			<point x="-107" y="-213"/>
+			<point x="-107" y="-234" type="curve"/>
+			<point x="-107" y="-257"/>
+			<point x="-92" y="-273"/>
+		</contour>
+		<contour>
+			<point x="-140" y="-159" type="curve"/>
+			<point name="hintRef0001" x="-118" y="-159"/>
+			<point x="-103" y="-143"/>
+			<point x="-103" y="-120" type="curve"/>
+			<point x="-103" y="-99"/>
+			<point x="-118" y="-82"/>
+			<point x="-140" y="-82" type="curve"/>
+			<point x="-162" y="-82"/>
+			<point x="-177" y="-99"/>
+			<point x="-177" y="-120" type="curve"/>
+			<point x="-177" y="-143"/>
+			<point x="-162" y="-159"/>
+		</contour>
+		<contour>
+			<point x="0" y="-159" type="curve"/>
+			<point x="22" y="-159"/>
+			<point x="37" y="-143"/>
+			<point x="37" y="-120" type="curve"/>
+			<point x="37" y="-99"/>
+			<point x="22" y="-82"/>
+			<point x="0" y="-82" type="curve"/>
+			<point x="-22" y="-82"/>
+			<point x="-37" y="-99"/>
+			<point x="-37" y="-120" type="curve"/>
+			<point x="-37" y="-143"/>
+			<point x="-22" y="-159"/>
+		</contour>
+		<contour>
+			<point x="130" y="-273" type="curve"/>
+			<point x="152" y="-273"/>
+			<point x="167" y="-257"/>
+			<point x="167" y="-234" type="curve"/>
+			<point x="167" y="-213"/>
+			<point x="152" y="-196"/>
+			<point x="130" y="-196" type="curve"/>
+			<point x="108" y="-196"/>
+			<point x="93" y="-213"/>
+			<point x="93" y="-234" type="curve"/>
+			<point x="93" y="-257"/>
+			<point x="108" y="-273"/>
+		</contour>
+		<contour>
+			<point x="130" y="-159" type="curve"/>
+			<point x="152" y="-159"/>
+			<point x="167" y="-143"/>
+			<point x="167" y="-120" type="curve"/>
+			<point x="167" y="-99"/>
+			<point x="152" y="-82"/>
+			<point x="130" y="-82" type="curve"/>
+			<point x="108" y="-82"/>
+			<point x="93" y="-99"/>
+			<point x="93" y="-120" type="curve"/>
+			<point x="93" y="-143"/>
+			<point x="108" y="-159"/>
+		</contour>
+	</outline>
+	<anchor name="_belowPrimaryHE" x="0" y="-26"/>
+	<anchor name="_belowLeftHE" x="-142" y="-26"/>
+	<anchor name="belowPrimaryHE" x="-232" y="-26"/>
+	<anchor name="_belowSecondaryHE" x="70" y="-26"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -273 77</string>
+							<string>hstem -159 77</string>
+							<string>vstem -107 74</string>
+							<string>vstem 93 74</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -273 77</string>
+							<string>hstem -159 77</string>
+							<string>vstem -177 74</string>
+							<string>vstem -37 74</string>
+							<string>vstem 93 74</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>86d919c488ccad478b4122926a701576bb7b2cfe7656b4eb168ba5b2009c97b11237952e2138236837d5d51fd782a7526b18ab661c73c8d88f7520aa64810773</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

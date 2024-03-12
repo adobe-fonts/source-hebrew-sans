@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heYodYod" format="2">
+	<unicode hex="05F2"/>
+	<advance width="543"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="131" y="197" type="line"/>
+			<point x="191" y="278"/>
+			<point x="232" y="362"/>
+			<point x="232" y="421" type="curve"/>
+			<point x="232" y="498"/>
+			<point x="194" y="537"/>
+			<point x="89" y="537" type="curve"/>
+			<point x="30" y="537" type="line"/>
+			<point x="30" y="450" type="line"/>
+			<point x="56" y="450" type="line"/>
+			<point x="111" y="450"/>
+			<point x="129" y="433"/>
+			<point x="129" y="389" type="curve"/>
+			<point x="129" y="352"/>
+			<point x="103" y="289"/>
+			<point x="64" y="233" type="curve"/>
+		</contour>
+		<contour>
+			<point x="398" y="197" type="line"/>
+			<point x="458" y="278"/>
+			<point x="499" y="362"/>
+			<point x="499" y="421" type="curve"/>
+			<point x="499" y="498"/>
+			<point x="461" y="537"/>
+			<point x="356" y="537" type="curve"/>
+			<point x="297" y="537" type="line"/>
+			<point x="297" y="450" type="line"/>
+			<point x="323" y="450" type="line"/>
+			<point x="378" y="450"/>
+			<point x="396" y="433"/>
+			<point x="396" y="389" type="curve"/>
+			<point x="396" y="352"/>
+			<point x="370" y="289"/>
+			<point x="331" y="233" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 450 87</string>
+							<string>vstem 129 103</string>
+							<string>vstem 396 103</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>7a1db5a600973cc32d3dec7098b4a749a858601bd34559142ca5f64ed69ff46c9964dc44d79c176487d81fa93e0d0be820325442cd01b9a81ce5f7d0f65ec5f4</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

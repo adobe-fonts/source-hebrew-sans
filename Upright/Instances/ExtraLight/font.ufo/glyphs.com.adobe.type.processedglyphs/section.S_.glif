@@ -4,64 +4,64 @@
 	<advance width="472"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="232" y="-132" type="curve"/>
-			<point x="302" y="-132"/>
-			<point x="368" y="-82"/>
-			<point x="368" y="-12" type="curve"/>
-			<point x="368" y="20"/>
-			<point x="353" y="44"/>
-			<point x="330" y="63" type="curve"/>
-			<point name="hintRef0001" x="381" y="90"/>
-			<point x="420" y="121"/>
-			<point x="420" y="190" type="curve"/>
-			<point x="420" y="357"/>
-			<point x="134" y="334"/>
-			<point x="134" y="448" type="curve"/>
-			<point x="134" y="486"/>
-			<point x="163" y="526"/>
-			<point x="238" y="526" type="curve"/>
-			<point x="290" y="526"/>
-			<point x="323" y="509"/>
-			<point x="354" y="484" type="curve"/>
-			<point x="372" y="508" type="line"/>
-			<point x="337" y="538"/>
-			<point x="290" y="558"/>
-			<point x="238" y="558" type="curve"/>
-			<point x="148" y="558"/>
-			<point x="108" y="502"/>
-			<point x="108" y="446" type="curve"/>
-			<point x="108" y="416"/>
-			<point x="122" y="394"/>
-			<point x="144" y="376" type="curve"/>
-			<point name="hintRef0002" x="93" y="348"/>
-			<point x="52" y="311"/>
-			<point x="52" y="244" type="curve"/>
-			<point x="52" y="80"/>
-			<point x="342" y="106"/>
-			<point x="342" y="-14" type="curve"/>
-			<point x="342" y="-60"/>
-			<point x="298" y="-100"/>
-			<point x="232" y="-100" type="curve"/>
-			<point x="168" y="-100"/>
-			<point x="130" y="-80"/>
-			<point x="98" y="-50" type="curve"/>
-			<point x="76" y="-72" type="line"/>
-			<point x="114" y="-108"/>
-			<point x="164" y="-132"/>
+			<point name="hintRef0000" x="232" y="-112" type="curve"/>
+			<point x="302" y="-112"/>
+			<point x="368" y="-62"/>
+			<point x="368" y="8" type="curve"/>
+			<point x="368" y="40"/>
+			<point x="353" y="64"/>
+			<point x="330" y="83" type="curve"/>
+			<point name="hintRef0001" x="382" y="110"/>
+			<point x="420" y="142"/>
+			<point x="420" y="210" type="curve"/>
+			<point x="420" y="377"/>
+			<point x="138" y="354"/>
+			<point x="138" y="468" type="curve"/>
+			<point x="138" y="506"/>
+			<point x="164" y="550"/>
+			<point x="240" y="550" type="curve"/>
+			<point x="281" y="550"/>
+			<point x="315" y="548"/>
+			<point x="366" y="522" type="curve"/>
+			<point x="376" y="544" type="line"/>
+			<point x="332" y="569"/>
+			<point x="294" y="578"/>
+			<point x="238" y="578" type="curve"/>
+			<point x="148" y="578"/>
+			<point x="108" y="522"/>
+			<point x="108" y="466" type="curve"/>
+			<point x="108" y="436"/>
+			<point x="122" y="414"/>
+			<point x="143" y="395" type="curve"/>
+			<point name="hintRef0002" x="93" y="368"/>
+			<point x="52" y="331"/>
+			<point x="52" y="264" type="curve"/>
+			<point x="52" y="100"/>
+			<point x="338" y="126"/>
+			<point x="338" y="6" type="curve"/>
+			<point x="338" y="-40"/>
+			<point x="296" y="-84"/>
+			<point x="230" y="-84" type="curve"/>
+			<point x="189" y="-84"/>
+			<point x="143" y="-82"/>
+			<point x="92" y="-56" type="curve"/>
+			<point x="82" y="-78" type="line"/>
+			<point x="126" y="-103"/>
+			<point x="176" y="-112"/>
 		</contour>
 		<contour>
-			<point x="78" y="246" type="curve"/>
-			<point x="78" y="303"/>
-			<point x="115" y="335"/>
-			<point x="167" y="359" type="curve"/>
-			<point name="hintRef0003" x="250" y="309"/>
-			<point x="394" y="290"/>
-			<point x="394" y="188" type="curve"/>
-			<point x="394" y="129"/>
-			<point x="360" y="101"/>
-			<point x="305" y="80" type="curve"/>
-			<point x="220" y="130"/>
-			<point x="78" y="148"/>
+			<point x="82" y="266" type="curve"/>
+			<point x="82" y="322"/>
+			<point x="115" y="355"/>
+			<point x="166" y="379" type="curve"/>
+			<point name="hintRef0003" x="249" y="329"/>
+			<point x="390" y="310"/>
+			<point x="390" y="208" type="curve"/>
+			<point x="390" y="149"/>
+			<point x="360" y="122"/>
+			<point x="306" y="100" type="curve"/>
+			<point x="221" y="150"/>
+			<point x="82" y="168"/>
 		</contour>
 	</outline>
 	<lib>
@@ -75,10 +75,10 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -132 32</string>
-							<string>hstem 526 32</string>
-							<string>vstem 52 26</string>
-							<string>vstem 342 26</string>
+							<string>hstem -112 28</string>
+							<string>hstem 550 28</string>
+							<string>vstem 52 30</string>
+							<string>vstem 338 30</string>
 						</array>
 					</dict>
 					<dict>
@@ -86,10 +86,10 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -132 32</string>
-							<string>hstem 526 32</string>
-							<string>vstem 108 26</string>
-							<string>vstem 394 26</string>
+							<string>hstem -112 28</string>
+							<string>hstem 550 28</string>
+							<string>vstem 108 30</string>
+							<string>vstem 390 30</string>
 						</array>
 					</dict>
 					<dict>
@@ -97,10 +97,10 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -132 32</string>
-							<string>hstem 526 32</string>
-							<string>vstem 52 26</string>
-							<string>vstem 342 26</string>
+							<string>hstem -112 28</string>
+							<string>hstem 550 28</string>
+							<string>vstem 52 30</string>
+							<string>vstem 338 30</string>
 						</array>
 					</dict>
 					<dict>
@@ -108,15 +108,15 @@
 						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -132 32</string>
-							<string>hstem 526 32</string>
-							<string>vstem 52 26</string>
-							<string>vstem 394 26</string>
+							<string>hstem -112 28</string>
+							<string>hstem 550 28</string>
+							<string>vstem 52 30</string>
+							<string>vstem 390 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>f491c2a6588d55a8f71fe49d9f4907240dc3f96fdafb1e229b2a08973aa2c772cdd9e3551f31f85cb58a9c7352b1727318dea9aa2cac4b319951f78c937f3d6f</string>
+				<string>4c8b6d30a843f8ecb93bb22965ab4b876b11f91f65991d3d6d4ca2c785f85b86f00bce024fbb045f5a42b359d076df7303746ddc8817dc9d4c58e0ec22e64f98</string>
 			</dict>
 		</dict>
 	</lib>

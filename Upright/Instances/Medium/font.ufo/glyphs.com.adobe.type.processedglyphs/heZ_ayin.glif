@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heZayin" format="2">
+	<unicode hex="05D6"/>
+	<advance width="346"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="146" y="0" type="curve"/>
+			<point x="246" y="0" type="line"/>
+			<point x="224" y="154"/>
+			<point x="209" y="272"/>
+			<point x="209" y="337" type="curve"/>
+			<point x="209" y="379"/>
+			<point x="210" y="419"/>
+			<point x="220" y="450" type="curve"/>
+			<point name="hintRef0001" x="310" y="450" type="line"/>
+			<point x="310" y="537" type="line"/>
+			<point name="hintRef0002" x="30" y="537" type="line"/>
+			<point x="30" y="450" type="line"/>
+			<point x="145" y="450" type="line"/>
+			<point name="hintRef0003" x="117" y="408"/>
+			<point x="110" y="374"/>
+			<point x="110" y="330" type="curve"/>
+			<point x="110" y="275"/>
+			<point x="126" y="142"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="161" y="580"/>
+	<anchor name="belowPrimaryHE" x="185" y="-26"/>
+	<anchor name="centerHE" x="26" y="241"/>
+	<anchor name="aboveLeftHE" x="16" y="580"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 450 87</string>
+							<string>vstem 110 99</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 450 87</string>
+							<string>vstem 30 280</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 450 87</string>
+							<string>vstem 30 179</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 450 87</string>
+							<string>vstem 110 99</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w346c1460l2460224154209272c209337209379210419c220450l310450l310537l30537l30450l145450117408110374c110330110275126142</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

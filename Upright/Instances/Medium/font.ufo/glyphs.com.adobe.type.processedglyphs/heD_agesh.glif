@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heDagesh" format="2">
+	<unicode hex="05BC"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="0" y="239" type="curve"/>
+			<point x="23" y="239"/>
+			<point x="39" y="256"/>
+			<point x="39" y="280" type="curve"/>
+			<point x="39" y="303"/>
+			<point x="23" y="320"/>
+			<point x="0" y="320" type="curve"/>
+			<point x="-23" y="320"/>
+			<point x="-39" y="303"/>
+			<point x="-39" y="280" type="curve"/>
+			<point x="-39" y="256"/>
+			<point x="-23" y="239"/>
+		</contour>
+	</outline>
+	<anchor name="_centerHE" x="0" y="279"/>
+	<anchor name="centerSecondaryHE" x="0" y="229"/>
+	<anchor name="_centerSecondaryHE" x="0" y="372"/>
+	<guideline y="285" identifier="znpAucETLd"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 239 81</string>
+							<string>vstem -39 78</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0c02392323939256c392803930323320c0320-23320-39303c-39280-39256-23239</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

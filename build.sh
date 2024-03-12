@@ -3,8 +3,8 @@
 set -e
 
 family=SourceHebrewSans
-upright_weights=(Black Bold ExtraLight Light Regular Semibold)
-# italic_weights=(BlackIt BoldIt ExtraLightIt LightIt It SemiboldIt)
+upright_weights=(Black Bold ExtraLight Light Medium Regular Semibold)
+# italic_weights=(BlackIt BoldIt ExtraLightIt LightIt MediumIt It SemiboldIt)
 
 # get absolute path to bash script
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null && pwd )"

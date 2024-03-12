@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Lslash" format="2">
+	<unicode hex="0141"/>
+	<advance width="512"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="106" y="0" type="line"/>
+			<point x="485" y="0" type="line"/>
+			<point x="485" y="84" type="line"/>
+			<point x="206" y="84" type="line"/>
+			<point x="206" y="285" type="line"/>
+			<point x="417" y="379" type="line"/>
+			<point x="388" y="447" type="line"/>
+			<point x="206" y="367" type="line"/>
+			<point x="206" y="655" type="line"/>
+			<point x="106" y="655" type="line"/>
+			<point x="106" y="323" type="line"/>
+			<point x="-7" y="274" type="line"/>
+			<point x="23" y="206" type="line"/>
+			<point x="106" y="242" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 84</string>
+							<string>hstem 655 -20</string>
+							<string>vstem 106 100</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w512l1060l4850l48584l20684l206285l417379l388447l206367l206655l106655l106323l-7274l23206l106242</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

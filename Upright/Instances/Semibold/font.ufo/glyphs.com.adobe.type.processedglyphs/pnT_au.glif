@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pnTau" format="2">
 	<unicode hex="10915"/>
-	<advance width="520"/>
+	<advance width="546"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="216" y="0" type="line"/>
-			<point x="316" y="0" type="line"/>
-			<point x="316" y="208" type="line"/>
-			<point x="500" y="208" type="line"/>
-			<point x="500" y="323" type="line"/>
-			<point x="316" y="323" type="line"/>
-			<point x="316" y="523" type="line"/>
-			<point x="216" y="523" type="line"/>
-			<point x="216" y="323" type="line"/>
-			<point x="32" y="323" type="line"/>
-			<point x="32" y="208" type="line"/>
-			<point x="216" y="208" type="line"/>
+			<point name="hintRef0000" x="215" y="0" type="line"/>
+			<point x="331" y="0" type="line"/>
+			<point x="331" y="225" type="line"/>
+			<point x="519" y="225" type="line"/>
+			<point x="519" y="325" type="line"/>
+			<point x="331" y="325" type="line"/>
+			<point x="331" y="539" type="line"/>
+			<point x="215" y="539" type="line"/>
+			<point x="215" y="325" type="line"/>
+			<point x="27" y="325" type="line"/>
+			<point x="27" y="225" type="line"/>
+			<point x="215" y="225" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -29,13 +29,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 208 115</string>
-							<string>vstem 216 100</string>
+							<string>hstem 225 100</string>
+							<string>vstem 215 116</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w520l2160l3160l316208l500208l500323l316323l316523l216523l216323l32323l32208l216208</string>
+				<string>w546l2150l3310l331225l519225l519325l331325l331539l215539l215325l27325l27225l215225</string>
 			</dict>
 		</dict>
 	</lib>

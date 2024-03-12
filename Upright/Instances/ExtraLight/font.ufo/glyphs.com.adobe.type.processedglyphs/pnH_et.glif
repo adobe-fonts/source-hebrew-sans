@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pnHet" format="2">
 	<unicode hex="10907"/>
-	<advance width="592"/>
+	<advance width="568"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="464" y="-202" type="line"/>
-			<point x="492" y="-202" type="line"/>
-			<point x="492" y="510" type="line"/>
-			<point x="128" y="510" type="line"/>
-			<point x="128" y="700" type="line"/>
-			<point x="100" y="700" type="line"/>
-			<point x="100" y="0" type="line"/>
-			<point x="464" y="0" type="line"/>
+			<point name="hintRef0000" x="448" y="-202" type="line"/>
+			<point x="480" y="-202" type="line"/>
+			<point x="480" y="526" type="line"/>
+			<point x="120" y="526" type="line"/>
+			<point x="120" y="722" type="line"/>
+			<point x="88" y="722" type="line"/>
+			<point x="88" y="0" type="line"/>
+			<point x="448" y="0" type="line"/>
 		</contour>
 		<contour>
-			<point x="128" y="288" type="line"/>
-			<point x="128" y="480" type="line"/>
-			<point x="464" y="480" type="line"/>
-			<point x="464" y="288" type="line"/>
+			<point x="120" y="28" type="line"/>
+			<point x="120" y="260" type="line"/>
+			<point x="448" y="260" type="line"/>
+			<point x="448" y="28" type="line"/>
 		</contour>
 		<contour>
-			<point x="128" y="30" type="line"/>
-			<point x="128" y="258" type="line"/>
-			<point x="464" y="258" type="line"/>
-			<point x="464" y="30" type="line"/>
+			<point x="120" y="288" type="line"/>
+			<point x="120" y="498" type="line"/>
+			<point x="448" y="498" type="line"/>
+			<point x="448" y="288" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -38,16 +38,16 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -181 -21</string>
-							<string>hstem 0 30</string>
-							<string>hstem 258 30</string>
-							<string>hstem 480 30</string>
-							<string>vstem 100 28</string>
-							<string>vstem 464 28</string>
+							<string>hstem 0 28</string>
+							<string>hstem 260 28</string>
+							<string>hstem 498 28</string>
+							<string>vstem 88 32</string>
+							<string>vstem 448 32</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w592l464-202l492-202l492510l128510l128700l100700l1000l4640l128288l128480l464480l464288l12830l128258l464258l46430</string>
+				<string>w568l448-202l480-202l480526l120526l120722l88722l880l4480l12028l120260l448260l44828l120288l120498l448498l448288</string>
 			</dict>
 		</dict>
 	</lib>

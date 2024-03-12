@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heZayin" format="2">
 	<unicode hex="05D6"/>
-	<advance width="276"/>
+	<advance width="305"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="140" y="0" type="curve"/>
-			<point x="185" y="0" type="line"/>
-			<point x="162" y="171"/>
-			<point x="142" y="332"/>
-			<point x="142" y="392" type="curve"/>
-			<point x="142" y="425"/>
-			<point x="142" y="457"/>
-			<point x="149" y="488" type="curve"/>
-			<point x="243" y="488" type="line"/>
-			<point x="243" y="528" type="line"/>
-			<point x="6" y="528" type="line"/>
-			<point x="6" y="488" type="line"/>
-			<point x="115" y="488" type="line"/>
-			<point x="103" y="456"/>
-			<point x="98" y="429"/>
-			<point x="98" y="390" type="curve"/>
-			<point x="98" y="329"/>
-			<point x="120" y="163"/>
+			<point name="hintRef0000" x="162" y="0" type="curve"/>
+			<point x="208" y="0" type="line"/>
+			<point x="185" y="171"/>
+			<point x="165" y="332"/>
+			<point x="165" y="392" type="curve"/>
+			<point x="165" y="425"/>
+			<point x="166" y="457"/>
+			<point x="172" y="488" type="curve"/>
+			<point x="266" y="488" type="line"/>
+			<point x="266" y="528" type="line"/>
+			<point x="30" y="528" type="line"/>
+			<point x="30" y="488" type="line"/>
+			<point x="136" y="488" type="line"/>
+			<point x="124" y="456"/>
+			<point x="120" y="429"/>
+			<point x="120" y="390" type="curve"/>
+			<point x="120" y="329"/>
+			<point x="141" y="163"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="126" y="588"/>
-	<anchor name="belowPrimaryHE" x="139" y="-29"/>
-	<anchor name="centerHE" x="12" y="255"/>
-	<anchor name="aboveLeftHE" x="0" y="588"/>
+	<anchor name="aboveHE" x="149" y="588"/>
+	<anchor name="belowPrimaryHE" x="162" y="-29"/>
+	<anchor name="centerHE" x="34" y="256"/>
+	<anchor name="aboveLeftHE" x="24" y="588"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -40,12 +40,12 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 488 40</string>
-							<string>vstem 98 44</string>
+							<string>vstem 120 45</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w276c1400l1850162171142332c142392142425142457c149488l243488l243528l6528l6488l11548810345698429c9839098329120163</string>
+				<string>w305c1620l2080185171165332c165392165425166457c172488l266488l266528l30528l30488l136488124456120429c120390120329141163</string>
 			</dict>
 		</dict>
 	</lib>

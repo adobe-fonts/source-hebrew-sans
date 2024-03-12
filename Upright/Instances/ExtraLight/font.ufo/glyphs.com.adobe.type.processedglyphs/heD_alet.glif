@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heDalet" format="2">
 	<unicode hex="05D3"/>
-	<advance width="430"/>
+	<advance width="462"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="272" y="0" type="line"/>
-			<point x="302" y="0" type="line"/>
+			<point name="hintRef0000" x="296" y="0" type="line"/>
+			<point x="328" y="0" type="line"/>
+			<point x="328" y="498" type="line"/>
+			<point x="422" y="498" type="line"/>
+			<point x="422" y="526" type="line"/>
+			<point x="30" y="526" type="line"/>
+			<point x="30" y="498" type="line"/>
 			<point x="302" y="498" type="line"/>
-			<point x="396" y="498" type="line"/>
-			<point x="396" y="526" type="line"/>
-			<point x="4" y="526" type="line"/>
-			<point x="4" y="498" type="line"/>
-			<point x="278" y="498" type="line"/>
-			<point x="272" y="472"/>
-			<point x="272" y="444"/>
-			<point x="272" y="408" type="curve"/>
+			<point x="296" y="472"/>
+			<point x="296" y="444"/>
+			<point x="296" y="408" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="210" y="590"/>
-	<anchor name="belowSecondaryHE" x="320" y="-30"/>
-	<anchor name="centerHE" x="160" y="260"/>
-	<anchor name="aboveLeftHE" x="0" y="590"/>
+	<anchor name="aboveHE" x="236" y="590"/>
+	<anchor name="belowSecondaryHE" x="346" y="-30"/>
+	<anchor name="centerHE" x="166" y="260"/>
+	<anchor name="aboveLeftHE" x="26" y="590"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -33,12 +33,12 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 498 28</string>
-							<string>vstem 272 30</string>
+							<string>vstem 296 32</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w430l2720l3020l302498l396498l396526l4526l4498l278498272472272444c272408</string>
+				<string>w462l2960l3280l328498l422498l422526l30526l30498l302498296472296444c296408</string>
 			</dict>
 		</dict>
 	</lib>

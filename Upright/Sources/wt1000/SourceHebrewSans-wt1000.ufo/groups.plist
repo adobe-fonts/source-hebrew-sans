@@ -70,6 +70,13 @@
 		<array>
 			<string>theta</string>
 		</array>
+		<key>public.kern1.HEB_AIN</key>
+		<array>
+			<string>pnAin</string>
+			<string>pnDelt</string>
+			<string>pnQof</string>
+			<string>pnTet</string>
+		</array>
 		<key>public.kern1.HEB_ALEF</key>
 		<array>
 			<string>heAlef</string>
@@ -157,10 +164,20 @@
 			<string>hePeDageshFin</string>
 			<string>hePeFin</string>
 		</array>
+		<key>public.kern1.HEB_ROSH</key>
+		<array>
+			<string>pnRosh</string>
+			<string>pnPe</string>
+		</array>
 		<key>public.kern1.HEB_SAMEKH</key>
 		<array>
 			<string>heSamekh</string>
 			<string>heSamekhDagesh</string>
+		</array>
+		<key>public.kern1.HEB_SEMK</key>
+		<array>
+			<string>pnHe</string>
+			<string>pnSemk</string>
 		</array>
 		<key>public.kern1.HEB_TET</key>
 		<array>
@@ -188,6 +205,13 @@
 			<string>heYodYod</string>
 			<string>heYodHiriq</string>
 			<string>heYodYodPatah</string>
+		</array>
+		<key>public.kern1.HEB_WAU</key>
+		<array>
+			<string>pnWau</string>
+			<string>pnMem</string>
+			<string>pnNun</string>
+			<string>pnShin</string>
 		</array>
 		<key>public.kern1.LAT_A_LC_LEFT</key>
 		<array>
@@ -633,6 +657,12 @@
 		<array>
 			<string>theta</string>
 		</array>
+		<key>public.kern2.HEB_AIN</key>
+		<array>
+			<string>pnAin</string>
+			<string>pnQof</string>
+			<string>pnTet</string>
+		</array>
 		<key>public.kern2.HEB_ALEF</key>
 		<array>
 			<string>heAlef</string>
@@ -734,6 +764,12 @@
 			<string>heShin</string>
 			<string>heTetDagesh</string>
 			<string>heSamekhDagesh</string>
+		</array>
+		<key>public.kern2.HEB_WAU</key>
+		<array>
+			<string>pnWau</string>
+			<string>pnSade</string>
+			<string>pnShin</string>
 		</array>
 		<key>public.kern2.LAT_AE_UC_RIGHT</key>
 		<array>

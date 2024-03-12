@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heAyin" format="2">
 	<unicode hex="05E2"/>
-	<advance width="540"/>
+	<advance width="538"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="58" y="-40" type="line"/>
-			<point x="320" y="0"/>
-			<point x="482" y="282"/>
-			<point x="482" y="400" type="curve"/>
-			<point x="482" y="495"/>
-			<point x="443" y="526"/>
-			<point x="362" y="526" type="curve"/>
-			<point x="328" y="526" type="line"/>
-			<point x="328" y="498" type="line"/>
-			<point x="356" y="498" type="line"/>
-			<point x="422" y="498"/>
-			<point x="450" y="475"/>
-			<point x="450" y="400" type="curve"/>
-			<point x="450" y="326"/>
-			<point x="384" y="181"/>
-			<point x="262" y="83" type="curve"/>
-			<point x="207" y="250"/>
-			<point x="148" y="401"/>
-			<point x="88" y="528" type="curve"/>
-			<point x="54" y="526" type="line"/>
-			<point x="123" y="391"/>
-			<point x="185" y="233"/>
-			<point x="240" y="66" type="curve"/>
-			<point x="188" y="29"/>
-			<point x="127" y="0"/>
-			<point x="58" y="-12" type="curve"/>
+			<point name="hintRef0000" x="44" y="-40" type="line"/>
+			<point x="356" y="-24"/>
+			<point x="478" y="202"/>
+			<point x="478" y="400" type="curve"/>
+			<point x="478" y="496"/>
+			<point x="440" y="526"/>
+			<point x="358" y="526" type="curve"/>
+			<point x="324" y="526" type="line"/>
+			<point x="324" y="498" type="line"/>
+			<point x="352" y="498" type="line"/>
+			<point x="418" y="498"/>
+			<point x="444" y="475"/>
+			<point x="444" y="400" type="curve"/>
+			<point x="444" y="266"/>
+			<point x="390" y="123"/>
+			<point x="252" y="45" type="curve"/>
+			<point x="196" y="222"/>
+			<point x="128" y="396"/>
+			<point x="66" y="528" type="curve"/>
+			<point x="30" y="526" type="line"/>
+			<point x="99" y="392"/>
+			<point x="170" y="204"/>
+			<point x="226" y="32" type="curve"/>
+			<point x="175" y="8"/>
+			<point x="113" y="-8"/>
+			<point x="40" y="-12" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -43,13 +43,14 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -40 28</string>
 							<string>hstem 498 28</string>
-							<string>vstem 450 32</string>
+							<string>vstem 444 34</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>36d0f3f9e0f79ebc5ae7aae19f88201d7fa66f40d3f948ad55c5699d57f80afd04a501f36f021b6a257011deec17a9d62e1c7c0be8c3e25c7bd444e2289c4211</string>
+				<string>5ef25375ecad94b803dfd11026f38bd7eb1f117eac1974e42f56c29894d017375c5052342033ed312b2ef80b527c689b778731819fc036c01346e8c0c0502d31</string>
 			</dict>
 		</dict>
 	</lib>

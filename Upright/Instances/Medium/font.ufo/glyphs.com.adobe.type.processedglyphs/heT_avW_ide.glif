@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heTavWide" format="2">
+	<unicode hex="FB28"/>
+	<advance width="1431"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="45" y="0" type="line"/>
+			<point x="335" y="0" type="line"/>
+			<point x="346" y="65" type="line"/>
+			<point x="333" y="168"/>
+			<point x="328" y="264"/>
+			<point x="328" y="356" type="curve"/>
+			<point x="328" y="450" type="line"/>
+			<point x="1138" y="450" type="line"/>
+			<point x="1214" y="450"/>
+			<point x="1260" y="419"/>
+			<point x="1260" y="320" type="curve"/>
+			<point x="1260" y="0" type="line"/>
+			<point x="1360" y="0" type="line"/>
+			<point x="1360" y="331" type="line"/>
+			<point x="1360" y="480"/>
+			<point x="1282" y="537"/>
+			<point x="1165" y="537" type="curve"/>
+			<point x="56" y="537" type="line"/>
+			<point x="56" y="450" type="line"/>
+			<point x="253" y="450" type="line"/>
+			<point x="237" y="416"/>
+			<point x="229" y="366"/>
+			<point x="229" y="323" type="curve"/>
+			<point x="229" y="248"/>
+			<point x="236" y="167"/>
+			<point x="243" y="86" type="curve"/>
+			<point x="45" y="84" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="736" y="590"/>
+	<anchor name="belowPrimaryHE" x="751" y="-26"/>
+	<anchor name="centerHE" x="751" y="241"/>
+	<anchor name="aboveLeftHE" x="35" y="590"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 85</string>
+							<string>hstem 450 87</string>
+							<string>vstem 229 99</string>
+							<string>vstem 1260 100</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>e143f194e90327d663d89e8569632fa0f3e5503ac62132dcc7494a65ae5c7a232d51c5d0b86ce4881c359130aad606d4d1b5eded02622f6cb27a1516174648b2</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

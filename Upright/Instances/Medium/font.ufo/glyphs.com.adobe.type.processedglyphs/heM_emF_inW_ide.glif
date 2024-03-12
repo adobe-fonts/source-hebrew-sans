@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heMemFinWide" format="2">
+	<unicode hex="FB26"/>
+	<advance width="1397"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="91" y="0" type="line"/>
+			<point x="1326" y="0" type="line"/>
+			<point x="1326" y="331" type="line"/>
+			<point x="1326" y="480"/>
+			<point x="1248" y="537"/>
+			<point x="1131" y="537" type="curve"/>
+			<point name="hintRef0001" x="30" y="537" type="line"/>
+			<point x="30" y="450" type="line"/>
+			<point x="115" y="450" type="line"/>
+			<point name="hintRef0002" x="98" y="415"/>
+			<point x="91" y="363"/>
+			<point x="91" y="302" type="curve"/>
+		</contour>
+		<contour>
+			<point x="191" y="86" type="line"/>
+			<point x="191" y="450" type="line"/>
+			<point x="1104" y="450" type="line"/>
+			<point x="1181" y="450"/>
+			<point x="1226" y="418"/>
+			<point x="1226" y="320" type="curve"/>
+			<point x="1226" y="86" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="711" y="590"/>
+	<anchor name="belowPrimaryHE" x="716" y="-26"/>
+	<anchor name="centerHE" x="716" y="280"/>
+	<anchor name="aboveLeftHE" x="1" y="590"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 86</string>
+							<string>hstem 450 87</string>
+							<string>vstem 91 100</string>
+							<string>vstem 1226 100</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 86</string>
+							<string>hstem 450 87</string>
+							<string>vstem 30 161</string>
+							<string>vstem 1226 100</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 86</string>
+							<string>hstem 450 87</string>
+							<string>vstem 91 100</string>
+							<string>vstem 1226 100</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>5b07da5f7e0864e9ac43a74f7035cb554c8cef93be3bd3f539cf3e18a1db3aa9d79cd2fe3d3bc42e448a349d1ef79530942877122ce5ed8ca3819b0448ff9c7b</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nine.T" format="2">
+	<advance width="505"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="133" y="398" type="curve"/>
+			<point x="133" y="469"/>
+			<point x="175" y="512"/>
+			<point x="236" y="512" type="curve"/>
+			<point x="310" y="512"/>
+			<point x="352" y="459"/>
+			<point x="360" y="353" type="curve"/>
+			<point x="321" y="308"/>
+			<point x="278" y="291"/>
+			<point x="237" y="291" type="curve"/>
+			<point x="164" y="291"/>
+			<point x="133" y="335"/>
+		</contour>
+		<contour>
+			<point x="208" y="-12" type="curve"/>
+			<point name="hintRef0001" x="344" y="-12"/>
+			<point x="455" y="80"/>
+			<point x="455" y="310" type="curve"/>
+			<point x="455" y="501"/>
+			<point x="361" y="589"/>
+			<point x="236" y="589" type="curve"/>
+			<point x="128" y="589"/>
+			<point x="45" y="518"/>
+			<point x="45" y="396" type="curve"/>
+			<point x="45" y="276"/>
+			<point x="117" y="216"/>
+			<point x="222" y="216" type="curve"/>
+			<point x="275" y="216"/>
+			<point x="324" y="235"/>
+			<point x="361" y="271" type="curve"/>
+			<point x="351" y="120"/>
+			<point x="286" y="69"/>
+			<point x="203" y="69" type="curve"/>
+			<point x="161" y="69"/>
+			<point x="133" y="73"/>
+			<point x="88" y="95" type="curve"/>
+			<point x="64" y="23" type="line"/>
+			<point x="113" y="-4"/>
+			<point x="150" y="-12"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 81</string>
+							<string>hstem 216 75</string>
+							<string>hstem 512 77</string>
+							<string>vstem 45 88</string>
+							<string>vstem 360 95</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 81</string>
+							<string>hstem 216 75</string>
+							<string>hstem 512 77</string>
+							<string>vstem 45 88</string>
+							<string>vstem 361 94</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>62d5a8c72ab93c7304860c356da43d896e3b2bd4a5a7cb80ec63e5f78dd330a92d2ae86e66cb51a85b5765c5c3097f51e57e3a4cdb5e7ce22be2ebad6857fa71</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

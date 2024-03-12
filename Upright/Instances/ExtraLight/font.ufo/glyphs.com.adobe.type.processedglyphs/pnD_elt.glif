@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pnDelt" format="2">
 	<unicode hex="10903"/>
-	<advance width="534"/>
+	<advance width="522"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="342" y="18" type="line"/>
-			<point x="162" y="18"/>
-			<point x="86" y="107"/>
-			<point x="86" y="252" type="curve"/>
-			<point x="86" y="384"/>
-			<point x="162" y="480"/>
-			<point x="342" y="480" type="curve"/>
-			<point x="406" y="480" type="line"/>
-			<point x="406" y="18" type="line"/>
+			<point name="hintRef0000" x="342" y="28" type="line"/>
+			<point x="162" y="28"/>
+			<point x="88" y="115"/>
+			<point x="88" y="258" type="curve"/>
+			<point x="88" y="388"/>
+			<point x="162" y="482"/>
+			<point x="342" y="482" type="curve"/>
+			<point x="402" y="482" type="line"/>
+			<point x="402" y="28" type="line"/>
 		</contour>
 		<contour>
-			<point x="338" y="-12" type="curve"/>
-			<point x="406" y="-12" type="line"/>
-			<point x="406" y="-202" type="line"/>
+			<point x="338" y="0" type="curve"/>
+			<point x="402" y="0" type="line"/>
+			<point x="402" y="-202" type="line"/>
 			<point x="434" y="-202" type="line"/>
 			<point x="434" y="510" type="line"/>
 			<point x="338" y="510" type="line"/>
 			<point x="145" y="510"/>
-			<point x="56" y="408"/>
-			<point x="56" y="252" type="curve"/>
-			<point x="56" y="95"/>
-			<point x="145" y="-12"/>
+			<point x="56" y="410"/>
+			<point x="56" y="258" type="curve"/>
+			<point x="56" y="104"/>
+			<point x="145" y="0"/>
 		</contour>
 	</outline>
 	<lib>
@@ -40,15 +40,15 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -181 -21</string>
-							<string>hstem -12 30</string>
-							<string>hstem 480 30</string>
-							<string>vstem 56 30</string>
-							<string>vstem 406 28</string>
+							<string>hstem 0 28</string>
+							<string>hstem 482 28</string>
+							<string>vstem 56 32</string>
+							<string>vstem 402 32</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>76619602cbaac9a930ba9da83f6cd63782b6685a7ad4b1fa118fb1e855c17ee130b93289c17f691e3231820f8b00784930babec5852bafc61047b6dbeb49674b</string>
+				<string>w522l342281622888115c8825888388162482c342482l402482l40228c3380l4020l402-202l434-202l434510l33851014551056410c56258561041450</string>
 			</dict>
 		</dict>
 	</lib>

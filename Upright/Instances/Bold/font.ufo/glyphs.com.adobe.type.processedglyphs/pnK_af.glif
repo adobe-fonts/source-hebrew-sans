@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pnKaf" format="2">
 	<unicode hex="1090A"/>
-	<advance width="508"/>
+	<advance width="473"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="293" y="-164" type="line"/>
-			<point x="420" y="-164" type="line"/>
-			<point x="420" y="528" type="line"/>
-			<point x="293" y="528" type="line"/>
-			<point x="293" y="475" type="line"/>
-			<point name="hintRef0001" x="243" y="520"/>
-			<point x="163" y="540"/>
-			<point x="61" y="540" type="curve"/>
-			<point x="61" y="395" type="line"/>
-			<point x="256" y="395"/>
-			<point x="293" y="373"/>
-			<point x="293" y="336" type="curve"/>
-			<point x="293" y="292"/>
-			<point x="256" y="267"/>
-			<point x="61" y="267" type="curve"/>
-			<point x="61" y="122" type="line"/>
-			<point x="176" y="122"/>
-			<point x="246" y="142"/>
-			<point x="293" y="179" type="curve"/>
+			<point name="hintRef0000" x="266" y="-164" type="line"/>
+			<point x="413" y="-164" type="line"/>
+			<point x="413" y="544" type="line"/>
+			<point x="266" y="544" type="line"/>
+			<point x="266" y="492" type="line"/>
+			<point name="hintRef0001" x="217" y="536"/>
+			<point x="142" y="556"/>
+			<point x="43" y="556" type="curve"/>
+			<point x="43" y="428" type="line"/>
+			<point x="230" y="428"/>
+			<point x="266" y="391"/>
+			<point x="266" y="328" type="curve"/>
+			<point x="266" y="270"/>
+			<point x="230" y="230"/>
+			<point x="43" y="230" type="curve"/>
+			<point x="43" y="102" type="line"/>
+			<point x="154" y="102"/>
+			<point x="221" y="121"/>
+			<point x="266" y="159" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -37,9 +37,9 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -143 -21</string>
-							<string>hstem 122 145</string>
-							<string>hstem 395 133</string>
-							<string>vstem 293 127</string>
+							<string>hstem 102 128</string>
+							<string>hstem 428 116</string>
+							<string>vstem 266 147</string>
 						</array>
 					</dict>
 					<dict>
@@ -48,14 +48,14 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -143 -21</string>
-							<string>hstem 122 145</string>
-							<string>hstem 395 145</string>
-							<string>vstem 293 127</string>
+							<string>hstem 102 128</string>
+							<string>hstem 428 128</string>
+							<string>vstem 266 147</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w508l293-164l420-164l420528l293528l293475243520163540c61540l61395256395293373c293336293292256267c61267l61122176122246142c293179</string>
+				<string>w473l266-164l413-164l413544l266544l266492217536142556c43556l43428230428266391c266328266270230230c43230l43102154102221121c266159</string>
 			</dict>
 		</dict>
 	</lib>

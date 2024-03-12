@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heLamed" format="2">
 	<unicode hex="05DC"/>
-	<advance width="434"/>
+	<advance width="444"/>
 	<outline>
 		<contour>
 			<point x="108" y="-12" type="line"/>
@@ -12,8 +12,8 @@
 			<point x="344" y="526"/>
 			<point x="222" y="526" type="curve" smooth="yes"/>
 			<point x="72" y="526" type="line"/>
-			<point x="72" y="716" type="line"/>
-			<point x="40" y="716" type="line"/>
+			<point x="72" y="722" type="line"/>
+			<point x="40" y="722" type="line"/>
 			<point x="40" y="498" type="line"/>
 			<point x="212" y="498" type="line" smooth="yes"/>
 			<point x="312" y="498"/>
@@ -28,4 +28,10 @@
 	<anchor name="belowLeftHE" x="156" y="-30"/>
 	<anchor name="centerHE" x="156" y="320"/>
 	<anchor name="aboveLeftHE" x="-94" y="590"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,1,1,1</string>
+		</dict>
+	</lib>
 </glyph>

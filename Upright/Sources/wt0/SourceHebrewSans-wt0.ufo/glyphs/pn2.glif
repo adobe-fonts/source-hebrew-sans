@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pn2" format="2">
 	<unicode hex="1091A"/>
-	<advance width="424"/>
+	<advance width="364"/>
 	<outline>
-		<component base="ai2"/>
+		<component base="pn1"/>
+		<component base="pn1" xOffset="160"/>
 	</outline>
 	<lib>
 		<dict>
 			<key>public.markColor</key>
-			<string>0.8,0.4001,0.999,1</string>
+			<string>0.4,0.8,0.9989,1</string>
 		</dict>
 	</lib>
 </glyph>

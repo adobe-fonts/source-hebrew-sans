@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heMemFinWide" format="2">
 	<unicode hex="FB26"/>
-	<advance width="1450"/>
+	<advance width="1416"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="94" y="0" type="line"/>
-			<point x="1388" y="0" type="line"/>
-			<point x="1388" y="332" type="line"/>
-			<point x="1388" y="486"/>
-			<point x="1298" y="548"/>
-			<point x="1172" y="548" type="curve"/>
-			<point name="hintRef0001" x="64" y="548" type="line"/>
-			<point x="64" y="400" type="line"/>
-			<point x="138" y="400" type="line"/>
-			<point name="hintRef0002" x="110" y="354"/>
-			<point x="94" y="278"/>
-			<point x="94" y="190" type="curve"/>
+			<point name="hintRef0000" x="70" y="0" type="line"/>
+			<point x="1362" y="0" type="line"/>
+			<point x="1362" y="322" type="line"/>
+			<point x="1362" y="486"/>
+			<point x="1272" y="548"/>
+			<point x="1136" y="548" type="curve"/>
+			<point name="hintRef0001" x="30" y="548" type="line"/>
+			<point x="30" y="400" type="line"/>
+			<point x="114" y="400" type="line"/>
+			<point name="hintRef0002" x="86" y="354"/>
+			<point x="70" y="278"/>
+			<point x="70" y="190" type="curve"/>
 		</contour>
 		<contour>
-			<point x="266" y="148" type="line"/>
-			<point x="266" y="400" type="line"/>
-			<point x="1116" y="400" type="line"/>
-			<point x="1186" y="400"/>
-			<point x="1216" y="382"/>
-			<point x="1216" y="304" type="curve"/>
-			<point x="1216" y="148" type="line"/>
+			<point x="242" y="148" type="line"/>
+			<point x="242" y="400" type="line"/>
+			<point x="1090" y="400" type="line"/>
+			<point x="1154" y="400"/>
+			<point x="1190" y="376"/>
+			<point x="1190" y="304" type="curve"/>
+			<point x="1190" y="148" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="740" y="590"/>
-	<anchor name="belowPrimaryHE" x="740" y="-22"/>
-	<anchor name="centerHE" x="740" y="280"/>
-	<anchor name="aboveLeftHE" x="40" y="590"/>
+	<anchor name="aboveHE" x="706" y="590"/>
+	<anchor name="belowPrimaryHE" x="706" y="-22"/>
+	<anchor name="centerHE" x="706" y="280"/>
+	<anchor name="aboveLeftHE" x="6" y="590"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -44,8 +44,8 @@
 						<array>
 							<string>hstem 0 148</string>
 							<string>hstem 400 148</string>
-							<string>vstem 94 172</string>
-							<string>vstem 1216 172</string>
+							<string>vstem 70 172</string>
+							<string>vstem 1190 172</string>
 						</array>
 					</dict>
 					<dict>
@@ -55,8 +55,8 @@
 						<array>
 							<string>hstem 0 148</string>
 							<string>hstem 400 148</string>
-							<string>vstem 64 202</string>
-							<string>vstem 1216 172</string>
+							<string>vstem 30 212</string>
+							<string>vstem 1190 172</string>
 						</array>
 					</dict>
 					<dict>
@@ -66,13 +66,13 @@
 						<array>
 							<string>hstem 0 148</string>
 							<string>hstem 400 148</string>
-							<string>vstem 94 172</string>
-							<string>vstem 1216 172</string>
+							<string>vstem 70 172</string>
+							<string>vstem 1190 172</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>131b4190583a4516e8b82389b5e043d5ebe895e9babea43dbed383aae078b14081947135234afc92e72c0c1f5d639a991468cfda2c48e43ed616307bcdd44df0</string>
+				<string>3c7e40d30c84bb0ce8778518b4b02c1736ea53d926e278a3c01561ccda6e8e111d801d7c09ea7846eada13b250fc01797bd975da5e5f0113efe9be9fc7b16d2d</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pnQof" format="2">
+	<unicode hex="10912"/>
+	<advance width="640"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="278" y="-180" type="line"/>
+			<point x="362" y="-180" type="line"/>
+			<point x="362" y="44" type="line"/>
+			<point x="502" y="60"/>
+			<point x="599" y="153"/>
+			<point x="599" y="296" type="curve"/>
+			<point x="599" y="455"/>
+			<point x="482" y="549"/>
+			<point x="320" y="549" type="curve"/>
+			<point x="157" y="549"/>
+			<point x="41" y="456"/>
+			<point x="41" y="296" type="curve"/>
+			<point x="41" y="153"/>
+			<point x="137" y="60"/>
+			<point x="278" y="44" type="curve"/>
+		</contour>
+		<contour>
+			<point x="141" y="296" type="curve"/>
+			<point x="141" y="389"/>
+			<point x="196" y="448"/>
+			<point x="278" y="462" type="curve"/>
+			<point x="278" y="128" type="line"/>
+			<point x="196" y="143"/>
+			<point x="141" y="203"/>
+		</contour>
+		<contour>
+			<point x="499" y="296" type="curve"/>
+			<point x="499" y="203"/>
+			<point x="443" y="143"/>
+			<point x="362" y="128" type="curve"/>
+			<point x="362" y="462" type="line"/>
+			<point x="443" y="448"/>
+			<point x="499" y="389"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -159 -21</string>
+							<string>hstem 462 87</string>
+							<string>vstem 41 100</string>
+							<string>vstem 278 84</string>
+							<string>vstem 499 100</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>60cbd12656ddc93b8b72437363e9287b66e13049fedf7e027d4a9c7cdaab007841a51060ab8b7ef36372e13ed98b741faf4ccf3139e419898c3e6c96a5bc6088</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

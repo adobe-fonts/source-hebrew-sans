@@ -4,24 +4,24 @@
 	<advance width="480"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="264" y="0" type="line"/>
-			<point x="411" y="0" type="line"/>
-			<point x="411" y="325" type="line"/>
-			<point x="411" y="484"/>
-			<point x="325" y="544"/>
-			<point x="196" y="544" type="curve"/>
-			<point x="20" y="544" type="line"/>
-			<point x="20" y="417" type="line"/>
-			<point x="156" y="417" type="line"/>
-			<point x="229" y="417"/>
-			<point x="264" y="396"/>
-			<point x="264" y="310" type="curve"/>
+			<point name="hintRef0000" x="273" y="0" type="line"/>
+			<point x="421" y="0" type="line"/>
+			<point x="421" y="325" type="line"/>
+			<point x="421" y="484"/>
+			<point x="335" y="544"/>
+			<point x="205" y="544" type="curve"/>
+			<point x="30" y="544" type="line"/>
+			<point x="30" y="417" type="line"/>
+			<point x="166" y="417" type="line"/>
+			<point x="234" y="417"/>
+			<point x="273" y="390"/>
+			<point x="273" y="310" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="244" y="574"/>
-	<anchor name="belowSecondaryHE" x="389" y="-23"/>
-	<anchor name="centerHE" x="175" y="227"/>
-	<anchor name="aboveLeftHE" x="16" y="574"/>
+	<anchor name="belowSecondaryHE" x="399" y="-23"/>
+	<anchor name="aboveHE" x="250" y="574"/>
+	<anchor name="centerHE" x="150" y="227"/>
+	<anchor name="aboveLeftHE" x="26" y="574"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -34,12 +34,12 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 417 127</string>
-							<string>vstem 264 147</string>
+							<string>vstem 273 148</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w480l2640l4110l411325411484325544c196544l20544l20417l156417229417264396c264310</string>
+				<string>w480l2730l4210l421325421484335544c205544l30544l30417l166417234417273390c273310</string>
 			</dict>
 		</dict>
 	</lib>

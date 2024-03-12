@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="newsheqel.P" format="2">
+	<advance width="709"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="83" y="0" type="line"/>
+			<point x="176" y="0" type="line"/>
+			<point x="176" y="465" type="line"/>
+			<point x="284" y="465" type="line"/>
+			<point x="348" y="465"/>
+			<point x="389" y="439"/>
+			<point x="389" y="358" type="curve"/>
+			<point x="389" y="192" type="line"/>
+			<point x="463" y="192" type="line"/>
+			<point x="463" y="375" type="line"/>
+			<point x="463" y="493"/>
+			<point x="401" y="537"/>
+			<point x="302" y="537" type="curve"/>
+			<point x="83" y="537" type="line"/>
+		</contour>
+		<contour>
+			<point x="247" y="0" type="line"/>
+			<point x="461" y="0" type="line"/>
+			<point x="563" y="0"/>
+			<point x="627" y="43"/>
+			<point x="627" y="161" type="curve"/>
+			<point x="627" y="537" type="line"/>
+			<point x="534" y="537" type="line"/>
+			<point x="534" y="179" type="line"/>
+			<point x="534" y="98"/>
+			<point x="491" y="72"/>
+			<point x="423" y="72" type="curve"/>
+			<point x="320" y="72" type="line"/>
+			<point x="320" y="335" type="line"/>
+			<point x="247" y="335" type="line"/>
+		</contour>
+	</outline>
+	<guideline x="253" y="278" angle="90" identifier="51LWLohGsJ"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 72</string>
+							<string>hstem 192 143</string>
+							<string>hstem 465 72</string>
+							<string>vstem 83 93</string>
+							<string>vstem 247 73</string>
+							<string>vstem 389 74</string>
+							<string>vstem 534 93</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>a7568aad977749fbc777fb460f8f46287e917e61e486bacd101533ead6bf2ab6643447bd9db6d1b8fe5bd5ae998650058ff1cd6ee6f1e3a0880d65343e111ca2</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

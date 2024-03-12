@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heGimel" format="2">
+	<unicode hex="05D2"/>
+	<advance width="387"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="40" y="-8" type="line"/>
+			<point x="152" y="-7"/>
+			<point x="208" y="77"/>
+			<point x="222" y="145" type="curve"/>
+			<point x="238" y="0" type="line"/>
+			<point x="330" y="0" type="line"/>
+			<point x="295" y="370" type="line"/>
+			<point x="286" y="476"/>
+			<point x="238" y="537"/>
+			<point x="135" y="537" type="curve"/>
+			<point x="50" y="537" type="line"/>
+			<point x="50" y="450" type="line"/>
+			<point x="107" y="450" type="line"/>
+			<point x="168" y="450"/>
+			<point x="195" y="424"/>
+			<point x="201" y="352" type="curve"/>
+			<point x="209" y="265" type="line"/>
+			<point x="208" y="160"/>
+			<point x="133" y="85"/>
+			<point x="40" y="81" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="180" y="580"/>
+	<anchor name="belowPrimaryHE" x="180" y="-26"/>
+	<anchor name="centerHE" x="101" y="295"/>
+	<anchor name="aboveLeftHE" x="35" y="580"/>
+	<anchor name="belowPrimaryHECXT" x="205" y="-26"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 450 87</string>
+							<string>vstem 40 290</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w387l40-8152-720877c222145l2380l3300l295370286476238537c135537l50537l50450l107450168450195424c201352l20926520816013385c4081</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

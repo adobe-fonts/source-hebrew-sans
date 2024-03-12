@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="one.T" format="2">
+	<advance width="505"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="76" y="0" type="line"/>
+			<point x="448" y="0" type="line"/>
+			<point x="448" y="84" type="line"/>
+			<point x="320" y="84" type="line"/>
+			<point x="320" y="577" type="line"/>
+			<point x="245" y="577" type="line"/>
+			<point x="207" y="554"/>
+			<point x="164" y="538"/>
+			<point x="104" y="527" type="curve"/>
+			<point x="104" y="461" type="line"/>
+			<point x="219" y="461" type="line"/>
+			<point x="219" y="84" type="line"/>
+			<point x="76" y="84" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 84</string>
+							<string>hstem 461 116</string>
+							<string>vstem 219 101</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w505l760l4480l44884l32084l320577l245577207554164538c104527l104461l219461l21984l7684</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

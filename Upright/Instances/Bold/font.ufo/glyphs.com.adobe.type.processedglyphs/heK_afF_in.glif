@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heKafFin" format="2">
 	<unicode hex="05DA"/>
-	<advance width="485"/>
+	<advance width="482"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="266" y="-164" type="line"/>
-			<point x="413" y="-164" type="line"/>
-			<point x="413" y="325" type="line"/>
-			<point x="413" y="484"/>
-			<point x="327" y="544"/>
-			<point x="197" y="544" type="curve"/>
-			<point x="20" y="544" type="line"/>
-			<point x="20" y="417" type="line"/>
-			<point x="158" y="417" type="line"/>
-			<point x="231" y="417"/>
-			<point x="266" y="396"/>
-			<point x="266" y="310" type="curve"/>
+			<point name="hintRef0000" x="275" y="-164" type="line"/>
+			<point x="422" y="-164" type="line"/>
+			<point x="422" y="325" type="line"/>
+			<point x="422" y="484"/>
+			<point x="336" y="544"/>
+			<point x="207" y="544" type="curve"/>
+			<point x="30" y="544" type="line"/>
+			<point x="30" y="417" type="line"/>
+			<point x="168" y="417" type="line"/>
+			<point x="236" y="417"/>
+			<point x="275" y="391"/>
+			<point x="275" y="310" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="228" y="574"/>
-	<anchor name="centerSecondaryHE" x="175" y="316"/>
-	<anchor name="aboveLeftHE" x="16" y="574"/>
-	<anchor name="belowPrimaryHE" x="175" y="-23"/>
-	<anchor name="centerHE" x="175" y="227"/>
+	<anchor name="aboveHE" x="237" y="574"/>
+	<anchor name="centerSecondaryHE" x="150" y="316"/>
+	<anchor name="aboveLeftHE" x="26" y="574"/>
+	<anchor name="belowPrimaryHE" x="150" y="-23"/>
+	<anchor name="centerHE" x="150" y="227"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -36,12 +36,12 @@
 						<array>
 							<string>hstem -143 -21</string>
 							<string>hstem 417 127</string>
-							<string>vstem 266 147</string>
+							<string>vstem 275 147</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w485l266-164l413-164l413325413484327544c197544l20544l20417l158417231417266396c266310</string>
+				<string>w482l275-164l422-164l422325422484336544c207544l30544l30417l168417236417275391c275310</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heZayin" format="2">
 	<unicode hex="05D6"/>
-	<advance width="312"/>
+	<advance width="333"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="136" y="0" type="curve"/>
-			<point x="218" y="0" type="line"/>
-			<point x="196" y="159"/>
-			<point x="180" y="290"/>
-			<point x="180" y="354" type="curve"/>
-			<point x="180" y="393"/>
-			<point x="181" y="431"/>
-			<point x="190" y="462" type="curve"/>
-			<point name="hintRef0001" x="282" y="462" type="line"/>
-			<point x="282" y="534" type="line"/>
-			<point x="11" y="534" type="line"/>
-			<point x="11" y="462" type="line"/>
-			<point x="128" y="462" type="line"/>
-			<point name="hintRef0002" x="105" y="423"/>
-			<point x="99" y="390"/>
-			<point x="99" y="349" type="curve"/>
-			<point x="99" y="291"/>
-			<point x="116" y="148"/>
+			<point name="hintRef0000" x="151" y="0" type="curve"/>
+			<point x="234" y="0" type="line"/>
+			<point x="212" y="159"/>
+			<point x="196" y="290"/>
+			<point x="196" y="354" type="curve"/>
+			<point x="196" y="393"/>
+			<point x="197" y="431"/>
+			<point x="206" y="462" type="curve"/>
+			<point name="hintRef0001" x="297" y="462" type="line"/>
+			<point x="297" y="534" type="line"/>
+			<point x="30" y="534" type="line"/>
+			<point x="30" y="462" type="line"/>
+			<point x="142" y="462" type="line"/>
+			<point name="hintRef0002" x="119" y="423"/>
+			<point x="113" y="390"/>
+			<point x="113" y="349" type="curve"/>
+			<point x="113" y="291"/>
+			<point x="130" y="148"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="142" y="583"/>
-	<anchor name="belowPrimaryHE" x="163" y="-27"/>
-	<anchor name="centerHE" x="17" y="242"/>
-	<anchor name="aboveLeftHE" x="0" y="583"/>
+	<anchor name="aboveHE" x="157" y="583"/>
+	<anchor name="belowPrimaryHE" x="178" y="-27"/>
+	<anchor name="centerHE" x="29" y="245"/>
+	<anchor name="aboveLeftHE" x="19" y="583"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -40,7 +40,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 462 72</string>
-							<string>vstem 99 81</string>
+							<string>vstem 113 83</string>
 						</array>
 					</dict>
 					<dict>
@@ -49,7 +49,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 462 72</string>
-							<string>vstem 11 271</string>
+							<string>vstem 30 267</string>
 						</array>
 					</dict>
 					<dict>
@@ -58,12 +58,12 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 462 72</string>
-							<string>vstem 99 81</string>
+							<string>vstem 113 83</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w312c1360l2180196159180290c180354180393181431c190462l282462l282534l11534l11462l12846210542399390c9934999291116148</string>
+				<string>w333c1510l2340212159196290c196354196393197431c206462l297462l297534l30534l30462l142462119423113390c113349113291130148</string>
 			</dict>
 		</dict>
 	</lib>

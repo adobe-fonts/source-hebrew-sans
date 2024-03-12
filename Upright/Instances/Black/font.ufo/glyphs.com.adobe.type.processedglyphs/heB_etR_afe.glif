@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heBetRafe" format="2">
 	<unicode hex="FB4C"/>
-	<advance width="554"/>
+	<advance width="532"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="144" y="624" type="line"/>
+			<point name="hintRef0000" x="40" y="0" type="line"/>
+			<point x="508" y="0" type="line"/>
+			<point name="hintRef0001" x="508" y="144" type="line"/>
+			<point x="431" y="148" type="line"/>
+			<point x="436" y="203"/>
+			<point x="438" y="243"/>
+			<point x="438" y="288" type="curve"/>
+			<point x="438" y="458"/>
+			<point x="352" y="548"/>
+			<point x="172" y="548" type="curve"/>
+			<point x="50" y="548" type="line"/>
+			<point x="50" y="400" type="line"/>
+			<point x="118" y="400" type="line"/>
+			<point x="226" y="400"/>
+			<point x="264" y="366"/>
+			<point x="264" y="280" type="curve"/>
+			<point name="hintRef0002" x="264" y="238"/>
+			<point x="264" y="211"/>
+			<point x="262" y="148" type="curve"/>
+			<point x="40" y="148" type="line"/>
+		</contour>
+		<contour>
+			<point name="hintRef0003" x="144" y="624" type="line"/>
 			<point x="376" y="624" type="line"/>
 			<point x="376" y="692" type="line"/>
 			<point x="144" y="692" type="line"/>
-		</contour>
-		<contour>
-			<point x="54" y="0" type="line"/>
-			<point x="502" y="0" type="line"/>
-			<point x="502" y="148" type="line"/>
-			<point x="437" y="148" type="line"/>
-			<point name="hintRef0001" x="442" y="197"/>
-			<point x="444" y="241"/>
-			<point x="444" y="288" type="curve"/>
-			<point x="444" y="458"/>
-			<point x="358" y="548"/>
-			<point x="178" y="548" type="curve"/>
-			<point x="66" y="548" type="line"/>
-			<point x="66" y="400" type="line"/>
-			<point x="124" y="400" type="line"/>
-			<point x="236" y="400"/>
-			<point x="270" y="370"/>
-			<point x="270" y="280" type="curve"/>
-			<point x="270" y="237"/>
-			<point x="270" y="189"/>
-			<point x="269" y="148" type="curve"/>
-			<point x="54" y="148" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -46,7 +46,7 @@
 							<string>hstem 0 148</string>
 							<string>hstem 400 148</string>
 							<string>hstem 624 68</string>
-							<string>vstem 144 232</string>
+							<string>vstem 264 174</string>
 						</array>
 					</dict>
 					<dict>
@@ -54,15 +54,37 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 0 146</string>
+							<string>hstem 400 148</string>
+							<string>hstem 624 68</string>
+							<string>vstem 264 174</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
 							<string>hstem 0 148</string>
 							<string>hstem 400 148</string>
 							<string>hstem 624 68</string>
-							<string>vstem 270 174</string>
+							<string>vstem 264 174</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 148</string>
+							<string>hstem 400 148</string>
+							<string>hstem 624 68</string>
+							<string>vstem 144 232</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>dc4fadc0b6b346365a464c3115cfdaa2c1224547c65e9b63b88560956dd10b8a06873a2c5e5441c7fcf06e1488b78dda70e975ae3cefcb3b09ce142468445244</string>
+				<string>5f6fa6b16d805fea04ce1bec8eae7c936f0789b608a0de59f48308073af24458e2636fa2a10708d71327d96bcbcca948d7ea1ccc094990276acdb6b0f495535e</string>
 			</dict>
 		</dict>
 	</lib>

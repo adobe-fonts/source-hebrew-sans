@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heKafFin" format="2">
 	<unicode hex="05DA"/>
-	<advance width="452"/>
+	<advance width="446"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="302" y="-202" type="line"/>
-			<point x="332" y="-202" type="line"/>
-			<point x="332" y="340" type="line"/>
-			<point x="332" y="474"/>
-			<point x="266" y="526"/>
-			<point x="166" y="526" type="curve"/>
-			<point x="4" y="526" type="line"/>
-			<point x="4" y="498" type="line"/>
-			<point x="158" y="498" type="line"/>
-			<point x="246" y="498"/>
-			<point x="302" y="460"/>
-			<point x="302" y="336" type="curve"/>
+			<point name="hintRef0000" x="326" y="-202" type="line"/>
+			<point x="358" y="-202" type="line"/>
+			<point x="358" y="340" type="line"/>
+			<point x="358" y="474"/>
+			<point x="292" y="526"/>
+			<point x="192" y="526" type="curve"/>
+			<point x="30" y="526" type="line"/>
+			<point x="30" y="498" type="line"/>
+			<point x="184" y="498" type="line"/>
+			<point x="272" y="498"/>
+			<point x="326" y="460"/>
+			<point x="326" y="336" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="170" y="590"/>
-	<anchor name="centerSecondaryHE" x="150" y="390"/>
-	<anchor name="aboveLeftHE" x="0" y="590"/>
-	<anchor name="belowPrimaryHE" x="150" y="-30"/>
-	<anchor name="centerHE" x="150" y="260"/>
+	<anchor name="aboveHE" x="196" y="590"/>
+	<anchor name="centerSecondaryHE" x="166" y="390"/>
+	<anchor name="aboveLeftHE" x="26" y="590"/>
+	<anchor name="belowPrimaryHE" x="166" y="-30"/>
+	<anchor name="centerHE" x="166" y="260"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -36,12 +36,12 @@
 						<array>
 							<string>hstem -181 -21</string>
 							<string>hstem 498 28</string>
-							<string>vstem 302 30</string>
+							<string>vstem 326 32</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w452l302-202l332-202l332340332474266526c166526l4526l4498l158498246498302460c302336</string>
+				<string>w446l326-202l358-202l358340358474292526c192526l30526l30498l184498272498326460c326336</string>
 			</dict>
 		</dict>
 	</lib>

@@ -4,6 +4,34 @@
 # 	l=Windows_Compatible_MenuName
 # 	m=1,Macintosh_Compatible_MenuName
 
+# Language IDs:
+#	0x40D he-IL	Hebrew (Israel)‎
+#	0x43D yi-001 Yiddish (World)
+#
+#	Source: http://msdn.microsoft.com/en-us/goglobal/bb896001.aspx
+
+# ====================================================================
+# Variable fonts
+
+[SourceHebrewSansVF-Upright]
+	f=Source Hebrew Sans VF
+	s=ExtraLight
+	f=3,1,0x40D,Source Sans VF \05E2\05D1\05E8\05D9\05EA
+	s=3,1,0x40D,Regular
+	f=3,1,0x43D,Source Sans VF \05E2\05D1\05E8\05D9\05EA
+	s=3,1,0x43D,Regular
+
+[SourceHebrewSansVF-Italic]
+	f=Source Hebrew Sans VF
+	s=ExtraLight Italic
+	f=3,1,0x40D,Source Sans VF \05E2\05D1\05E8\05D9\05EA
+	s=3,1,0x40D,Italic
+	f=3,1,0x43D,Source Sans VF \05E2\05D1\05E8\05D9\05EA
+	s=3,1,0x43D,Italic
+
+# ====================================================================
+# Instance fonts (statics)
+
 [SourceHebrewSans-ExtraLight]
 	f=Source Hebrew Sans
 	s=ExtraLight
@@ -40,19 +68,6 @@
 	s=3,1,0x40D,Light Italic
 	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA Light
 
-[SourceHebrewSans-LightItAlt]
-	f=Source Hebrew Sans
-	s=Light Italic Alt
-	l=Source Hebrew Sans Light Italic Alt
-	m=1,Source Hebrew Sans Light Italic Alt
-	f=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
-	s=3,1,0x40D,Light Italic Alt
-	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA Light Italic Alt
-	wpff= Source Hebrew Sans Alt
-	wpff=1, Source Hebrew Sans Alt
-	wpfs=Light Italic
-	wpfs=1, Light Italic
-
 [SourceHebrewSans-Regular]
 	f=Source Hebrew Sans
 	s=Regular
@@ -71,18 +86,23 @@
 	s=3,1,0x40D,Italic
 	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
 
-[SourceHebrewSans-ItAlt]
+[SourceHebrewSans-Medium]
 	f=Source Hebrew Sans
-	s=Italic Alt
-	l=Source Hebrew Sans Italic Alt
-	m=1,Source Hebrew Sans Italic Alt
+	s=Medium
+	l=Source Hebrew Sans Medium
+	m=1,Source Hebrew Sans Medium
 	f=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
-	s=3,1,0x40D,Italic Alt
-	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA Italic Alt
-	wpff= Source Hebrew Sans Alt
-	wpff=1, Source Hebrew Sans Alt
-	wpfs=Italic
-	wpfs=1, Italic
+	s=3,1,0x40D,Medium
+	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA Medium
+
+[SourceHebrewSans-MediumIt]
+	f=Source Hebrew Sans
+	s=Medium Italic
+	l=Source Hebrew Sans Medium
+	m=1,Source Hebrew Sans Medium Italic
+	f=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
+	s=3,1,0x40D,Medium Italic
+	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA Medium
 
 [SourceHebrewSans-Semibold]
 	f=Source Hebrew Sans
@@ -99,21 +119,8 @@
 	l=Source Hebrew Sans Semibold
 	m=1,Source Hebrew Sans Semibold Italic
 	f=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
-	s=3,1,0x40D,Semibold
+	s=3,1,0x40D,Semibold Italic
 	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA Semibold
-
-[SourceHebrewSans-SemiboldItAlt]
-	f=Source Hebrew Sans
-	s=Semibold Italic Alt
-	l=Source Hebrew Sans Smbd Italic Alt
-	m=1,Source Hebrew Sans Smbd Italic Alt
-	f=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
-	s=3,1,0x40D,Semibold Italic Alt
-	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA Smbd Italic Alt
-	wpff= Source Hebrew Sans Alt
-	wpff=1, Source Hebrew Sans Alt
-	wpfs=Semibold Italic
-	wpfs=1, Semibold Italic
 
 [SourceHebrewSans-Bold]
 	f=Source Hebrew Sans
@@ -132,19 +139,6 @@
 	f=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
 	s=3,1,0x40D,Bold Italic
 	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
-
-[SourceHebrewSans-BoldItAlt]
-	f=Source Hebrew Sans
-	s=Bold Italic Alt
-	l=Source Hebrew Sans Italic Alt
-	m=1,Source Hebrew Sans Bold Italic Alt
-	f=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA
-	s=3,1,0x40D,Bold Italic Alt
-	l=3,1,0x40D,Source Sans \05E2\05D1\05E8\05D9\05EA Italic Alt
-	wpff= Source Hebrew Sans Alt
-	wpff=1, Source Hebrew Sans Alt
-	wpfs=Bold Italic
-	wpfs=1, Bold Italic
 
 [SourceHebrewSans-Black]
 	f=Source Hebrew Sans

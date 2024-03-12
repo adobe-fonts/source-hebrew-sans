@@ -2,10 +2,23 @@
 <glyph name="heDagesh" format="2">
 	<unicode hex="05BC"/>
 	<outline>
-		<component base="dotaccentcmb" xScale="0.816" yScale="0.816" yOffset="-242"/>
+		<contour>
+			<point x="0" y="239" type="curve" smooth="yes"/>
+			<point x="22" y="239"/>
+			<point x="37" y="255"/>
+			<point x="37" y="279" type="curve" smooth="yes"/>
+			<point x="37" y="301"/>
+			<point x="22" y="317"/>
+			<point x="0" y="317" type="curve" smooth="yes"/>
+			<point x="-22" y="317"/>
+			<point x="-37" y="301"/>
+			<point x="-37" y="279" type="curve" smooth="yes"/>
+			<point x="-37" y="255"/>
+			<point x="-22" y="239"/>
+		</contour>
 	</outline>
 	<anchor name="_centerHE" x="0" y="278"/>
-	<anchor name="centerSecondaryHE" x="0" y="231"/>
+	<anchor name="centerSecondaryHE" x="0" y="230"/>
 	<anchor name="_centerSecondaryHE" x="0" y="373"/>
 	<guideline y="285" identifier="znpAucETLd"/>
 </glyph>

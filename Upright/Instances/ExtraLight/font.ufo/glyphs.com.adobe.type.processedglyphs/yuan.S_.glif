@@ -5,27 +5,27 @@
 		<contour>
 			<point name="hintRef0000" x="220" y="0" type="line"/>
 			<point x="250" y="0" type="line"/>
-			<point x="250" y="270" type="line"/>
-			<point x="420" y="270" type="line"/>
-			<point x="420" y="298" type="line"/>
-			<point x="262" y="298" type="line"/>
-			<point x="440" y="546" type="line"/>
-			<point x="404" y="546" type="line"/>
-			<point x="304" y="400" type="line"/>
-			<point name="hintRef0001" x="279" y="363"/>
-			<point x="266" y="346"/>
-			<point x="238" y="300" type="curve"/>
-			<point x="234" y="300" type="line"/>
-			<point x="206" y="346"/>
-			<point x="192" y="364"/>
-			<point x="168" y="400" type="curve"/>
-			<point x="68" y="546" type="line"/>
-			<point x="32" y="546" type="line"/>
-			<point name="hintRef0002" x="208" y="298" type="line"/>
-			<point x="118" y="298" type="line"/>
-			<point x="52" y="296" type="line"/>
-			<point x="52" y="270" type="line"/>
-			<point x="220" y="270" type="line"/>
+			<point x="250" y="230" type="line"/>
+			<point x="420" y="230" type="line"/>
+			<point x="420" y="258" type="line"/>
+			<point x="262" y="258" type="line"/>
+			<point x="440" y="526" type="line"/>
+			<point x="404" y="526" type="line"/>
+			<point x="304" y="368" type="line"/>
+			<point name="hintRef0001" x="278" y="328"/>
+			<point x="268" y="310"/>
+			<point x="238" y="260" type="curve"/>
+			<point x="234" y="260" type="line"/>
+			<point x="204" y="310"/>
+			<point x="192" y="329"/>
+			<point x="168" y="368" type="curve"/>
+			<point x="68" y="526" type="line"/>
+			<point x="32" y="526" type="line"/>
+			<point name="hintRef0002" x="208" y="258" type="line"/>
+			<point x="118" y="258" type="line"/>
+			<point x="52" y="256" type="line"/>
+			<point x="52" y="230" type="line"/>
+			<point x="220" y="230" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -39,7 +39,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 270 28</string>
+							<string>hstem 230 28</string>
 							<string>vstem 220 30</string>
 						</array>
 					</dict>
@@ -48,7 +48,7 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 270 30</string>
+							<string>hstem 230 30</string>
 							<string>vstem 220 30</string>
 						</array>
 					</dict>
@@ -57,13 +57,13 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 270 28</string>
+							<string>hstem 230 28</string>
 							<string>vstem 220 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>9c604fb1d16c61d293acfc7b02be2c6373e556384ec00c374c071f6f79e75463d49518ec03fee1a77e31c193c1dd005cee0c3866fed42700a8eec5c98b19d50a</string>
+				<string>ed39084f19fb4d306071e02db3072f0bcf4464d37eddc7e640a63fe9d581ce130822b5672a00b7d57f06724be25229c3bb18077d2e83e9135910276409bda82a</string>
 			</dict>
 		</dict>
 	</lib>

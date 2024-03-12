@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heHatafPatah" format="2">
+	<unicode hex="05B2"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-136" y="-150" type="line"/>
+			<point x="16" y="-150" type="line"/>
+			<point x="16" y="-95" type="line"/>
+			<point x="-136" y="-95" type="line"/>
+		</contour>
+		<contour>
+			<point x="105" y="-273" type="curve"/>
+			<point x="127" y="-273"/>
+			<point x="142" y="-257"/>
+			<point x="142" y="-234" type="curve"/>
+			<point x="142" y="-213"/>
+			<point x="127" y="-196"/>
+			<point x="105" y="-196" type="curve"/>
+			<point x="83" y="-196"/>
+			<point x="68" y="-213"/>
+			<point x="68" y="-234" type="curve"/>
+			<point x="68" y="-257"/>
+			<point x="83" y="-273"/>
+		</contour>
+		<contour>
+			<point x="105" y="-159" type="curve"/>
+			<point name="hintRef0001" x="127" y="-159"/>
+			<point x="142" y="-143"/>
+			<point x="142" y="-120" type="curve"/>
+			<point x="142" y="-99"/>
+			<point x="127" y="-82"/>
+			<point x="105" y="-82" type="curve"/>
+			<point x="83" y="-82"/>
+			<point x="68" y="-99"/>
+			<point x="68" y="-120" type="curve"/>
+			<point x="68" y="-143"/>
+			<point x="83" y="-159"/>
+		</contour>
+	</outline>
+	<anchor name="_belowPrimaryHE" x="0" y="-26"/>
+	<anchor name="_belowLeftHE" x="-130" y="-26"/>
+	<anchor name="belowPrimaryHE" x="-195" y="-26"/>
+	<anchor name="_belowSecondaryHE" x="50" y="-26"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -273 77</string>
+							<string>hstem -150 55</string>
+							<string>vstem -136 152</string>
+							<string>vstem 68 74</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -159 77</string>
+							<string>vstem -136 152</string>
+							<string>vstem 68 74</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>8d60671744510eb8b8a68c0a25be563b3b1dca16b26fc0656cf9eb667c335d5c84dea0c72986379496c3a26168f0ca011f17a1c6118a26f545a175c19565f214</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

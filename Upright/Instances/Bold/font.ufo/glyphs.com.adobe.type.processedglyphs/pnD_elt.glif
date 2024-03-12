@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pnDelt" format="2">
 	<unicode hex="10903"/>
-	<advance width="560"/>
+	<advance width="553"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="319" y="115" type="line"/>
-			<point x="234" y="115"/>
-			<point x="187" y="162"/>
-			<point x="187" y="262" type="curve"/>
-			<point x="187" y="358"/>
-			<point x="234" y="401"/>
-			<point x="319" y="401" type="curve"/>
-			<point x="337" y="401" type="line"/>
-			<point x="337" y="115" type="line"/>
+			<point name="hintRef0000" x="329" y="132" type="line"/>
+			<point x="237" y="132"/>
+			<point x="184" y="177"/>
+			<point x="184" y="273" type="curve"/>
+			<point x="184" y="370"/>
+			<point x="236" y="414"/>
+			<point x="329" y="414" type="curve"/>
+			<point x="346" y="414" type="line"/>
+			<point x="346" y="132" type="line"/>
 		</contour>
 		<contour>
-			<point x="337" y="-164" type="line"/>
-			<point x="483" y="-164" type="line"/>
-			<point x="483" y="528" type="line"/>
-			<point x="348" y="528" type="line"/>
-			<point x="174" y="528"/>
-			<point x="49" y="452"/>
-			<point x="49" y="262" type="curve"/>
-			<point x="49" y="70"/>
-			<point x="174" y="-11"/>
-			<point x="337" y="-12" type="curve"/>
+			<point x="346" y="-164" type="line"/>
+			<point x="493" y="-164" type="line"/>
+			<point x="493" y="541" type="line"/>
+			<point x="358" y="541" type="line"/>
+			<point x="172" y="541"/>
+			<point x="36" y="464"/>
+			<point x="36" y="273" type="curve"/>
+			<point x="36" y="87"/>
+			<point x="172" y="7"/>
+			<point x="346" y="5" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -39,15 +39,15 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -143 -21</string>
-							<string>hstem -12 127</string>
-							<string>hstem 401 127</string>
-							<string>vstem 49 138</string>
-							<string>vstem 337 146</string>
+							<string>hstem 5 127</string>
+							<string>hstem 414 127</string>
+							<string>vstem 36 148</string>
+							<string>vstem 346 147</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w560l319115234115187162c187262187358234401c319401l337401l337115l337-164l483-164l483528l34852817452849452c492624970174-11c337-12</string>
+				<string>w553l329132237132184177c184273184370236414c329414l346414l346132l346-164l493-164l493541l35854117254136464c3627336871727c3465</string>
 			</dict>
 		</dict>
 	</lib>

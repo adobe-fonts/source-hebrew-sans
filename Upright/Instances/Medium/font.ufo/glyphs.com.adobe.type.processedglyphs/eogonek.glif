@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="eogonek" format="2">
+	<unicode hex="0119"/>
+	<advance width="501"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="268" y="423" type="curve"/>
+			<point x="339" y="423"/>
+			<point x="378" y="374"/>
+			<point x="378" y="287" type="curve"/>
+			<point x="139" y="287" type="line"/>
+			<point x="151" y="383"/>
+			<point x="212" y="423"/>
+		</contour>
+		<contour>
+			<point x="362" y="-216" type="curve"/>
+			<point x="396" y="-216"/>
+			<point x="431" y="-202"/>
+			<point x="454" y="-184" type="curve"/>
+			<point x="430" y="-131" type="line"/>
+			<point x="415" y="-141"/>
+			<point x="400" y="-147"/>
+			<point x="380" y="-147" type="curve"/>
+			<point x="356" y="-147"/>
+			<point x="332" y="-133"/>
+			<point x="332" y="-101" type="curve"/>
+			<point x="332" y="-57"/>
+			<point x="364" y="-12"/>
+			<point x="445" y="40" type="curve"/>
+			<point x="412" y="101" type="line"/>
+			<point x="377" y="79"/>
+			<point x="338" y="66"/>
+			<point x="293" y="66" type="curve"/>
+			<point x="216" y="66"/>
+			<point x="149" y="113"/>
+			<point x="138" y="219" type="curve"/>
+			<point x="460" y="219" type="line"/>
+			<point x="462" y="231"/>
+			<point x="464" y="250"/>
+			<point x="464" y="270" type="curve"/>
+			<point x="464" y="408"/>
+			<point x="394" y="501"/>
+			<point x="266" y="501" type="curve"/>
+			<point x="152" y="501"/>
+			<point x="43" y="403"/>
+			<point x="43" y="244" type="curve"/>
+			<point x="43" y="83"/>
+			<point x="148" y="-12"/>
+			<point x="281" y="-12" type="curve"/>
+			<point x="294" y="-12"/>
+			<point x="309" y="-10"/>
+			<point x="323" y="-6" type="curve"/>
+			<point x="282" y="-40"/>
+			<point x="256" y="-77"/>
+			<point x="256" y="-121" type="curve"/>
+			<point x="256" y="-186"/>
+			<point x="303" y="-216"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -216 69</string>
+							<string>hstem -12 78</string>
+							<string>hstem 219 68</string>
+							<string>hstem 423 78</string>
+							<string>vstem 43 95</string>
+							<string>vstem 256 76</string>
+							<string>vstem 378 86</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>e33cd81464eeb84f8fb6cd7f7b4a12ef1b9a2ccddaba6a80d0fafe16a29b61a300865bfc61e42d43af2c4b89d3f174184b1b32ef57c514e80f018045a0fff02d</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Kcaron" format="2">
+	<unicode hex="01E8"/>
+	<advance width="588"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="86" y="0" type="line"/>
+			<point x="186" y="0" type="line"/>
+			<point x="186" y="199" type="line"/>
+			<point x="290" y="324" type="line"/>
+			<point x="476" y="0" type="line"/>
+			<point x="587" y="0" type="line"/>
+			<point x="350" y="402" type="line"/>
+			<point x="554" y="655" type="line"/>
+			<point x="442" y="655" type="line"/>
+			<point x="189" y="342" type="line"/>
+			<point x="186" y="342" type="line"/>
+			<point x="186" y="655" type="line"/>
+			<point x="86" y="655" type="line"/>
+		</contour>
+		<contour>
+			<point x="264" y="706" type="line"/>
+			<point x="362" y="706" type="line"/>
+			<point x="497" y="845" type="line"/>
+			<point x="416" y="845" type="line"/>
+			<point name="hintRef0001" x="315" y="770" type="line"/>
+			<point x="311" y="770" type="line"/>
+			<point name="hintRef0002" x="210" y="845" type="line"/>
+			<point x="129" y="845" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 21 -21</string>
+							<string>hstem 655 -20</string>
+							<string>hstem 706 139</string>
+							<string>vstem 86 100</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 21 -21</string>
+							<string>hstem 655 -20</string>
+							<string>hstem 706 64</string>
+							<string>vstem 86 100</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 21 -21</string>
+							<string>hstem 655 -20</string>
+							<string>hstem 706 139</string>
+							<string>vstem 86 100</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>0996a43c8a15c89396f70a8fd47a4cb67860805ae4fa73ca8a668028b6e45b1612cfcf88b2bf09859bed361e576c1cadf0db76191ecb01f24b8718a654378038</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

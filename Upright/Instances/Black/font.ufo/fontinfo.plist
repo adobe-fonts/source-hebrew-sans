@@ -7,7 +7,7 @@
 		<key>capHeight</key>
 		<integer>750</integer>
 		<key>copyright</key>
-		<string>Copyright 2022 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.</string>
+		<string>© 2024 Adobe. All rights reserved, with Reserved Font Name 'Source'.</string>
 		<key>descender</key>
 		<integer>-250</integer>
 		<key>familyName</key>
@@ -17,6 +17,12 @@
 		</array>
 		<key>italicAngle</key>
 		<integer>0</integer>
+		<key>openTypeHheaAscender</key>
+		<integer>750</integer>
+		<key>openTypeHheaDescender</key>
+		<integer>-250</integer>
+		<key>openTypeHheaLineGap</key>
+		<integer>0</integer>
 		<key>openTypeNameDesigner</key>
 		<string>Paul D. Hunt</string>
 		<key>openTypeNameLicense</key>
@@ -24,10 +30,48 @@
 This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.</string>
 		<key>openTypeNameLicenseURL</key>
 		<string>http://scripts.sil.org/OFL</string>
-		<key>openTypeOS2WeightClass</key>
+		<key>openTypeNameManufacturer</key>
+		<string>Adobe</string>
+		<key>openTypeNameManufacturerURL</key>
+		<string>http://www.adobe.com/type</string>
+		<key>openTypeOS2CodePageRanges</key>
+		<array>
+			<integer>0</integer>
+			<integer>5</integer>
+			<integer>53</integer>
+		</array>
+		<key>openTypeOS2Panose</key>
+		<array>
+			<integer>1</integer>
+			<integer>0</integer>
+			<integer>0</integer>
+			<integer>0</integer>
+			<integer>0</integer>
+			<integer>0</integer>
+			<integer>0</integer>
+			<integer>0</integer>
+			<integer>0</integer>
+			<integer>0</integer>
+		</array>
+		<key>openTypeOS2TypoAscender</key>
+		<integer>750</integer>
+		<key>openTypeOS2TypoDescender</key>
+		<integer>-250</integer>
+		<key>openTypeOS2TypoLineGap</key>
 		<integer>0</integer>
+		<key>openTypeOS2UnicodeRanges</key>
+		<array>
+			<integer>0</integer>
+			<integer>1</integer>
+		</array>
+		<key>openTypeOS2VendorID</key>
+		<string>ADBO</string>
 		<key>openTypeOS2WidthClass</key>
-		<integer>1</integer>
+		<integer>5</integer>
+		<key>openTypeOS2WinAscent</key>
+		<integer>0</integer>
+		<key>openTypeOS2WinDescent</key>
+		<integer>0</integer>
 		<key>postscriptBlueFuzz</key>
 		<integer>0</integer>
 		<key>postscriptBlueScale</key>
@@ -38,12 +82,12 @@ This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font S
 			<integer>0</integer>
 			<integer>500</integer>
 			<integer>512</integer>
-			<integer>532</integer>
-			<integer>544</integer>
+			<integer>548</integer>
+			<integer>560</integer>
 			<integer>568</integer>
 			<integer>580</integer>
-			<integer>634</integer>
-			<integer>646</integer>
+			<integer>588</integer>
+			<integer>600</integer>
 			<integer>650</integer>
 			<integer>662</integer>
 			<integer>696</integer>
@@ -55,10 +99,10 @@ This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font S
 			<integer>0</integer>
 			<integer>486</integer>
 			<integer>498</integer>
-			<integer>518</integer>
-			<integer>530</integer>
-			<integer>574</integer>
-			<integer>586</integer>
+			<integer>534</integer>
+			<integer>546</integer>
+			<integer>554</integer>
+			<integer>566</integer>
 			<integer>638</integer>
 			<integer>650</integer>
 			<integer>656</integer>
@@ -70,17 +114,19 @@ This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font S
 		<array>
 			<integer>-217</integer>
 			<integer>-205</integer>
+			<integer>-197</integer>
+			<integer>-185</integer>
 		</array>
 		<key>postscriptFontName</key>
 		<string>SourceHebrewSans-Black</string>
-		<key>postscriptForceBold</key>
-		<false/>
 		<key>postscriptOtherBlues</key>
 		<array>
 			<integer>-188</integer>
 			<integer>-176</integer>
 			<integer>-168</integer>
 			<integer>-156</integer>
+			<integer>634</integer>
+			<integer>646</integer>
 		</array>
 		<key>postscriptStemSnapH</key>
 		<array>
@@ -93,11 +139,9 @@ This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font S
 			<integer>48</integer>
 		</array>
 		<key>postscriptUnderlinePosition</key>
-		<integer>-100</integer>
+		<integer>-75</integer>
 		<key>postscriptUnderlineThickness</key>
 		<integer>50</integer>
-		<key>postscriptWeightName</key>
-		<string>Thin</string>
 		<key>styleName</key>
 		<string>Black</string>
 		<key>trademark</key>
@@ -107,7 +151,7 @@ This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font S
 		<key>versionMajor</key>
 		<integer>1</integer>
 		<key>versionMinor</key>
-		<integer>6</integer>
+		<integer>36</integer>
 		<key>xHeight</key>
 		<integer>500</integer>
 	</dict>

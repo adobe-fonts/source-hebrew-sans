@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="two.S" format="2">
+	<unicode hex="0032"/>
+	<advance width="505"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="53" y="0" type="line"/>
+			<point x="448" y="0" type="line"/>
+			<point x="448" y="84" type="line"/>
+			<point x="305" y="84" type="line"/>
+			<point x="273" y="84"/>
+			<point x="230" y="81"/>
+			<point x="196" y="78" type="curve"/>
+			<point x="322" y="186"/>
+			<point x="431" y="296"/>
+			<point x="431" y="406" type="curve"/>
+			<point x="431" y="505"/>
+			<point x="358" y="569"/>
+			<point x="242" y="569" type="curve"/>
+			<point x="168" y="569"/>
+			<point x="120" y="555"/>
+			<point x="58" y="517" type="curve"/>
+			<point x="83" y="443" type="line"/>
+			<point x="141" y="475"/>
+			<point x="176" y="486"/>
+			<point x="229" y="486" type="curve"/>
+			<point x="297" y="486"/>
+			<point x="335" y="448"/>
+			<point x="335" y="388" type="curve"/>
+			<point x="335" y="307"/>
+			<point x="237" y="210"/>
+			<point x="53" y="63" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 84</string>
+							<string>hstem 486 83</string>
+							<string>vstem 335 96</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>11c6b0c14394478a3ee83b624d6252a5be49dc19f835e31bacb47830ed1d7b07b93bf01195c81fbbbeaf4ff8daf9647ca73b788d11bb93b919c201b62c31f99f</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

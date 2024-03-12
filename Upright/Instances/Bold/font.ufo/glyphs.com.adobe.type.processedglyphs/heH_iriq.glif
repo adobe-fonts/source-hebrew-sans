@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heHiriq" format="2">
+	<unicode hex="05B4"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="0" y="-167" type="curve"/>
+			<point x="26" y="-167"/>
+			<point x="44" y="-148"/>
+			<point x="44" y="-122" type="curve"/>
+			<point x="44" y="-97"/>
+			<point x="26" y="-79"/>
+			<point x="0" y="-79" type="curve"/>
+			<point x="-26" y="-79"/>
+			<point x="-44" y="-97"/>
+			<point x="-44" y="-122" type="curve"/>
+			<point x="-44" y="-148"/>
+			<point x="-26" y="-167"/>
+		</contour>
+	</outline>
+	<anchor name="_belowPrimaryHE" x="0" y="-23"/>
+	<anchor name="_belowLeftHE" x="-33" y="-23"/>
+	<anchor name="_belowRightHE" x="33" y="-23"/>
+	<anchor name="belowPrimaryHE" x="-108" y="-23"/>
+	<anchor name="_belowSecondaryHE" x="0" y="-23"/>
+	<guideline y="-133" identifier="4QcKMXi29o"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -167 88</string>
+							<string>vstem -44 88</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0c0-16726-16744-148c44-12244-9726-79c0-79-26-79-44-97c-44-122-44-148-26-167</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

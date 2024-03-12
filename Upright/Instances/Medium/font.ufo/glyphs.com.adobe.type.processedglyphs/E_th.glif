@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Eth" format="2">
+	<unicode hex="00D0"/>
+	<advance width="640"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="106" y="0" type="line"/>
+			<point x="281" y="0" type="line"/>
+			<point x="477" y="0"/>
+			<point x="590" y="118"/>
+			<point x="590" y="330" type="curve"/>
+			<point x="590" y="543"/>
+			<point x="477" y="655"/>
+			<point x="276" y="655" type="curve"/>
+			<point x="106" y="655" type="line"/>
+			<point x="106" y="378" type="line"/>
+			<point x="22" y="373" type="line"/>
+			<point x="22" y="309" type="line"/>
+			<point x="106" y="309" type="line"/>
+		</contour>
+		<contour>
+			<point x="206" y="81" type="line"/>
+			<point x="206" y="309" type="line"/>
+			<point x="349" y="309" type="line"/>
+			<point x="349" y="378" type="line"/>
+			<point x="206" y="378" type="line"/>
+			<point x="206" y="574" type="line"/>
+			<point x="269" y="574" type="line"/>
+			<point x="411" y="574"/>
+			<point x="487" y="493"/>
+			<point x="487" y="330" type="curve"/>
+			<point x="487" y="167"/>
+			<point x="411" y="81"/>
+			<point x="269" y="81" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 81</string>
+							<string>hstem 309 69</string>
+							<string>hstem 574 81</string>
+							<string>vstem 106 100</string>
+							<string>vstem 487 103</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>d87285ab65ce87d8dba21efc408726628ddcc7524da8ed3135b943544701241c525153d1864a4ec860cf08426a1c73ca796161d878757b5b922ae2ea7ff3eb91</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

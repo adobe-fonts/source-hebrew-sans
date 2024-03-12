@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heYodHiriq" format="2">
+	<unicode hex="FB1D"/>
+	<advance width="282"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="131" y="197" type="line"/>
+			<point x="191" y="278"/>
+			<point x="232" y="362"/>
+			<point x="232" y="421" type="curve"/>
+			<point x="232" y="498"/>
+			<point x="194" y="537"/>
+			<point x="89" y="537" type="curve"/>
+			<point x="30" y="537" type="line"/>
+			<point x="30" y="450" type="line"/>
+			<point x="56" y="450" type="line"/>
+			<point x="111" y="450"/>
+			<point x="129" y="433"/>
+			<point x="129" y="389" type="curve"/>
+			<point x="129" y="352"/>
+			<point x="103" y="289"/>
+			<point x="64" y="233" type="curve"/>
+		</contour>
+		<contour>
+			<point x="99" y="65" type="curve"/>
+			<point name="hintRef0001" x="122" y="65"/>
+			<point x="138" y="82"/>
+			<point x="138" y="106" type="curve"/>
+			<point x="138" y="129"/>
+			<point x="122" y="146"/>
+			<point x="99" y="146" type="curve"/>
+			<point x="76" y="146"/>
+			<point x="60" y="129"/>
+			<point x="60" y="106" type="curve"/>
+			<point x="60" y="82"/>
+			<point x="76" y="65"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 450 87</string>
+							<string>vstem 129 103</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 65 81</string>
+							<string>hstem 450 87</string>
+							<string>vstem 60 78</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>cd62a5a36c8d4df9c1a54e3ea4eff88b5aa190ff91ee0a549b360633ec2250c9965db349a444005bbc5d3104575bda501f1411c5604f04da4109408a4d79c114</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

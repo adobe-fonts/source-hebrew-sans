@@ -1,25 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heYodHiriq" format="2">
 	<unicode hex="FB1D"/>
-	<advance width="240"/>
+	<advance width="249"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="79" y="225" type="line"/>
-			<point x="125" y="295"/>
-			<point x="166" y="381"/>
-			<point x="166" y="435" type="curve"/>
-			<point x="166" y="496"/>
-			<point x="136" y="528"/>
-			<point x="51" y="528" type="curve"/>
-			<point x="6" y="528" type="line"/>
-			<point x="6" y="488" type="line"/>
-			<point x="38" y="488" type="line"/>
-			<point x="105" y="488"/>
-			<point x="120" y="472"/>
-			<point x="120" y="425" type="curve"/>
-			<point x="120" y="384"/>
-			<point x="87" y="305"/>
-			<point x="44" y="245" type="curve"/>
+			<point name="hintRef0000" x="103" y="225" type="line"/>
+			<point x="149" y="295"/>
+			<point x="191" y="381"/>
+			<point x="191" y="435" type="curve"/>
+			<point x="191" y="496"/>
+			<point x="161" y="528"/>
+			<point x="76" y="528" type="curve"/>
+			<point x="30" y="528" type="line"/>
+			<point x="30" y="488" type="line"/>
+			<point x="62" y="488" type="line"/>
+			<point x="128" y="488"/>
+			<point x="142" y="472"/>
+			<point x="142" y="425" type="curve"/>
+			<point x="142" y="384"/>
+			<point x="112" y="306"/>
+			<point x="69" y="245" type="curve"/>
+		</contour>
+		<contour>
+			<point x="84" y="93" type="curve"/>
+			<point name="hintRef0001" x="103" y="93"/>
+			<point x="117" y="107"/>
+			<point x="117" y="130" type="curve"/>
+			<point x="117" y="150"/>
+			<point x="103" y="165"/>
+			<point x="84" y="165" type="curve"/>
+			<point x="65" y="165"/>
+			<point x="51" y="150"/>
+			<point x="51" y="130" type="curve"/>
+			<point x="51" y="107"/>
+			<point x="65" y="93"/>
 		</contour>
 	</outline>
 	<lib>
@@ -34,12 +48,22 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 488 40</string>
-							<string>vstem 120 46</string>
+							<string>vstem 142 49</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 93 72</string>
+							<string>hstem 488 40</string>
+							<string>vstem 51 66</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w240l79225125295166381c166435166496136528c51528l6528l6488l38488105488120472c12042512038487305c44245</string>
+				<string>f490648463f5e03e8dcbe022a28683369059023ce1ea79fd969a15cfbd231cf291a05e112cc5e2227f156f8e20799dcac775febe046659878986d6f46887a438</string>
 			</dict>
 		</dict>
 	</lib>

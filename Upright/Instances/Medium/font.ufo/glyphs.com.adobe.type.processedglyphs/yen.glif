@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="yen" format="2">
+	<advance width="505"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="203" y="0" type="line"/>
+			<point x="302" y="0" type="line"/>
+			<point name="hintRef0001" x="302" y="151" type="line"/>
+			<point x="462" y="151" type="line"/>
+			<point x="462" y="207" type="line"/>
+			<point x="302" y="207" type="line"/>
+			<point x="302" y="269" type="line"/>
+			<point x="462" y="269" type="line"/>
+			<point x="462" y="324" type="line"/>
+			<point x="325" y="324" type="line"/>
+			<point x="485" y="637" type="line"/>
+			<point x="385" y="637" type="line"/>
+			<point x="314" y="476" type="line"/>
+			<point x="295" y="432"/>
+			<point x="276" y="388"/>
+			<point x="255" y="342" type="curve"/>
+			<point x="251" y="342" type="line"/>
+			<point x="231" y="388"/>
+			<point x="213" y="432"/>
+			<point x="194" y="476" type="curve"/>
+			<point x="123" y="637" type="line"/>
+			<point x="20" y="637" type="line"/>
+			<point x="179" y="324" type="line"/>
+			<point x="43" y="324" type="line"/>
+			<point x="43" y="269" type="line"/>
+			<point x="203" y="269" type="line"/>
+			<point x="203" y="207" type="line"/>
+			<point x="43" y="207" type="line"/>
+			<point x="43" y="151" type="line"/>
+			<point x="203" y="151" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 207</string>
+							<string>hstem 269 55</string>
+							<string>hstem 637 -20</string>
+							<string>vstem 203 99</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 151 56</string>
+							<string>hstem 269 55</string>
+							<string>hstem 637 -20</string>
+							<string>vstem 203 99</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>88f388275338740f0ac89d8fb532333d87b13896d61a663e559a9845041a2f5f294043100ad2574c16c15c3c88cf9338eaa59259b384e4bd72c3f90e34ddec78</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

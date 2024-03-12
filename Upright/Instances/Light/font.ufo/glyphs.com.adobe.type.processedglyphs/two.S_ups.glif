@@ -4,29 +4,29 @@
 	<advance width="362"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="56" y="372" type="line"/>
-			<point x="311" y="372" type="line"/>
-			<point x="311" y="406" type="line"/>
-			<point x="119" y="406" type="line"/>
-			<point x="219" y="505"/>
-			<point x="288" y="569"/>
-			<point x="288" y="651" type="curve"/>
-			<point x="288" y="733"/>
-			<point x="239" y="774"/>
-			<point x="167" y="774" type="curve"/>
-			<point x="118" y="774"/>
-			<point x="71" y="741"/>
-			<point x="47" y="701" type="curve"/>
-			<point x="72" y="678" type="line"/>
-			<point x="94" y="712"/>
-			<point x="127" y="740"/>
-			<point x="163" y="740" type="curve"/>
-			<point x="215" y="740"/>
-			<point x="249" y="704"/>
-			<point x="249" y="647" type="curve"/>
-			<point x="249" y="581"/>
-			<point x="190" y="521"/>
-			<point x="56" y="397" type="curve"/>
+			<point name="hintRef0000" x="56" y="320" type="line"/>
+			<point x="311" y="320" type="line"/>
+			<point x="311" y="354" type="line"/>
+			<point x="119" y="354" type="line"/>
+			<point x="219" y="453"/>
+			<point x="288" y="517"/>
+			<point x="288" y="599" type="curve"/>
+			<point x="288" y="681"/>
+			<point x="239" y="722"/>
+			<point x="167" y="722" type="curve"/>
+			<point x="118" y="722"/>
+			<point x="71" y="689"/>
+			<point x="47" y="649" type="curve"/>
+			<point x="72" y="626" type="line"/>
+			<point x="94" y="660"/>
+			<point x="127" y="688"/>
+			<point x="163" y="688" type="curve"/>
+			<point x="215" y="688"/>
+			<point x="249" y="652"/>
+			<point x="249" y="595" type="curve"/>
+			<point x="249" y="529"/>
+			<point x="190" y="469"/>
+			<point x="56" y="345" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -40,14 +40,15 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 372 34</string>
-							<string>hstem 740 34</string>
+							<string>hstem 320 34</string>
+							<string>hstem 670 -21</string>
+							<string>hstem 688 34</string>
 							<string>vstem 249 39</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>29f1a6d6f440652cc4e8842ab198d9af36088f7bca91d78bacd34b1356158b262674ee2e6953c46e25ab1a4044de5929a5d7c8bb8b0d9563722daf30a17aa1e5</string>
+				<string>62c2fd079d756320c5d884cecfd406ef24ad9ff4284b0f71314787e550a5dff5906d93ee6a64da36db073c032570a78220fb45f35f8610dddf26d7d0d5138b0c</string>
 			</dict>
 		</dict>
 	</lib>

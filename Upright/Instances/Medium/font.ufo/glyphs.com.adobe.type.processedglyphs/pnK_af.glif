@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pnKaf" format="2">
+	<unicode hex="1090A"/>
+	<advance width="452"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="281" y="-180" type="line"/>
+			<point x="381" y="-180" type="line"/>
+			<point x="381" y="537" type="line"/>
+			<point x="281" y="537" type="line"/>
+			<point x="281" y="476" type="line"/>
+			<point x="238" y="526"/>
+			<point x="159" y="549"/>
+			<point x="44" y="549" type="curve"/>
+			<point x="44" y="461" type="line"/>
+			<point name="hintRef0001" x="229" y="461"/>
+			<point x="282" y="415"/>
+			<point x="282" y="338" type="curve"/>
+			<point x="282" y="262"/>
+			<point x="229" y="215"/>
+			<point x="44" y="215" type="curve"/>
+			<point x="44" y="128" type="line"/>
+			<point name="hintRef0002" x="163" y="128"/>
+			<point x="239" y="150"/>
+			<point x="281" y="196" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -159 -21</string>
+							<string>hstem 128 87</string>
+							<string>hstem 461 88</string>
+							<string>vstem 281 100</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -159 -21</string>
+							<string>hstem 128 87</string>
+							<string>hstem 461 88</string>
+							<string>vstem 282 99</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -159 -21</string>
+							<string>hstem 128 87</string>
+							<string>hstem 461 88</string>
+							<string>vstem 281 100</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w452l281-180l381-180l381537l281537l281476238526159549c44549l44461229461282415c282338282262229215c44215l44128163128239150c281196</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

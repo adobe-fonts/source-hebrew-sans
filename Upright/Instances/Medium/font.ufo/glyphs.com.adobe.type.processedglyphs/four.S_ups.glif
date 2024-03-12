@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="four.Sups" format="2">
+	<unicode hex="2074"/>
+	<advance width="370"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="115" y="502" type="line"/>
+			<point x="172" y="595" type="line"/>
+			<point x="219" y="675" type="line"/>
+			<point x="223" y="675" type="line"/>
+			<point x="218" y="565" type="line"/>
+			<point x="218" y="502" type="line"/>
+		</contour>
+		<contour>
+			<point x="218" y="350" type="line"/>
+			<point x="286" y="350" type="line"/>
+			<point x="286" y="450" type="line"/>
+			<point x="344" y="450" type="line"/>
+			<point x="344" y="502" type="line"/>
+			<point x="286" y="502" type="line"/>
+			<point x="286" y="740" type="line"/>
+			<point x="198" y="740" type="line"/>
+			<point x="40" y="488" type="line"/>
+			<point x="40" y="450" type="line"/>
+			<point x="218" y="450" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 450 52</string>
+							<string>hstem 675 65</string>
+							<string>vstem 218 68</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w370l115502l172595l219675l223675l218565l218502l218350l286350l286450l344450l344502l286502l286740l198740l40488l40450l218450</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

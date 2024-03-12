@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pnWau" format="2">
 	<unicode hex="10905"/>
-	<advance width="564"/>
+	<advance width="620"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="214" y="-156" type="line"/>
-			<point x="362" y="-156" type="line"/>
-			<point x="362" y="124" type="line"/>
-			<point x="473" y="157"/>
-			<point x="556" y="266"/>
-			<point x="556" y="532" type="curve"/>
-			<point x="396" y="532" type="line"/>
-			<point x="396" y="306"/>
-			<point x="348" y="282"/>
-			<point x="290" y="282" type="curve"/>
-			<point name="hintRef0001" x="232" y="282"/>
-			<point x="184" y="308"/>
-			<point x="184" y="540" type="curve"/>
-			<point x="24" y="524" type="line"/>
-			<point x="24" y="240"/>
-			<point x="101" y="140"/>
-			<point x="214" y="117" type="curve"/>
+			<point name="hintRef0000" x="230" y="-156" type="line"/>
+			<point x="402" y="-156" type="line"/>
+			<point x="402" y="124" type="line"/>
+			<point name="hintRef0001" x="510" y="162"/>
+			<point x="584" y="277"/>
+			<point x="584" y="548" type="curve"/>
+			<point x="408" y="548" type="line"/>
+			<point x="408" y="284"/>
+			<point x="374" y="256"/>
+			<point x="318" y="256" type="curve"/>
+			<point x="260" y="256"/>
+			<point x="210" y="284"/>
+			<point x="210" y="548" type="curve"/>
+			<point x="36" y="538" type="line"/>
+			<point x="36" y="251"/>
+			<point x="94" y="139"/>
+			<point x="230" y="114" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -35,8 +35,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -135 -21</string>
-							<string>vstem 214 148</string>
-							<string>vstem 396 160</string>
+							<string>vstem 230 172</string>
 						</array>
 					</dict>
 					<dict>
@@ -45,13 +44,13 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -135 -21</string>
-							<string>vstem 24 160</string>
-							<string>vstem 396 160</string>
+							<string>vstem 36 174</string>
+							<string>vstem 408 176</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w564l214-156l362-156l362124473157556266c556532l396532396306348282c290282232282184308c184540l2452424240101140c214117</string>
+				<string>w620l230-156l402-156l402124510162584277c584548l408548408284374256c318256260256210284c210548l365383625194139c230114</string>
 			</dict>
 		</dict>
 	</lib>

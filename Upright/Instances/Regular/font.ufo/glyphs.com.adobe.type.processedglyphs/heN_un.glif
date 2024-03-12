@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heNun" format="2">
 	<unicode hex="05E0"/>
-	<advance width="393"/>
+	<advance width="368"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="54" y="0" type="line"/>
-			<point x="307" y="0" type="line"/>
-			<point x="307" y="352" type="line"/>
-			<point x="307" y="491"/>
-			<point x="246" y="534"/>
-			<point x="138" y="534" type="curve"/>
-			<point x="68" y="534" type="line"/>
-			<point x="68" y="462" type="line"/>
-			<point x="116" y="462" type="line"/>
-			<point x="191" y="462"/>
-			<point x="225" y="443"/>
-			<point x="225" y="343" type="curve"/>
-			<point x="225" y="72" type="line"/>
-			<point x="54" y="72" type="line"/>
+			<point name="hintRef0000" x="40" y="0" type="line"/>
+			<point x="293" y="0" type="line"/>
+			<point x="293" y="352" type="line"/>
+			<point x="293" y="491"/>
+			<point x="232" y="534"/>
+			<point x="124" y="534" type="curve"/>
+			<point x="50" y="534" type="line"/>
+			<point x="50" y="462" type="line"/>
+			<point x="102" y="462" type="line"/>
+			<point x="175" y="462"/>
+			<point x="209" y="440"/>
+			<point x="209" y="343" type="curve"/>
+			<point x="209" y="72" type="line"/>
+			<point x="40" y="72" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="199" y="583"/>
-	<anchor name="belowPrimaryHE" x="182" y="-27"/>
-	<anchor name="centerHE" x="148" y="280"/>
-	<anchor name="aboveLeftHE" x="32" y="583"/>
-	<anchor name="belowPrimaryHECXT" x="209" y="-27"/>
+	<anchor name="aboveHE" x="175" y="583"/>
+	<anchor name="belowPrimaryHE" x="168" y="-27"/>
+	<anchor name="centerHE" x="102" y="280"/>
+	<anchor name="aboveLeftHE" x="18" y="583"/>
+	<anchor name="belowPrimaryHECXT" x="195" y="-27"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -38,12 +38,12 @@
 						<array>
 							<string>hstem 0 72</string>
 							<string>hstem 462 72</string>
-							<string>vstem 225 82</string>
+							<string>vstem 209 84</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w393l540l3070l307352307491246534c138534l68534l68462l116462191462225443c225343l22572l5472</string>
+				<string>w368l400l2930l293352293491232534c124534l50534l50462l102462175462209440c209343l20972l4072</string>
 			</dict>
 		</dict>
 	</lib>

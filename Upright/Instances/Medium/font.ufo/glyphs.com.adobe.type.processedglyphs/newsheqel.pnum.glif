@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="newsheqel.pnum" format="2">
+	<advance width="730"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="84" y="0" type="line"/>
+			<point x="178" y="0" type="line"/>
+			<point x="178" y="565" type="line"/>
+			<point x="291" y="565" type="line"/>
+			<point x="356" y="565"/>
+			<point x="396" y="540"/>
+			<point x="396" y="458" type="curve"/>
+			<point x="396" y="192" type="line"/>
+			<point x="490" y="192" type="line"/>
+			<point x="490" y="480" type="line"/>
+			<point x="490" y="595"/>
+			<point x="429" y="637"/>
+			<point x="333" y="637" type="curve"/>
+			<point x="84" y="637" type="line"/>
+		</contour>
+		<contour>
+			<point x="240" y="0" type="line"/>
+			<point x="484" y="0" type="line"/>
+			<point x="583" y="0"/>
+			<point x="645" y="42"/>
+			<point x="645" y="157" type="curve"/>
+			<point x="645" y="637" type="line"/>
+			<point x="552" y="637" type="line"/>
+			<point x="552" y="179" type="line"/>
+			<point x="552" y="97"/>
+			<point x="509" y="72"/>
+			<point x="441" y="72" type="curve"/>
+			<point x="334" y="72" type="line"/>
+			<point x="334" y="445" type="line"/>
+			<point x="240" y="445" type="line"/>
+		</contour>
+	</outline>
+	<guideline x="253" y="278" angle="90" identifier="51LWLohGsJ"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 72</string>
+							<string>hstem 565 72</string>
+							<string>vstem 84 94</string>
+							<string>vstem 240 94</string>
+							<string>vstem 396 94</string>
+							<string>vstem 552 93</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c8e493fdf3adc1e7e571e1ebf7e3312f1068f0160ad67a108d3eedde4cb45e896b856b60274be3f43abf81c465ca6d12e002c4ab8a16ab985a83db5db51c40b2</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

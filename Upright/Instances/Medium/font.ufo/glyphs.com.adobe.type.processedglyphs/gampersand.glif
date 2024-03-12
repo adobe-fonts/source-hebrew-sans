@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="gampersand" format="2">
+	<unicode hex="0026"/>
+	<advance width="589"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="372" y="236" type="curve"/>
+			<point x="437" y="236"/>
+			<point x="471" y="207"/>
+			<point x="471" y="157" type="curve"/>
+			<point x="471" y="104"/>
+			<point x="420" y="72"/>
+			<point x="361" y="72" type="curve"/>
+			<point x="313" y="72"/>
+			<point x="246" y="90"/>
+			<point x="213" y="157" type="curve"/>
+			<point x="262" y="212"/>
+			<point x="324" y="236"/>
+		</contour>
+		<contour>
+			<point x="29" y="-115" type="curve"/>
+			<point x="122" y="-106" type="line"/>
+			<point x="125" y="-28"/>
+			<point x="141" y="35"/>
+			<point x="165" y="84" type="curve"/>
+			<point x="215" y="15"/>
+			<point x="295" y="-12"/>
+			<point x="362" y="-12" type="curve"/>
+			<point x="466" y="-12"/>
+			<point x="547" y="51"/>
+			<point x="547" y="157" type="curve"/>
+			<point x="547" y="261"/>
+			<point x="479" y="309"/>
+			<point x="378" y="309" type="curve"/>
+			<point name="hintRef0001" x="319" y="309"/>
+			<point x="252" y="287"/>
+			<point x="193" y="242" type="curve"/>
+			<point x="193" y="244"/>
+			<point x="193" y="248"/>
+			<point x="193" y="251" type="curve"/>
+			<point x="193" y="371"/>
+			<point x="289" y="437"/>
+			<point x="432" y="437" type="curve"/>
+			<point x="470" y="437" type="line"/>
+			<point x="485" y="509" type="line"/>
+			<point x="387" y="559"/>
+			<point x="330" y="598"/>
+			<point x="298" y="678" type="curve"/>
+			<point x="198" y="663" type="line"/>
+			<point x="229" y="590"/>
+			<point x="282" y="551"/>
+			<point x="351" y="515" type="curve"/>
+			<point x="216" y="490"/>
+			<point x="117" y="397"/>
+			<point x="117" y="251" type="curve"/>
+			<point x="117" y="223"/>
+			<point x="120" y="197"/>
+			<point x="125" y="174" type="curve"/>
+			<point x="71" y="105"/>
+			<point x="33" y="9"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 84</string>
+							<string>hstem 236 73</string>
+							<string>vstem 29 93</string>
+							<string>vstem 471 76</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 84</string>
+							<string>hstem 236 73</string>
+							<string>vstem 117 76</string>
+							<string>vstem 471 76</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>31dea88c0e1a84a990d3a2d8933c8def101e014172163be19ec536d93783a6bc87e2a9e8b254c972a77a6e1f4ee5c2949a9d24c1d4b5b87c55cd82028f5161c3</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

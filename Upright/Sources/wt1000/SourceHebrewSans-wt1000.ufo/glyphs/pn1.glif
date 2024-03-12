@@ -1,14 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="pn1" format="2">
 	<unicode hex="10916"/>
-	<advance width="344"/>
+	<advance width="256"/>
 	<outline>
-		<component base="ai1"/>
+		<contour>
+			<point x="54" y="0" type="line"/>
+			<point x="202" y="0" type="line"/>
+			<point x="202" y="568" type="line"/>
+			<point x="54" y="568" type="line"/>
+		</contour>
 	</outline>
 	<lib>
 		<dict>
 			<key>public.markColor</key>
-			<string>0.8,0.4001,0.999,1</string>
+			<string>1,1,1,1</string>
 		</dict>
 	</lib>
 </glyph>

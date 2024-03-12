@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heYod" format="2">
 	<unicode hex="05D9"/>
-	<advance width="230"/>
+	<advance width="240"/>
 	<outline>
 		<contour>
 			<point x="96" y="232" type="line"/>
@@ -26,4 +26,10 @@
 	<anchor name="belowPrimaryHE" x="116" y="-30"/>
 	<anchor name="centerHE" x="36" y="410"/>
 	<anchor name="aboveLeftHE" x="-14" y="590"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,1,1,1</string>
+		</dict>
+	</lib>
 </glyph>

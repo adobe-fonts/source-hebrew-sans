@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heTsere" format="2">
+	<unicode hex="05B5"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-70" y="-159" type="curve"/>
+			<point x="-48" y="-159"/>
+			<point x="-33" y="-143"/>
+			<point x="-33" y="-120" type="curve"/>
+			<point x="-33" y="-99"/>
+			<point x="-48" y="-82"/>
+			<point x="-70" y="-82" type="curve"/>
+			<point x="-92" y="-82"/>
+			<point x="-107" y="-99"/>
+			<point x="-107" y="-120" type="curve"/>
+			<point x="-107" y="-143"/>
+			<point x="-92" y="-159"/>
+		</contour>
+		<contour>
+			<point x="70" y="-159" type="curve"/>
+			<point x="92" y="-159"/>
+			<point x="107" y="-143"/>
+			<point x="107" y="-120" type="curve"/>
+			<point x="107" y="-99"/>
+			<point x="92" y="-82"/>
+			<point x="70" y="-82" type="curve"/>
+			<point x="48" y="-82"/>
+			<point x="33" y="-99"/>
+			<point x="33" y="-120" type="curve"/>
+			<point x="33" y="-143"/>
+			<point x="48" y="-159"/>
+		</contour>
+	</outline>
+	<anchor name="_belowPrimaryHE" x="0" y="-26"/>
+	<anchor name="_belowLeftHE" x="-92" y="-26"/>
+	<anchor name="_belowRightHE" x="92" y="-26"/>
+	<anchor name="belowPrimaryHE" x="-170" y="-26"/>
+	<anchor name="_belowSecondaryHE" x="0" y="-26"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -159 77</string>
+							<string>vstem -107 74</string>
+							<string>vstem 33 74</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c739e5cde600018a829510147a0a868ac79e40c13a069d9e28f5a23858ad3644fdab7797c086f1505c1f16639892165f2c90fcb826b508879221fb26576e7fbf</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heVav" format="2">
 	<unicode hex="05D5"/>
-	<advance width="250"/>
+	<advance width="253"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="110" y="0" type="line"/>
-			<point x="154" y="0" type="line"/>
-			<point x="154" y="397" type="line"/>
-			<point x="154" y="501"/>
-			<point x="118" y="528"/>
-			<point x="32" y="528" type="curve"/>
-			<point x="15" y="528" type="line"/>
-			<point x="15" y="488" type="line"/>
-			<point x="18" y="488" type="line"/>
-			<point x="88" y="488"/>
-			<point x="110" y="472"/>
-			<point x="110" y="388" type="curve"/>
+			<point name="hintRef0000" x="123" y="0" type="line"/>
+			<point x="169" y="0" type="line"/>
+			<point x="169" y="397" type="line"/>
+			<point x="169" y="501"/>
+			<point x="133" y="528"/>
+			<point x="47" y="528" type="curve"/>
+			<point x="30" y="528" type="line"/>
+			<point x="30" y="488" type="line"/>
+			<point x="33" y="488" type="line"/>
+			<point x="101" y="488"/>
+			<point x="123" y="471"/>
+			<point x="123" y="388" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="75" y="588"/>
-	<anchor name="belowSecondaryHE" x="143" y="-29"/>
-	<anchor name="centerHE" x="18" y="256"/>
-	<anchor name="holamHE" x="-23" y="588"/>
-	<anchor name="aboveLeftHE" x="75" y="588"/>
+	<anchor name="aboveHE" x="90" y="588"/>
+	<anchor name="belowSecondaryHE" x="158" y="-29"/>
+	<anchor name="centerHE" x="31" y="256"/>
+	<anchor name="holamHE" x="-8" y="588"/>
+	<anchor name="aboveLeftHE" x="90" y="588"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -35,12 +35,12 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 488 40</string>
-							<string>vstem 110 44</string>
+							<string>vstem 123 46</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w250l1100l1540l154397154501118528c32528l15528l15488l1848888488110472c110388</string>
+				<string>w253l1230l1690l169397169501133528c47528l30528l30488l33488101488123471c123388</string>
 			</dict>
 		</dict>
 	</lib>

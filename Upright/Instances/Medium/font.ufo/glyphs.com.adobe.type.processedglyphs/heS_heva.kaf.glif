@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heSheva.kaf" format="2">
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="0" y="-273" type="curve"/>
+			<point x="22" y="-273"/>
+			<point x="37" y="-257"/>
+			<point x="37" y="-234" type="curve"/>
+			<point x="37" y="-213"/>
+			<point x="22" y="-196"/>
+			<point x="0" y="-196" type="curve"/>
+			<point x="-22" y="-196"/>
+			<point x="-37" y="-213"/>
+			<point x="-37" y="-234" type="curve"/>
+			<point x="-37" y="-257"/>
+			<point x="-22" y="-273"/>
+		</contour>
+		<contour>
+			<point x="0" y="-159" type="curve"/>
+			<point x="22" y="-159"/>
+			<point x="37" y="-143"/>
+			<point x="37" y="-120" type="curve"/>
+			<point x="37" y="-99"/>
+			<point x="22" y="-82"/>
+			<point x="0" y="-82" type="curve"/>
+			<point x="-22" y="-82"/>
+			<point x="-37" y="-99"/>
+			<point x="-37" y="-120" type="curve"/>
+			<point x="-37" y="-143"/>
+			<point x="-22" y="-159"/>
+		</contour>
+	</outline>
+	<anchor name="_centerSecondaryHE" x="0" y="-26"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -273 77</string>
+							<string>hstem -159 77</string>
+							<string>vstem -37 74</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>f623f517b49f2848a376acff06def5000a05d9b5e0b112e9774a84e7b03bd60e6072e5e68b57ac8933daa25047c913bb640137778158030d4aa0b407234abe21</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heKaf" format="2">
 	<unicode hex="05DB"/>
-	<advance width="482"/>
+	<advance width="438"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="54" y="0" type="line"/>
-			<point x="354" y="0" type="line"/>
-			<point x="374" y="94"/>
-			<point x="386" y="182"/>
-			<point x="386" y="290" type="curve"/>
-			<point x="386" y="463"/>
-			<point x="314" y="526"/>
-			<point x="178" y="526" type="curve"/>
-			<point x="64" y="526" type="line"/>
-			<point x="64" y="498" type="line"/>
-			<point x="170" y="498" type="line"/>
-			<point x="294" y="498"/>
-			<point x="356" y="448"/>
-			<point x="356" y="286" type="curve"/>
-			<point x="356" y="188"/>
-			<point x="348" y="112"/>
-			<point x="330" y="28" type="curve"/>
-			<point x="54" y="28" type="line"/>
+			<point name="hintRef0000" x="40" y="0" type="line"/>
+			<point x="340" y="0" type="line"/>
+			<point x="360" y="94"/>
+			<point x="372" y="182"/>
+			<point x="372" y="290" type="curve"/>
+			<point x="372" y="463"/>
+			<point x="300" y="526"/>
+			<point x="164" y="526" type="curve"/>
+			<point x="50" y="526" type="line"/>
+			<point x="50" y="498" type="line"/>
+			<point x="156" y="498" type="line"/>
+			<point x="280" y="498"/>
+			<point x="340" y="448"/>
+			<point x="340" y="286" type="curve"/>
+			<point x="340" y="188"/>
+			<point x="332" y="112"/>
+			<point x="314" y="28" type="curve"/>
+			<point x="40" y="28" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="220" y="590"/>
-	<anchor name="belowPrimaryHE" x="220" y="-30"/>
-	<anchor name="centerHE" x="210" y="280"/>
-	<anchor name="aboveLeftHE" x="30" y="590"/>
+	<anchor name="aboveHE" x="186" y="590"/>
+	<anchor name="belowPrimaryHE" x="196" y="-30"/>
+	<anchor name="centerHE" x="176" y="280"/>
+	<anchor name="aboveLeftHE" x="16" y="590"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -41,12 +41,12 @@
 						<array>
 							<string>hstem 0 28</string>
 							<string>hstem 498 28</string>
-							<string>vstem 356 30</string>
+							<string>vstem 340 32</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w482l540l354037494386182c386290386463314526c178526l64526l64498l170498294498356448c356286356188348112c33028l5428</string>
+				<string>w438l400l340036094372182c372290372463300526c164526l50526l50498l156498280498340448c340286340188332112c31428l4028</string>
 			</dict>
 		</dict>
 	</lib>

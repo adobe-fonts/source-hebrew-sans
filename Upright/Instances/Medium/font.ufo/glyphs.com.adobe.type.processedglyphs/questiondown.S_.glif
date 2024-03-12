@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="questiondown.S" format="2">
+	<unicode hex="00BF"/>
+	<advance width="435"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="269" y="345" type="curve"/>
+			<point x="182" y="345" type="line"/>
+			<point x="182" y="291"/>
+			<point x="48" y="225"/>
+			<point x="48" y="113" type="curve"/>
+			<point x="48" y="19"/>
+			<point x="115" y="-42"/>
+			<point x="216" y="-42" type="curve"/>
+			<point x="282" y="-42"/>
+			<point x="322" y="-32"/>
+			<point x="380" y="2" type="curve"/>
+			<point x="356" y="73" type="line"/>
+			<point x="308" y="45"/>
+			<point x="273" y="38"/>
+			<point x="228" y="38" type="curve"/>
+			<point x="176" y="38"/>
+			<point x="142" y="74"/>
+			<point x="142" y="127" type="curve"/>
+			<point x="142" y="217"/>
+			<point x="269" y="260"/>
+		</contour>
+		<contour>
+			<point x="224" y="569" type="curve"/>
+			<point name="hintRef0001" x="186" y="569"/>
+			<point x="157" y="539"/>
+			<point x="157" y="499" type="curve"/>
+			<point x="157" y="457"/>
+			<point x="186" y="428"/>
+			<point x="224" y="428" type="curve"/>
+			<point x="261" y="428"/>
+			<point x="291" y="457"/>
+			<point x="291" y="499" type="curve"/>
+			<point x="291" y="539"/>
+			<point x="261" y="569"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -42 80</string>
+							<string>hstem 428 141</string>
+							<string>vstem 48 94</string>
+							<string>vstem 182 87</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -42 80</string>
+							<string>hstem 428 141</string>
+							<string>vstem 157 134</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c2554249dad72c3823549cd191c79dc86945f10dc70eb9713df52e54923b9962dbe96fc20bd925763b2759cde8b23767dcf9c3824c62e1b94f90c5d9d05624dd</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>
