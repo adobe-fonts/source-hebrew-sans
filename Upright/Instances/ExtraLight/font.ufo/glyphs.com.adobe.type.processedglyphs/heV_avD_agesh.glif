@@ -32,6 +32,10 @@
 			<point x="42" y="226"/>
 		</contour>
 	</outline>
+	<anchor name="aboveHE" x="170" y="552"/>
+	<anchor name="belowSecondaryHE" x="220" y="-22"/>
+	<anchor name="holamHE" x="80" y="552"/>
+	<anchor name="aboveLeftHE" x="170" y="552"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,6 +47,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 21 -21</string>
 							<string>hstem 226 70</string>
 							<string>hstem 498 28</string>
 							<string>vstem 28 64</string>

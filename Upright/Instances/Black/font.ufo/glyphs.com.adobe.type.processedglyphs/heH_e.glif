@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heHe" format="2">
 	<unicode hex="05D4"/>
-	<advance width="606"/>
+	<advance width="598"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="66" y="0" type="line"/>
-			<point x="238" y="0" type="line"/>
-			<point x="238" y="320" type="line"/>
-			<point x="110" y="320" type="line"/>
-			<point x="82" y="274"/>
-			<point x="66" y="198"/>
-			<point x="66" y="110" type="curve"/>
+			<point name="hintRef0000" x="58" y="0" type="line"/>
+			<point x="230" y="0" type="line"/>
+			<point name="hintRef0001" x="230" y="320" type="line"/>
+			<point x="102" y="320" type="line"/>
+			<point x="74" y="274"/>
+			<point x="58" y="198"/>
+			<point x="58" y="110" type="curve"/>
 		</contour>
 		<contour>
-			<point x="380" y="0" type="line"/>
-			<point x="552" y="0" type="line"/>
-			<point x="552" y="322" type="line"/>
-			<point x="552" y="486"/>
-			<point x="462" y="548"/>
-			<point x="326" y="548" type="curve"/>
-			<point x="36" y="548" type="line"/>
-			<point x="36" y="400" type="line"/>
-			<point x="280" y="400" type="line"/>
-			<point x="344" y="400"/>
-			<point x="380" y="376"/>
-			<point x="380" y="304" type="curve"/>
+			<point name="hintRef0002" x="372" y="0" type="line"/>
+			<point x="544" y="0" type="line"/>
+			<point x="544" y="322" type="line"/>
+			<point x="544" y="486"/>
+			<point x="454" y="548"/>
+			<point x="318" y="548" type="curve"/>
+			<point x="28" y="548" type="line"/>
+			<point x="28" y="400" type="line"/>
+			<point x="272" y="400" type="line"/>
+			<point x="336" y="400"/>
+			<point x="372" y="376"/>
+			<point x="372" y="304" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="300" y="570"/>
-	<anchor name="belowPrimaryHE" x="310" y="-22"/>
-	<anchor name="centerHE" x="310" y="220"/>
-	<anchor name="aboveLeftHE" x="10" y="570"/>
+	<anchor name="aboveHE" x="290" y="570"/>
+	<anchor name="belowPrimaryHE" x="300" y="-22"/>
+	<anchor name="centerHE" x="302" y="206"/>
+	<anchor name="aboveLeftHE" x="20" y="570"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -42,15 +42,37 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 21 -21</string>
+							<string>hstem 400 148</string>
+							<string>vstem 58 172</string>
+							<string>vstem 372 172</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
 							<string>hstem 0 320</string>
 							<string>hstem 400 148</string>
-							<string>vstem 66 172</string>
-							<string>vstem 380 172</string>
+							<string>vstem 58 172</string>
+							<string>vstem 372 172</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 21 -21</string>
+							<string>hstem 400 148</string>
+							<string>vstem 58 172</string>
+							<string>vstem 372 172</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w606l660l2380l238320l1103208227466198c66110l3800l5520l552322552486462548c326548l36548l36400l280400344400380376c380304</string>
+				<string>w598l580l2300l230320l1023207427458198c58110l3720l5440l544322544486454548c318548l28548l28400l272400336400372376c372304</string>
 			</dict>
 		</dict>
 	</lib>

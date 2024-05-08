@@ -262,11 +262,11 @@
 			<key>public.kern2.HEB_BET</key>
 			<integer>-10</integer>
 			<key>public.kern2.HEB_DALET</key>
-			<integer>-20</integer>
+			<integer>-10</integer>
 			<key>public.kern2.HEB_LAMED</key>
 			<integer>-20</integer>
 			<key>public.kern2.HEB_TET</key>
-			<integer>-20</integer>
+			<integer>-10</integer>
 			<key>public.kern2.PCT_GUILLEFT_SYL</key>
 			<integer>-20</integer>
 			<key>public.kern2.PCT_GUILRIGHT_SYL</key>
@@ -303,8 +303,10 @@
 			<integer>-10</integer>
 			<key>public.kern2.HEB_KAF</key>
 			<integer>-10</integer>
+			<key>public.kern2.HEB_LAMED</key>
+			<integer>-20</integer>
 			<key>public.kern2.HEB_TET</key>
-			<integer>-10</integer>
+			<integer>-20</integer>
 			<key>public.kern2.PCT_GUILRIGHT_SYL</key>
 			<integer>-40</integer>
 			<key>public.kern2.PCT_HYPHEN_SYL</key>
@@ -316,13 +318,19 @@
 			<integer>20</integer>
 			<key>heMaqaf</key>
 			<integer>20</integer>
+			<key>public.kern2.HEB_ALEF</key>
+			<integer>-20</integer>
 			<key>public.kern2.HEB_BET</key>
-			<integer>-20</integer>
+			<integer>-40</integer>
 			<key>public.kern2.HEB_GIMEL</key>
-			<integer>-20</integer>
+			<integer>-50</integer>
 			<key>public.kern2.HEB_HE</key>
 			<integer>-30</integer>
 			<key>public.kern2.HEB_KAF</key>
+			<integer>-30</integer>
+			<key>public.kern2.HEB_LAMED</key>
+			<integer>-20</integer>
+			<key>public.kern2.HEB_TET</key>
 			<integer>-20</integer>
 			<key>public.kern2.PCT_COMMA_RIGHT</key>
 			<integer>-80</integer>
@@ -344,9 +352,9 @@
 			<key>public.kern2.HEB_ALEF</key>
 			<integer>-20</integer>
 			<key>public.kern2.HEB_LAMED</key>
-			<integer>-10</integer>
+			<integer>-20</integer>
 			<key>public.kern2.HEB_TET</key>
-			<integer>-10</integer>
+			<integer>-20</integer>
 			<key>public.kern2.PCT_GUILLEFT_SYL</key>
 			<integer>-20</integer>
 			<key>public.kern2.PCT_GUILRIGHT_SYL</key>
@@ -362,12 +370,14 @@
 			<integer>20</integer>
 			<key>public.kern2.HEB_BET</key>
 			<integer>-10</integer>
+			<key>public.kern2.HEB_DALET</key>
+			<integer>10</integer>
 			<key>public.kern2.HEB_GIMEL</key>
 			<integer>-10</integer>
 			<key>public.kern2.HEB_HE</key>
 			<integer>-10</integer>
-			<key>public.kern2.HEB_LAMED</key>
-			<integer>20</integer>
+			<key>public.kern2.HEB_TET</key>
+			<integer>-10</integer>
 			<key>public.kern2.PCT_COMMA_RIGHT</key>
 			<integer>-20</integer>
 			<key>public.kern2.PCT_GUILLEFT_SYL</key>
@@ -391,9 +401,17 @@
 			<integer>20</integer>
 			<key>parenleft</key>
 			<integer>80</integer>
+			<key>public.kern2.HEB_ALEF</key>
+			<integer>-10</integer>
 			<key>public.kern2.HEB_BET</key>
-			<integer>-20</integer>
+			<integer>-30</integer>
+			<key>public.kern2.HEB_DALET</key>
+			<integer>10</integer>
 			<key>public.kern2.HEB_GIMEL</key>
+			<integer>-20</integer>
+			<key>public.kern2.HEB_HE</key>
+			<integer>-10</integer>
+			<key>public.kern2.HEB_KAF</key>
 			<integer>-20</integer>
 			<key>public.kern2.PCT_COMMA_RIGHT</key>
 			<integer>-60</integer>
@@ -464,10 +482,12 @@
 			<integer>-10</integer>
 			<key>public.kern2.HEB_BET</key>
 			<integer>-30</integer>
+			<key>public.kern2.HEB_DALET</key>
+			<integer>10</integer>
 			<key>public.kern2.HEB_GIMEL</key>
 			<integer>-20</integer>
 			<key>public.kern2.HEB_HE</key>
-			<integer>-10</integer>
+			<integer>-20</integer>
 			<key>public.kern2.HEB_KAF</key>
 			<integer>-10</integer>
 			<key>public.kern2.HEB_TET</key>
@@ -485,6 +505,8 @@
 		<dict>
 			<key>public.kern2.HEB_BET</key>
 			<integer>-10</integer>
+			<key>public.kern2.HEB_GIMEL</key>
+			<integer>-20</integer>
 			<key>public.kern2.PCT_COMMA_RIGHT</key>
 			<integer>-40</integer>
 		</dict>
@@ -501,15 +523,15 @@
 			<key>parenleft</key>
 			<integer>20</integer>
 			<key>public.kern2.HEB_BET</key>
-			<integer>-20</integer>
+			<integer>-30</integer>
 			<key>public.kern2.HEB_DALET</key>
-			<integer>30</integer>
+			<integer>10</integer>
 			<key>public.kern2.HEB_GIMEL</key>
 			<integer>-20</integer>
-			<key>public.kern2.HEB_LAMED</key>
-			<integer>10</integer>
-			<key>public.kern2.HEB_TET</key>
-			<integer>10</integer>
+			<key>public.kern2.HEB_HE</key>
+			<integer>-10</integer>
+			<key>public.kern2.HEB_KAF</key>
+			<integer>-10</integer>
 			<key>public.kern2.PCT_COMMA_RIGHT</key>
 			<integer>-40</integer>
 			<key>public.kern2.PCT_GUILLEFT_SYL</key>

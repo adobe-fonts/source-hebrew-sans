@@ -3,16 +3,16 @@
 	<unicode hex="05BD"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-24" y="-306" type="line"/>
-			<point x="24" y="-306" type="line"/>
-			<point x="24" y="-92" type="line"/>
-			<point x="-24" y="-92" type="line"/>
+			<point name="hintRef0000" x="-24" y="-270" type="line"/>
+			<point x="24" y="-270" type="line"/>
+			<point x="24" y="-95" type="line"/>
+			<point x="-24" y="-95" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowPrimaryHE" x="0" y="-26"/>
-	<anchor name="_belowLeftHE" x="-22" y="-26"/>
-	<anchor name="_belowRightHE" x="22" y="-26"/>
-	<anchor name="_belowSecondaryHE" x="0" y="-26"/>
+	<anchor name="_belowPrimaryHE" x="0" y="-22"/>
+	<anchor name="_belowLeftHE" x="-30" y="-22"/>
+	<anchor name="_belowRightHE" x="30" y="-22"/>
+	<anchor name="_belowSecondaryHE" x="0" y="-22"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -24,13 +24,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -306 214</string>
+							<string>hstem -270 175</string>
 							<string>vstem -24 48</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-24-306l24-306l24-92l-24-92</string>
+				<string>w0l-24-270l24-270l24-95l-24-95</string>
 			</dict>
 		</dict>
 	</lib>

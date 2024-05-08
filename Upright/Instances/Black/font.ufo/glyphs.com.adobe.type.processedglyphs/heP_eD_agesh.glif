@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="hePeDagesh" format="2">
+	<unicode hex="FB44"/>
+	<advance width="592"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="50" y="0" type="line"/>
+			<point x="524" y="0" type="line"/>
+			<point x="538" y="104"/>
+			<point x="548" y="200"/>
+			<point x="548" y="290" type="curve"/>
+			<point x="548" y="480"/>
+			<point x="462" y="560"/>
+			<point x="282" y="560" type="curve"/>
+			<point name="hintRef0001" x="128" y="560"/>
+			<point x="40" y="494"/>
+			<point x="40" y="354" type="curve"/>
+			<point x="40" y="258"/>
+			<point x="104" y="194"/>
+			<point x="224" y="194" type="curve"/>
+			<point name="hintRef0002" x="246" y="194" type="line"/>
+			<point x="246" y="322" type="line"/>
+			<point x="244" y="322" type="line"/>
+			<point name="hintRef0003" x="228" y="322"/>
+			<point x="212" y="334"/>
+			<point x="212" y="362" type="curve"/>
+			<point x="212" y="392"/>
+			<point x="238" y="412"/>
+			<point x="282" y="412" type="curve"/>
+			<point x="336" y="412"/>
+			<point x="374" y="386"/>
+			<point x="374" y="272" type="curve"/>
+			<point x="374" y="232"/>
+			<point x="374" y="200"/>
+			<point x="368" y="148" type="curve"/>
+			<point name="hintRef0004" x="50" y="148" type="line"/>
+		</contour>
+		<contour>
+			<point x="310" y="210" type="curve"/>
+			<point name="hintRef0005" x="338" y="210"/>
+			<point x="356" y="230"/>
+			<point x="356" y="256" type="curve"/>
+			<point x="356" y="282"/>
+			<point x="338" y="302"/>
+			<point x="310" y="302" type="curve"/>
+			<point x="282" y="302"/>
+			<point x="264" y="282"/>
+			<point x="264" y="256" type="curve"/>
+			<point x="264" y="230"/>
+			<point x="282" y="210"/>
+		</contour>
+	</outline>
+	<anchor name="aboveHE" x="290" y="570"/>
+	<anchor name="belowPrimaryHE" x="290" y="-22"/>
+	<anchor name="aboveLeftHE" x="40" y="570"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 148</string>
+							<string>hstem 210 92</string>
+							<string>hstem 412 148</string>
+							<string>vstem 50 196</string>
+							<string>vstem 374 174</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 148</string>
+							<string>hstem 194 128</string>
+							<string>hstem 412 148</string>
+							<string>vstem 40 206</string>
+							<string>vstem 374 174</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 148</string>
+							<string>hstem 194 128</string>
+							<string>hstem 412 148</string>
+							<string>vstem 50 196</string>
+							<string>vstem 374 174</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 148</string>
+							<string>hstem 194 128</string>
+							<string>hstem 412 148</string>
+							<string>vstem 40 172</string>
+							<string>vstem 374 174</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 148</string>
+							<string>hstem 210 92</string>
+							<string>hstem 412 148</string>
+							<string>vstem 50 196</string>
+							<string>vstem 374 174</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0005</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 148</string>
+							<string>hstem 210 92</string>
+							<string>hstem 412 148</string>
+							<string>vstem 264 92</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>a8ea449b4fe9496d62234addc4210f9840c1b66d6d91f42b3a70c444137ad18333290c2302f3c8dad06cad469c5d3534f9c4e3db997a89f2c67032831e70749e</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -3,14 +3,14 @@
 	<unicode hex="05B2"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-127" y="-136" type="line"/>
-			<point x="7" y="-136" type="line"/>
-			<point x="7" y="-108" type="line"/>
-			<point x="-127" y="-108" type="line"/>
+			<point name="hintRef0000" x="-127" y="-174" type="line"/>
+			<point x="7" y="-174" type="line"/>
+			<point x="7" y="-146" type="line"/>
+			<point x="-127" y="-146" type="line"/>
 		</contour>
 		<contour>
 			<point x="100" y="-266" type="curve"/>
-			<point x="116" y="-266"/>
+			<point name="hintRef0001" x="116" y="-266"/>
 			<point x="129" y="-253"/>
 			<point x="129" y="-234" type="curve"/>
 			<point x="129" y="-216"/>
@@ -24,7 +24,7 @@
 		</contour>
 		<contour>
 			<point x="100" y="-156" type="curve"/>
-			<point name="hintRef0001" x="116" y="-156"/>
+			<point x="116" y="-156"/>
 			<point x="129" y="-143"/>
 			<point x="129" y="-124" type="curve"/>
 			<point x="129" y="-106"/>
@@ -37,10 +37,10 @@
 			<point x="84" y="-156"/>
 		</contour>
 	</outline>
-	<anchor name="_belowPrimaryHE" x="0" y="-30"/>
-	<anchor name="_belowLeftHE" x="-120" y="-30"/>
-	<anchor name="belowPrimaryHE" x="-180" y="-30"/>
-	<anchor name="_belowSecondaryHE" x="50" y="-30"/>
+	<anchor name="_belowPrimaryHE" x="0" y="-22"/>
+	<anchor name="_belowLeftHE" x="-120" y="-22"/>
+	<anchor name="belowPrimaryHE" x="-180" y="-22"/>
+	<anchor name="_belowSecondaryHE" x="50" y="-22"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -52,8 +52,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -266 63</string>
-							<string>hstem -136 28</string>
+							<string>hstem -174 28</string>
 							<string>vstem -127 134</string>
 							<string>vstem 71 58</string>
 						</array>
@@ -63,6 +62,7 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -266 63</string>
 							<string>hstem -156 63</string>
 							<string>vstem -127 134</string>
 							<string>vstem 71 58</string>
@@ -70,7 +70,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>056b4cd52ca17b931ed548d36c91ae609db5e6984aa663a73c9fed4b2950f1d7a6ab3c8ad59987f749fa415d2d3ebda7986574471d7c6702d940816f61653fd8</string>
+				<string>468daf97a01b2816b491bc7ee89341d42d4b82e624c36e7e972a7a0726a9da60eedc51e4706e19e51c78554c4e8c2ac1a25e662bc8a6ce61c1daa9ee734fb138</string>
 			</dict>
 		</dict>
 	</lib>

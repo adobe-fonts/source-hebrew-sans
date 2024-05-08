@@ -5,7 +5,7 @@
 		<contour>
 			<point name="hintRef0000" x="106" y="0" type="line"/>
 			<point x="278" y="0" type="line"/>
-			<point x="278" y="134" type="line"/>
+			<point name="hintRef0001" x="278" y="134" type="line"/>
 			<point x="450" y="134" type="line"/>
 			<point x="450" y="218" type="line"/>
 			<point x="278" y="218" type="line"/>
@@ -18,13 +18,13 @@
 			<point x="419" y="634"/>
 			<point x="302" y="634" type="curve"/>
 			<point x="106" y="634" type="line"/>
-			<point name="hintRef0001" x="106" y="346" type="line"/>
+			<point name="hintRef0002" x="106" y="346" type="line"/>
 			<point x="28" y="340" type="line"/>
 			<point x="28" y="262" type="line"/>
 			<point x="106" y="262" type="line"/>
 			<point x="106" y="218" type="line"/>
 			<point x="28" y="212" type="line"/>
-			<point name="hintRef0002" x="28" y="134" type="line"/>
+			<point name="hintRef0003" x="28" y="134" type="line"/>
 			<point x="106" y="134" type="line"/>
 		</contour>
 		<contour>
@@ -50,6 +50,17 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 0 218</string>
+							<string>hstem 262 81</string>
+							<string>hstem 502 132</string>
+							<string>vstem 106 172</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
 							<string>hstem 134 84</string>
 							<string>hstem 262 84</string>
 							<string>hstem 502 132</string>
@@ -59,10 +70,10 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintRef0001</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 134 81</string>
+							<string>hstem 0 218</string>
 							<string>hstem 262 81</string>
 							<string>hstem 502 132</string>
 							<string>vstem 106 172</string>
@@ -70,7 +81,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintRef0002</string>
+						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 134 84</string>

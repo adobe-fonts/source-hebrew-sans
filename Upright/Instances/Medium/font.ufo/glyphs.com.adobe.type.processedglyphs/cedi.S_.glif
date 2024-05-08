@@ -6,12 +6,12 @@
 		<contour>
 			<point name="hintRef0000" x="280" y="-110" type="line"/>
 			<point x="340" y="-110" type="line"/>
-			<point name="hintRef0001" x="340" y="-11" type="line"/>
+			<point x="340" y="-11" type="line"/>
 			<point x="387" y="-8"/>
 			<point x="427" y="6"/>
 			<point x="468" y="35" type="curve"/>
 			<point x="441" y="100" type="line"/>
-			<point x="404" y="79"/>
+			<point name="hintRef0001" x="404" y="79"/>
 			<point x="373" y="71"/>
 			<point x="340" y="68" type="curve"/>
 			<point x="340" y="468" type="line"/>
@@ -22,9 +22,9 @@
 			<point x="418" y="530"/>
 			<point x="382" y="543"/>
 			<point x="340" y="547" type="curve"/>
-			<point name="hintRef0002" x="340" y="636" type="line"/>
-			<point name="hintRef0003" x="280" y="636" type="line"/>
-			<point x="280" y="548" type="line"/>
+			<point x="340" y="636" type="line"/>
+			<point x="280" y="636" type="line"/>
+			<point name="hintRef0002" x="280" y="548" type="line"/>
 			<point x="160" y="536"/>
 			<point x="66" y="443"/>
 			<point x="66" y="267" type="curve"/>
@@ -53,7 +53,8 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -110 746</string>
+							<string>hstem 10 -21</string>
+							<string>hstem 548 -20</string>
 							<string>vstem 66 100</string>
 							<string>vstem 280 60</string>
 						</array>
@@ -64,7 +65,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -11 79</string>
-							<string>hstem 468 79</string>
+							<string>hstem 547 -20</string>
 							<string>vstem 66 100</string>
 							<string>vstem 280 60</string>
 						</array>
@@ -74,17 +75,8 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -110 746</string>
-							<string>vstem 66 100</string>
-							<string>vstem 280 60</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0003</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 468 168</string>
+							<string>hstem 11 -21</string>
+							<string>hstem 548 -20</string>
 							<string>vstem 66 100</string>
 							<string>vstem 280 60</string>
 						</array>

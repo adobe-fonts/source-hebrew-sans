@@ -21,7 +21,7 @@
 @PUNCTUATION_NUMERATOR = [ parenleft.numr parenright.numr period.numr comma.numr ];
 @NUMR = [ @FIGURES_NUMERATOR @PUNCTUATION_NUMERATOR ];
 
-@FIGURES_DENOMINATOR = [ zero.Dnom one.Dnom two.Dnom three.Dnom four.Dnom five.Dnom six.Dnom seven.Dnom eight.Dnom nine.Dnom ];
+@FIGURES_DENOMINATOR = [ zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom ];
 @PUNCTUATION_DENOMINATOR = [ parenleft.dnom parenright.dnom period.dnom comma.dnom ]; 
 @DNOM = [ @FIGURES_DENOMINATOR @PUNCTUATION_DENOMINATOR ];
 
@@ -29,7 +29,7 @@
 @PUNCTUATION_SUPERIOR = [ parenleft.sups parenright.sups period.sups comma.sups ];
 @SUPS = [ @FIGURES_SUPERIOR @PUNCTUATION_SUPERIOR ];
 
-@FIGURES_INFERIOR = [ zero.Subs one.Subs two.Subs three.Subs four.Subs five.Subs six.Subs seven.Subs eight.Subs nine.Subs ];
+@FIGURES_INFERIOR = [ zero.subs one.subs two.subs three.subs four.subs five.subs six.subs seven.subs eight.subs nine.subs ];
 @PUNCTUATION_INFERIOR = [ parenleft.subs parenright.subs period.subs comma.subs ];
 @SINF = [ @FIGURES_INFERIOR @PUNCTUATION_INFERIOR ];
 
@@ -41,23 +41,17 @@
 @FIGURES_NUMERATOR_LATIN = [ zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr ];
 @NUMR_LATIN = [ @FIGURES_NUMERATOR_LATIN @PUNCTUATION_NUMERATOR ];
 
-@FIGURES_DENOMINATOR_LATIN = [ zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom ];
-@DNOM_LATIN = [ @FIGURES_DENOMINATOR_LATIN @PUNCTUATION_DENOMINATOR ];
-
 @FIGURES_SUPERIOR_LATIN = [ zero.sups one.sups two.sups three.sups four.sups five.sups six.sups seven.sups eight.sups nine.sups ];
 @SUPS_LATIN = [ @FIGURES_SUPERIOR_LATIN @PUNCTUATION_SUPERIOR ];
 
-@FIGURES_INFERIOR_LATIN = [ zero.subs one.subs two.subs three.subs four.subs five.subs six.subs seven.subs eight.subs nine.subs ];
-@SINF_LATIN = [ @FIGURES_INFERIOR_LATIN @PUNCTUATION_INFERIOR ];
-
-@PUNCTUATION = [ exclam.S exclamdown.S question.S questiondown.S gampersand quoteleft.S quoteright.S quotedblleft.S quotedblright.S guilsinglleft.S guilsinglright.S guillemotleft.S guillemotright.S hyphen.S endash.S emdash.S periodcentered.S bullet.S section.S paragraph.S at.S numbersign.S copyright.S  fraction.S onehalf.S onequarter.S threequarters.S percent.S perthousand.S ];
+@PUNCTUATION = [ exclam.S exclamdown.S question.S questiondown.S ampersand.S quoteleft.S quoteright.S quotedblleft.S quotedblright.S guilsinglleft.S guilsinglright.S guillemotleft.S guillemotright.S hyphen.S endash.S emdash.S periodcentered.S bullet.S section.S paragraph.S at.S numbersign.S copyright.S  fraction.S onehalf.S onequarter.S threequarters.S percent.S perthousand.S ];
 @CURRENCY = [ newsheqel.S dollar.S sterling.S yen.S yuan.S Euro.S cent.S colonmonetary.S lira.S naira.S peseta.S won.S dong.S peso.S guarani.S hryvnia.S cedi.S rupeeindian.S liraturkish.S tugrik.S tenge.S ruble.S franc.S ];
 
 @PUNCTUATION_LATIN = [ exclam exclamdown question questiondown ampersand quoteleft quoteright quotedblleft quotedblright guilsinglleft guilsinglright guillemotleft guillemotright hyphen endash emdash periodcentered bullet section paragraph at numbersign copyright  fraction onehalf onequarter threequarters percent perthousand ];
 @CURRENCY_LATIN = [ newsheqel dollar sterling yen yuan Euro cent colonmonetary lira naira peseta won dong peso guarani hryvnia cedi rupeeindian liraturkish tugrik tenge ruble franc ];
 
-@SORT = [ @FIGURES_TABULAR @FIGURES_SUPERIOR @FIGURES_INFERIOR @PUNCTUATION @CURRENCY ];
-@SORT_LATIN = [ @FIGURES_TABULAR_LATIN @FIGURES_SUPERIOR_LATIN @FIGURES_INFERIOR_LATIN @PUNCTUATION @CURRENCY_LATIN ];
+@SORTS = [ @FIGURES_TABULAR @FIGURES_SUPERIOR @PUNCTUATION @CURRENCY ];
+@SORTS_LATIN = [ @FIGURES_TABULAR_LATIN @FIGURES_SUPERIOR_LATIN @PUNCTUATION_LATIN @CURRENCY_LATIN ];
 
 @JALT_REGULAR = [ heAlef heDalet heHe heKaf heLamed heMemFin heResh heTav ];
 @JALT_WIDE = [ heAlefWide heDaletWide heHeWide heKafWide heLamedWide heMemFinWide heReshWide heTavWide ];
@@ -73,8 +67,8 @@ lookup DECOMPOSE_HEBREW {
 	lookupflag RightToLeft;
 	sub heShinDotted by heShin heShinDot;
 	sub heSinDotted by heShin heSinDot;
-	sub heShinDageshDotted by heShin heShinDot heDagesh.shin;
-	sub heSinDageshDotted by heShin heSinDot heDagesh.shin;
+#	sub heShinDageshDotted by heShin heShinDot heDagesh.shin;
+#	sub heSinDageshDotted by heShin heSinDot heDagesh.shin;
 	sub heAlefPatah by heAlef hePatah;
 	sub heAlefQamats by heAlef heQamats;
 	sub heAlefMapiq by heAlef heDagesh;
@@ -97,7 +91,7 @@ lookup DECOMPOSE_HEBREW {
 	sub heTsadiDagesh by heTsadi heDagesh;
 	sub heQofDagesh by heQof heDagesh;
 	sub heReshDagesh by heResh heDagesh;
-	sub heShinDagesh by heShin heDagesh.shin;
+#	sub heShinDagesh by heShin heDagesh.shin;
 	sub heTavDagesh by heTav heDagesh;
 	sub heVavHolam by heVav heHolam;
 	sub heBetRafe by heBet heRafe;
@@ -113,18 +107,18 @@ lookup COMPOSE_HEBREW {
 	sub hePe heDagesh by hePeDagesh;
 } COMPOSE_HEBREW;
 	
-#lookup SUB_HEBREW_MARKS {
-#	lookupflag RightToLeft;
-#	sub heSheva' heQamatsQatan' by heHatafQamatsQatan;
-#	sub [hePatah heQamats heQamatsQatan]' heMeteg by [hePatah.short heQamats.short heQamatsQatan.short];
-#	sub heKafFin heQamats' heMeteg by heQamats.short;
-#	sub heKafFin heDagesh [heSheva heQamats]' by [heSheva.kaf heQamats.kaf];
-#	sub heKafFin [heSheva heQamats]' by [heSheva.kaf heQamats.kaf];
+lookup SUB_HEBREW_MARKS {
+	lookupflag RightToLeft;
+	sub heSheva' heQamatsQatan' by heHatafQamatsQatan;
+	sub [hePatah heQamats heQamatsQatan]' heMeteg by [hePatah.short heQamats.short heQamatsQatan.short];
+	sub heKafFin heQamats' heMeteg by heQamats.short;
+	sub heKafFin heDagesh [heSheva heQamats]' by [heSheva.kaf heQamats.kaf];
+	sub heKafFin [heSheva heQamats]' by [heSheva.kaf heQamats.kaf];
 #	sub heShin @NIKKUD @NIKKUD @NIKKUD heDagesh' by heDagesh.shin;
 #	sub heShin @NIKKUD @NIKKUD heDagesh' by heDagesh.shin;
 #	sub heShin @NIKKUD heDagesh' by heDagesh.shin;
 #	sub heShin heDagesh' by heDagesh.shin;
-#} SUB_HEBREW_MARKS;	
+} SUB_HEBREW_MARKS;	
 	
 ##### THESE WERE LEFT COMMENTED OUT #####
 #	sub heHatafSegol heMeteg by heHatafSegolMeteg;
@@ -156,9 +150,9 @@ feature aalt{
 feature locl {
 	script latn;
 		language dflt;
-			lookup SORT_LATIN {
-				sub @SORT by @SORT_LATIN;
-			} SORT_LATIN;
+			lookup SORTS_LATIN {
+				sub @SORTS by @SORTS_LATIN;
+			} SORTS_LATIN;
 } locl;
 
 #--------------------------------------
@@ -177,16 +171,9 @@ feature numr { # Numerators
 
 #--------------------------------------
 feature dnom { # Denominators
-	script DFLT;
-		language dflt;
-			lookup DNOM {
-				sub @TNUM by @DNOM ;
-			} DNOM;
-	script latn;
-		language dflt;
-			lookup DNOM_LATIN {
-				sub @TNUM_LATIN by @DNOM_LATIN ;
-			} DNOM_LATIN;
+	lookup DNOM {
+		sub @TNUM by @DNOM ;
+	} DNOM;
 } dnom;
 
 #--------------------------------------
@@ -200,9 +187,9 @@ feature frac { # Fractions
 				sub slash by fraction.S;
 			} SLASH;
 			lookup FRAC {
-	#			sub @FIGURES_NUMERATOR space' by space.frac; # fraction space not yet supported
+				sub @FIGURES_NUMERATOR space' by space.frac; # fraction space not yet supported
 				sub @DNOM @NUMR' by @DNOM;
-	#			sub @FIGURES_DENOMINATOR space.frac @NUMR' by @DNOM; # fraction space not yet supported
+				sub @FIGURES_DENOMINATOR space.frac @NUMR' by @DNOM; # fraction space not yet supported
 			} FRAC;
 	script latn;
 		language dflt;
@@ -211,9 +198,9 @@ feature frac { # Fractions
 				sub [ slash fraction.S ] by fraction;
 			} SLASH_LATIN;
 			lookup FRAC_LATIN {
-	#			sub @FIGURES_NUMERATOR_LATIN space' by space.frac; # fraction space not yet supported
-				sub @DNOM_LATIN @NUMR_LATIN' by @DNOM_LATIN;
-	#			sub @FIGURES_DENOMINATOR_LATIN space.frac @NUMR_LATIN' by @DNOM_LATIN; # fraction space not yet supported
+				sub @FIGURES_NUMERATOR_LATIN space' by space.frac; # fraction space not yet supported
+				sub @DNOM @NUMR_LATIN' by @DNOM;
+				sub @FIGURES_DENOMINATOR space.frac @NUMR_LATIN' by @DNOM; # fraction space not yet supported
 			} FRAC_LATIN;
 } frac;
 
@@ -242,26 +229,14 @@ feature sups { # Superscript
 
 #--------------------------------------
 feature subs { # Subscript
-	script DFLT;
-		language dflt;
-			lookup SINF {
-				sub @TNUM by @SINF ;
-			} SINF;
-	script latn;
-		language dflt;
-			lookup SINF_LATIN {
-				sub @TNUM_LATIN by @SINF_LATIN ;
-			} SINF_LATIN;
+	lookup SINF {
+		sub @TNUM by @SINF ;
+	} SINF;
 } subs;
 
 #--------------------------------------
 feature sinf { # Scientific Inferiors
-	script DFLT;
-		language dflt;
-			lookup SINF;
-	script latn;
-		language dflt;
-			lookup SINF_LATIN;
+	lookup SINF;
 } sinf;
 
 #--------------------------------------
@@ -279,6 +254,7 @@ feature pnum {
 				sub newsheqel by newsheqel.pnum ;
 			} PNUM_LATIN;
 } pnum;
+
 #--------------------------------------
 @FIGURES_TABULAR_LINING = [ zero.T one.T two.T three.T four.T five.T six.T seven.T eight.T nine.T ];
 @FIGURES_PROPORTIONAL_LINING = [ zero.L one.L two.L three.L four.L five.L six.L seven.L eight.L nine.L ];
@@ -290,42 +266,49 @@ feature lnum {
 				sub [ @FIGURES_TABULAR @FIGURES_PROPORTIONAL ] by [ @FIGURES_TABULAR_LINING @FIGURES_PROPORTIONAL_LINING ];
 			} LNUM;
 } lnum;
+
 #--------------------------------------
 feature case {
 	sub @COMBINING_MARKS_LATN by @COMBINING_MARKS_LATN_CAP;
 	sub hlinebelow by H macronbelowcmb;
 } case;
 
+#--------------------------------------
 feature dlig { # discretionary ligatures
 	lookupflag RightToLeft IgnoreMarks;
 	sub heAlef heLamed by heAlefLamed;
+	sub heGimel heMemFin by gampersand;
 } dlig;
 
+#--------------------------------------
 feature jalt { # justification alternates
 	lookup jalt1 { lookupflag RightToLeft;
 		sub @JALT_REGULAR by @JALT_WIDE;
 	} jalt1;
 } jalt;
 
+#--------------------------------------
 feature swsh { # justification alternates
 	lookup swsh1 { lookupflag RightToLeft;
 		sub heAyin by heAyin.swsh;
 	} swsh1;
 } swsh;
 
+#--------------------------------------
 feature ss01 { # stylistic set 1
+	lookup SORTS_LATIN;
 	lookup FIGS_LAT {
-		sub @SORT by @SORT_LATIN;
 		sub @NUMR by @NUMR_LATIN;
-		sub @DNOM by @DNOM_LATIN;
 	} FIGS_LAT;
 } ss01;
 
+#--------------------------------------
 feature ss02 { # stylistic set 2
 	lookup jalt1;
 } ss02;
 
-feature ss03 { # stylistic set 2
+#--------------------------------------
+feature ss03 { # stylistic set 3
 @SQUARE = [ heAlef heBet heGimel heDalet heHe heVav heZayin heHet heTet heYod heKaf heLamed heMem heNun heSamekh heAyin hePe heTsadi heQof heResh heShin heTav ];
 @PALEO = [ pnAlf pnBet pnGaml pnDelt pnHe pnWau pnZai pnHet pnTet pnYod pnKaf pnLamd pnMem pnNun pnSemk pnAin pnPe pnSade pnQof pnRosh pnShin pnTau ];
 
@@ -335,23 +318,28 @@ feature ss03 { # stylistic set 2
 	} PALEO;
 } ss03;
 
-feature ss04 { # stylistic set 2
+#--------------------------------------
+feature ss04 { # stylistic set 4
 	lookup PALEO_WORD {
 		sub space by pnword;
 	} PALEO_WORD;
 } ss04;
 
+#--------------------------------------
 feature salt { # stylistic alternates
 	lookup jalt1;
 	lookup FIGS_LAT;
 	lookup PALEO;
 	lookup PALEO_WORD;
+	sub [ yen yen.S ] by [ yen.z yen.Z ];
 } salt;
 
+#--------------------------------------
 feature zero {
 	sub [ zero.S zero.P zero zero.pnum zero.T zero.L ] by [ zero.0S zero.0P zero.0 zero.0p zero.0T zero.0L ];
 } zero;
 
+#--------------------------------------
 feature size {
 	parameters 12.0 0; # design size, subfamily
 } size;

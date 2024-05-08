@@ -3,21 +3,21 @@
 	<unicode hex="05C7"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-14" y="-312" type="line"/>
-			<point x="14" y="-312" type="line"/>
-			<point x="14" y="-136" type="line"/>
-			<point x="96" y="-136" type="line"/>
-			<point x="96" y="-108" type="line"/>
-			<point x="-96" y="-108" type="line"/>
-			<point x="-96" y="-136" type="line"/>
-			<point x="-14" y="-136" type="line"/>
+			<point name="hintRef0000" x="-14" y="-304" type="line"/>
+			<point x="14" y="-304" type="line"/>
+			<point x="14" y="-128" type="line"/>
+			<point x="96" y="-128" type="line"/>
+			<point x="96" y="-100" type="line"/>
+			<point x="-96" y="-100" type="line"/>
+			<point x="-96" y="-128" type="line"/>
+			<point x="-14" y="-128" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowPrimaryHE" x="0" y="-30"/>
-	<anchor name="_belowLeftHE" x="-95" y="-30"/>
-	<anchor name="_belowRightHE" x="95" y="-30"/>
-	<anchor name="belowPrimaryHE" x="-140" y="-30"/>
-	<anchor name="_belowSecondaryHE" x="0" y="-30"/>
+	<anchor name="_belowPrimaryHE" x="0" y="-22"/>
+	<anchor name="_belowLeftHE" x="-95" y="-22"/>
+	<anchor name="_belowRightHE" x="95" y="-22"/>
+	<anchor name="belowPrimaryHE" x="-140" y="-22"/>
+	<anchor name="_belowSecondaryHE" x="0" y="-22"/>
 	<guideline y="46" identifier="0QQY0Nsl6b"/>
 	<lib>
 		<dict>
@@ -30,13 +30,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -136 28</string>
+							<string>hstem -128 28</string>
 							<string>vstem -14 28</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-14-312l14-312l14-136l96-136l96-108l-96-108l-96-136l-14-136</string>
+				<string>w0l-14-304l14-304l14-128l96-128l96-100l-96-100l-96-128l-14-128</string>
 			</dict>
 		</dict>
 	</lib>

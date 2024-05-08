@@ -24,18 +24,18 @@
 			<point x="77" y="99" type="curve"/>
 		</contour>
 		<contour>
-			<point x="154" y="251" type="curve"/>
-			<point name="hintRef0001" x="180" y="251"/>
-			<point x="198" y="270"/>
-			<point x="198" y="296" type="curve"/>
-			<point x="198" y="321"/>
-			<point x="180" y="339"/>
-			<point x="154" y="339" type="curve"/>
-			<point x="128" y="339"/>
-			<point x="110" y="321"/>
-			<point x="110" y="296" type="curve"/>
-			<point x="110" y="270"/>
-			<point x="128" y="251"/>
+			<point x="145" y="248" type="curve"/>
+			<point name="hintRef0001" x="171" y="248"/>
+			<point x="189" y="267"/>
+			<point x="189" y="292" type="curve"/>
+			<point x="189" y="317"/>
+			<point x="171" y="336"/>
+			<point x="145" y="336" type="curve"/>
+			<point x="119" y="336"/>
+			<point x="101" y="317"/>
+			<point x="101" y="292" type="curve"/>
+			<point x="101" y="267"/>
+			<point x="119" y="248"/>
 		</contour>
 	</outline>
 	<lib>
@@ -49,6 +49,8 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 9 -21</string>
+							<string>hstem 248 88</string>
 							<string>hstem 417 127</string>
 							<string>vstem 37 147</string>
 							<string>vstem 297 151</string>
@@ -59,14 +61,15 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 251 88</string>
+							<string>hstem 9 -21</string>
+							<string>hstem 248 88</string>
 							<string>hstem 417 127</string>
-							<string>vstem 110 88</string>
+							<string>vstem 101 88</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>25526b0ba64c33dd8eb9b49639f61659e4732e9287c25ced4376e3f586e79002bf16ab09b81401e3b374fd1532f123336bee86a0a1d36aeeb656f694b550ad69</string>
+				<string>7bc04d115b210479ef364490c4dc8fe080cde91921012d9680ca0b4f8b727e6a225166fe421b8101d101b063a106d7656d4909d3821a4449480ec793cd695d90</string>
 			</dict>
 		</dict>
 	</lib>

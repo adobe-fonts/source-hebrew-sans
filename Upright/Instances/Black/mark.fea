@@ -7,17 +7,18 @@ lookup MARK_BASE_above {
 	@bGC_K_above = [ K Klinebelow ];
 	@bGC_O_above = [ O Q Oslash ];
 	@bGC_Amacron_above = [ Amacron Emacron ];
-	@bGC_a_above = [ a c o oslash chilatin mu ];
+	@bGC_a_above = [ a c o oslash mu ];
 	@bGC_b_above = [ b h k klinebelow ];
 	@bGC_d_above = [ d theta ];
 	@bGC_e_above = [ e x eogonek gammalatin rsmall ];
+	@bGC_f_above = [ f florin ];
 	@bGC_g_above = [ g y ];
 	@bGC_i_above = [ i j ];
 	@bGC_l_above = [ l thorn ];
 	@bGC_n_above = [ n p ];
 	@bGC_r_above = [ r schwa ];
 	@bGC_u_above = [ u aturned alphalatin gscript upsilonlatin ];
-	@bGC_z_above = [ z eopen ];
+	@bGC_z_above = [ z chilatin eopen rfishhook ];
 	@bGC_eth_above = [ eth yturned ];
 	@bGC_amacron_above = [ amacron omacron ];
 	@bGC_lmiddletilde_above = [ lmiddletilde glottalstopreversed ];
@@ -34,6 +35,7 @@ lookup MARK_BASE_above {
 	pos base @bGC_b_above <anchor 320 722> mark @MC_above;
 	pos base @bGC_d_above <anchor 280 722> mark @MC_above;
 	pos base @bGC_e_above <anchor 270 522> mark @MC_above;
+	pos base @bGC_f_above <anchor 250 722> mark @MC_above;
 	pos base @bGC_g_above <anchor 276 522> mark @MC_above;
 	pos base @bGC_i_above <anchor 144 722> mark @MC_above;
 	pos base @bGC_l_above <anchor 150 722> mark @MC_above;
@@ -65,7 +67,6 @@ lookup MARK_BASE_above {
 	pos base Imacron <anchor 160 832> mark @MC_above;
 	pos base Omacron <anchor 346 832> mark @MC_above;
 	pos base Umacron <anchor 336 832> mark @MC_above;
-	pos base f <anchor 250 722> mark @MC_above;
 	pos base m <anchor 450 522> mark @MC_above;
 	pos base q <anchor 298 522> mark @MC_above;
 	pos base s <anchor 240 522> mark @MC_above;
@@ -79,8 +80,8 @@ lookup MARK_BASE_above {
 	pos base emacron <anchor 270 702> mark @MC_above;
 	pos base imacron <anchor 144 702> mark @MC_above;
 	pos base umacron <anchor 290 702> mark @MC_above;
-	pos base oopen <anchor 220 522> mark @MC_above;
 	pos base ismall <anchor 210 522> mark @MC_above;
+	pos base oopen <anchor 220 522> mark @MC_above;
 	pos base rsmallturned <anchor 300 522> mark @MC_above;
 	pos base ezh <anchor 230 522> mark @MC_above;
 	pos base dezh <anchor 420 722> mark @MC_above;
@@ -92,57 +93,61 @@ lookup MARK_BASE_above {
 
 
 lookup MARK_BASE_aboveHE {
-	@bGC_heAlef_aboveHE = [ heAlef heHe heTet heAlefWide hrHe ];
-	@bGC_heBet_aboveHE = [ heBet heKaf ];
-	@bGC_heDalet_aboveHE = [ heDalet heNun heTsadiFin heResh ];
-	@bGC_heHet_aboveHE = [ heHet heMemFin heSamekh ];
-	@bGC_heYod_aboveHE = [ heYod heNunFin ];
-	@bGC_heTsadi_aboveHE = [ heTsadi hrGimel ];
-	@bGC_heDaletWide_aboveHE = [ heDaletWide heReshWide ];
-	pos base @bGC_heAlef_aboveHE <anchor 330 590> mark @MC_aboveHE;
-	pos base @bGC_heBet_aboveHE <anchor 260 590> mark @MC_aboveHE;
-	pos base @bGC_heDalet_aboveHE <anchor 230 590> mark @MC_aboveHE;
-	pos base @bGC_heHet_aboveHE <anchor 340 590> mark @MC_aboveHE;
-	pos base @bGC_heYod_aboveHE <anchor 150 590> mark @MC_aboveHE;
-	pos base @bGC_heTsadi_aboveHE <anchor 280 590> mark @MC_aboveHE;
-	pos base @bGC_heDaletWide_aboveHE <anchor 630 590> mark @MC_aboveHE;
-	pos base heGimel <anchor 220 590> mark @MC_aboveHE;
-	pos base heVav <anchor 160 590> mark @MC_aboveHE;
-	pos base heZayin <anchor 170 590> mark @MC_aboveHE;
-	pos base heKafFin <anchor 210 590> mark @MC_aboveHE;
-	pos base heLamed <anchor 360 590> mark @MC_aboveHE;
-	pos base heMem <anchor 390 590> mark @MC_aboveHE;
-	pos base heAyin <anchor 290 590> mark @MC_aboveHE;
-	pos base hePe <anchor 311 590> mark @MC_aboveHE;
-	pos base hePeFin <anchor 285 590> mark @MC_aboveHE;
-	pos base heQof <anchor 320 590> mark @MC_aboveHE;
-	pos base heShin <anchor 380 590> mark @MC_aboveHE;
-	pos base heTav <anchor 350 590> mark @MC_aboveHE;
-	pos base heHeWide <anchor 730 590> mark @MC_aboveHE;
-	pos base heKafWide <anchor 660 590> mark @MC_aboveHE;
-	pos base heLamedWide <anchor 770 590> mark @MC_aboveHE;
-	pos base heMemFinWide <anchor 740 590> mark @MC_aboveHE;
-	pos base heTavWide <anchor 750 590> mark @MC_aboveHE;
+	lookupflag RightToLeft;
+
+	@bGC_heAlef_aboveHE = [ heAlef heHe hePe hePeFin heQof hePeDageshFin hePeDagesh ];
+	@bGC_heBet_aboveHE = [ heBet heKaf heTsadiFin ];
+	@bGC_heGimel_aboveHE = [ heGimel heZayin heNun heVavDagesh ];
+	@bGC_heVav_aboveHE = [ heVav heNunFin ];
+	@bGC_heHet_aboveHE = [ heHet heTet heMemFin ];
+	@bGC_heKafFin_aboveHE = [ heKafFin heResh heYodDagesh ];
+	@bGC_heHeWide_aboveHE = [ heHeWide heLamedWide ];
+	pos base @bGC_heAlef_aboveHE <anchor 290 570> mark @MC_aboveHE;
+	pos base @bGC_heBet_aboveHE <anchor 250 570> mark @MC_aboveHE;
+	pos base @bGC_heGimel_aboveHE <anchor 200 570> mark @MC_aboveHE;
+	pos base @bGC_heVav_aboveHE <anchor 170 570> mark @MC_aboveHE;
+	pos base @bGC_heHet_aboveHE <anchor 310 570> mark @MC_aboveHE;
+	pos base @bGC_heKafFin_aboveHE <anchor 230 570> mark @MC_aboveHE;
+	pos base @bGC_heHeWide_aboveHE <anchor 690 570> mark @MC_aboveHE;
+	pos base heDalet <anchor 260 570> mark @MC_aboveHE;
+	pos base heYod <anchor 180 570> mark @MC_aboveHE;
+	pos base heLamed <anchor 350 570> mark @MC_aboveHE;
+	pos base heMem <anchor 380 570> mark @MC_aboveHE;
+	pos base heSamekh <anchor 320 570> mark @MC_aboveHE;
+	pos base heAyin <anchor 300 570> mark @MC_aboveHE;
+	pos base heTsadi <anchor 270 570> mark @MC_aboveHE;
+	pos base heShin <anchor 390 570> mark @MC_aboveHE;
+	pos base heTav <anchor 346 570> mark @MC_aboveHE;
+	pos base heAlefWide <anchor 312 570> mark @MC_aboveHE;
+	pos base heDaletWide <anchor 660 570> mark @MC_aboveHE;
+	pos base heKafWide <anchor 650 570> mark @MC_aboveHE;
+	pos base heMemFinWide <anchor 710 570> mark @MC_aboveHE;
+	pos base heReshWide <anchor 630 570> mark @MC_aboveHE;
+	pos base heTavWide <anchor 746 590> mark @MC_aboveHE;
+	pos base heAyin.swsh <anchor 322 570> mark @MC_aboveHE;
+	pos base heZayinDagesh <anchor 240 570> mark @MC_aboveHE;
 } MARK_BASE_aboveHE;
 
 
 lookup MARK_BASE_aboveLeftHE {
-	@bGC_heAlef_aboveLeftHE = [ heAlef heAyin heAlefWide hrHe ];
-	@bGC_heBet_aboveLeftHE = [ heBet heHe heHet heKaf heMemFin hePeFin heQof heHeWide heKafWide heMemFinWide ];
-	@bGC_heDalet_aboveLeftHE = [ heDalet heZayin heYod heKafFin heNunFin heSamekh heResh heShin heDaletWide heReshWide ];
-	@bGC_heTet_aboveLeftHE = [ heTet heTsadi hrGimel ];
+	lookupflag RightToLeft;
+
+	@bGC_heAlef_aboveLeftHE = [ heAlef heBet heGimel heDalet heHe heZayin heHet heTet heYod heKaf heKafFin heMem heMemFin heNun heNunFin heSamekh heAyin heTsadi heQof heResh heDaletWide heHeWide heKafWide heMemFinWide heReshWide ];
 	@bGC_heLamed_aboveLeftHE = [ heLamed heLamedWide ];
-	@bGC_heNun_aboveLeftHE = [ heNun hePe heTav heTavWide ];
-	pos base @bGC_heAlef_aboveLeftHE <anchor 20 590> mark @MC_aboveLeftHE;
-	pos base @bGC_heBet_aboveLeftHE <anchor 40 590> mark @MC_aboveLeftHE;
-	pos base @bGC_heDalet_aboveLeftHE <anchor -10 590> mark @MC_aboveLeftHE;
-	pos base @bGC_heTet_aboveLeftHE <anchor 0 590> mark @MC_aboveLeftHE;
-	pos base @bGC_heLamed_aboveLeftHE <anchor -20 590> mark @MC_aboveLeftHE;
-	pos base @bGC_heNun_aboveLeftHE <anchor 60 590> mark @MC_aboveLeftHE;
-	pos base heGimel <anchor 61 590> mark @MC_aboveLeftHE;
-	pos base heVav <anchor 160 590> mark @MC_aboveLeftHE;
-	pos base heMem <anchor 10 590> mark @MC_aboveLeftHE;
-	pos base heTsadiFin <anchor 5 590> mark @MC_aboveLeftHE;
+	@bGC_hePe_aboveLeftHE = [ hePe hePeFin hePeDageshFin hePeDagesh ];
+	pos base @bGC_heAlef_aboveLeftHE <anchor 20 570> mark @MC_aboveLeftHE;
+	pos base @bGC_heLamed_aboveLeftHE <anchor -40 570> mark @MC_aboveLeftHE;
+	pos base @bGC_hePe_aboveLeftHE <anchor 40 570> mark @MC_aboveLeftHE;
+	pos base heVav <anchor 170 570> mark @MC_aboveLeftHE;
+	pos base heTsadiFin <anchor 25 570> mark @MC_aboveLeftHE;
+	pos base heShin <anchor 0 570> mark @MC_aboveLeftHE;
+	pos base heTav <anchor 56 570> mark @MC_aboveLeftHE;
+	pos base heAlefWide <anchor 2 570> mark @MC_aboveLeftHE;
+	pos base heTavWide <anchor 56 590> mark @MC_aboveLeftHE;
+	pos base heAyin.swsh <anchor 52 570> mark @MC_aboveLeftHE;
+	pos base heVavDagesh <anchor 200 570> mark @MC_aboveLeftHE;
+	pos base heZayinDagesh <anchor 60 570> mark @MC_aboveLeftHE;
+	pos base heYodDagesh <anchor 70 570> mark @MC_aboveLeftHE;
 } MARK_BASE_aboveLeftHE;
 
 
@@ -177,13 +182,14 @@ lookup MARK_BASE_below {
 	@bGC_T_below = [ T d o u ograve oacute ocircumflex oslash ugrave uacute ucircumflex obreve omacron umacron aturned theta ];
 	@bGC_U_below = [ U Ugrave Uacute Ucircumflex Umacron ];
 	@bGC_a_below = [ a c agrave aacute acircumflex abreve amacron ];
+	@bGC_g_below = [ g chilatin ];
 	@bGC_i_below = [ i igrave iacute icircumflex dotlessi imacron ];
 	@bGC_j_below = [ j esh ];
 	@bGC_q_below = [ q dezh ];
+	@bGC_r_below = [ r rfishhook ];
 	@bGC_w_below = [ w ae ];
 	@bGC_z_below = [ z eopen glottalstopreversed ];
-	@bGC_lslash_below = [ lslash oopen ismall ];
-	@bGC_tesh_below = [ tesh chilatin ];
+	@bGC_lslash_below = [ lslash ismall oopen ];
 	pos base @bGC_A_below <anchor 290 -22> mark @MC_below;
 	pos base @bGC_B_below <anchor 320 -22> mark @MC_below;
 	pos base @bGC_C_below <anchor 350 -22> mark @MC_below;
@@ -198,13 +204,14 @@ lookup MARK_BASE_below {
 	pos base @bGC_T_below <anchor 280 -22> mark @MC_below;
 	pos base @bGC_U_below <anchor 336 -22> mark @MC_below;
 	pos base @bGC_a_below <anchor 260 -22> mark @MC_below;
+	pos base @bGC_g_below <anchor 250 -182> mark @MC_below;
 	pos base @bGC_i_below <anchor 144 -22> mark @MC_below;
 	pos base @bGC_j_below <anchor 90 -182> mark @MC_below;
 	pos base @bGC_q_below <anchor 430 -182> mark @MC_below;
+	pos base @bGC_r_below <anchor 140 -22> mark @MC_below;
 	pos base @bGC_w_below <anchor 400 -22> mark @MC_below;
 	pos base @bGC_z_below <anchor 250 -22> mark @MC_below;
 	pos base @bGC_lslash_below <anchor 210 -22> mark @MC_below;
-	pos base @bGC_tesh_below <anchor 280 -182> mark @MC_below;
 	pos base F <anchor 168 -22> mark @MC_below;
 	pos base G <anchor 370 -22> mark @MC_below;
 	pos base M <anchor 390 -22> mark @MC_below;
@@ -212,10 +219,8 @@ lookup MARK_BASE_below {
 	pos base W <anchor 410 -22> mark @MC_below;
 	pos base Eogonek <anchor 300 -222> mark @MC_below;
 	pos base f <anchor 174 -22> mark @MC_below;
-	pos base g <anchor 250 -182> mark @MC_below;
 	pos base m <anchor 440 -22> mark @MC_below;
 	pos base p <anchor 140 -182> mark @MC_below;
-	pos base r <anchor 140 -22> mark @MC_below;
 	pos base s <anchor 220 -22> mark @MC_below;
 	pos base t <anchor 240 -22> mark @MC_below;
 	pos base v <anchor 274 -22> mark @MC_below;
@@ -230,6 +235,8 @@ lookup MARK_BASE_below {
 	pos base ezh <anchor 220 -182> mark @MC_below;
 	pos base glottalstop <anchor 200 -22> mark @MC_below;
 	pos base ts <anchor 380 -22> mark @MC_below;
+	pos base tesh <anchor 280 -182> mark @MC_below;
+	pos base florin <anchor 120 -182> mark @MC_below;
 	pos base mu <anchor 320 -182> mark @MC_below;
 	pos base Omega <anchor 360 -22> mark @MC_below;
 	pos base circledotted <anchor 288 -22> mark @MC_below;
@@ -237,63 +244,79 @@ lookup MARK_BASE_below {
 
 
 lookup MARK_BASE_belowLeftHE {
-	pos base heLamed <anchor 150 -22> mark @MC_belowLeftHE;
-	pos base heTsadiFin <anchor 335 -22> mark @MC_belowLeftHE;
-	pos base heQof <anchor 265 -22> mark @MC_belowLeftHE;
-	pos base heLamedWide <anchor 560 -22> mark @MC_belowLeftHE;
+	lookupflag RightToLeft;
+
+	pos base heLamed <anchor 180 -22> mark @MC_belowLeftHE;
+	pos base heTsadiFin <anchor 355 -22> mark @MC_belowLeftHE;
+	pos base heQof <anchor 310 -22> mark @MC_belowLeftHE;
+	pos base heLamedWide <anchor 580 -22> mark @MC_belowLeftHE;
 } MARK_BASE_belowLeftHE;
 
 
 lookup MARK_BASE_belowPrimaryHE {
-	@bGC_heAlef_belowPrimaryHE = [ heAlef heAlefWide hrHe ];
-	@bGC_heGimel_belowPrimaryHE = [ heGimel heZayin heNun ];
-	@bGC_heHe_belowPrimaryHE = [ heHe heMemFin ];
-	@bGC_heHet_belowPrimaryHE = [ heHet heShin ];
+	lookupflag RightToLeft;
+
+	@bGC_heAlef_belowPrimaryHE = [ heAlef heSamekh ];
+	@bGC_heHe_belowPrimaryHE = [ heHe heTet ];
+	@bGC_heHet_belowPrimaryHE = [ heHet heMemFin ];
 	@bGC_heYod_belowPrimaryHE = [ heYod heKafFin ];
-	@bGC_hePe_belowPrimaryHE = [ hePe heTsadi hrGimel ];
-	@bGC_heHeWide_belowPrimaryHE = [ heHeWide heMemFinWide ];
+	@bGC_hePe_belowPrimaryHE = [ hePe hePeDagesh ];
 	pos base @bGC_heAlef_belowPrimaryHE <anchor 310 -22> mark @MC_belowPrimaryHE;
-	pos base @bGC_heGimel_belowPrimaryHE <anchor 210 -22> mark @MC_belowPrimaryHE;
-	pos base @bGC_heHe_belowPrimaryHE <anchor 340 -22> mark @MC_belowPrimaryHE;
-	pos base @bGC_heHet_belowPrimaryHE <anchor 350 -22> mark @MC_belowPrimaryHE;
-	pos base @bGC_heYod_belowPrimaryHE <anchor 150 -22> mark @MC_belowPrimaryHE;
+	pos base @bGC_heHe_belowPrimaryHE <anchor 300 -22> mark @MC_belowPrimaryHE;
+	pos base @bGC_heHet_belowPrimaryHE <anchor 320 -22> mark @MC_belowPrimaryHE;
+	pos base @bGC_heYod_belowPrimaryHE <anchor 140 -22> mark @MC_belowPrimaryHE;
 	pos base @bGC_hePe_belowPrimaryHE <anchor 290 -22> mark @MC_belowPrimaryHE;
-	pos base @bGC_heHeWide_belowPrimaryHE <anchor 740 -22> mark @MC_belowPrimaryHE;
-	pos base heBet <anchor 270 -22> mark @MC_belowPrimaryHE;
-	pos base heTet <anchor 320 -22> mark @MC_belowPrimaryHE;
-	pos base heKaf <anchor 260 -22> mark @MC_belowPrimaryHE;
+	pos base heBet <anchor 260 -22> mark @MC_belowPrimaryHE;
+	pos base heGimel <anchor 220 -22> mark @MC_belowPrimaryHE;
+	pos base heZayin <anchor 210 -22> mark @MC_belowPrimaryHE;
+	pos base heKaf <anchor 230 -22> mark @MC_belowPrimaryHE;
 	pos base heMem <anchor 380 -22> mark @MC_belowPrimaryHE;
-	pos base heSamekh <anchor 330 -22> mark @MC_belowPrimaryHE;
-	pos base heAyin <anchor 280 -22> mark @MC_belowPrimaryHE;
-	pos base heTav <anchor 360 -22> mark @MC_belowPrimaryHE;
-	pos base heKafWide <anchor 660 -22> mark @MC_belowPrimaryHE;
-	pos base heTavWide <anchor 760 -22> mark @MC_belowPrimaryHE;
+	pos base heNun <anchor 200 -22> mark @MC_belowPrimaryHE;
+	pos base heAyin <anchor 330 -22> mark @MC_belowPrimaryHE;
+	pos base heTsadi <anchor 270 -22> mark @MC_belowPrimaryHE;
+	pos base heShin <anchor 370 -22> mark @MC_belowPrimaryHE;
+	pos base heTav <anchor 356 -22> mark @MC_belowPrimaryHE;
+	pos base heAlefWide <anchor 592 -22> mark @MC_belowPrimaryHE;
+	pos base heHeWide <anchor 700 -22> mark @MC_belowPrimaryHE;
+	pos base heKafWide <anchor 630 -22> mark @MC_belowPrimaryHE;
+	pos base heMemFinWide <anchor 720 -22> mark @MC_belowPrimaryHE;
+	pos base heTavWide <anchor 756 -22> mark @MC_belowPrimaryHE;
+	pos base heAyin.swsh <anchor 312 -22> mark @MC_belowPrimaryHE;
+	pos base heZayinDagesh <anchor 250 -22> mark @MC_belowPrimaryHE;
+	pos base heYodDagesh <anchor 190 -22> mark @MC_belowPrimaryHE;
 } MARK_BASE_belowPrimaryHE;
 
 
 lookup MARK_BASE_belowRightHE {
-	pos base heNunFin <anchor 90 -22> mark @MC_belowRightHE;
-	pos base hePeFin <anchor 245 -22> mark @MC_belowRightHE;
+	lookupflag RightToLeft;
+
+	@bGC_hePeFin_belowRightHE = [ hePeFin hePeDageshFin ];
+	pos base @bGC_hePeFin_belowRightHE <anchor 340 -22> mark @MC_belowRightHE;
+	pos base heNunFin <anchor 100 -22> mark @MC_belowRightHE;
 } MARK_BASE_belowRightHE;
 
 
 lookup MARK_BASE_belowSecondaryHE {
-	pos base heDalet <anchor 340 -22> mark @MC_belowSecondaryHE;
-	pos base heVav <anchor 210 -22> mark @MC_belowSecondaryHE;
-	pos base heResh <anchor 370 -22> mark @MC_belowSecondaryHE;
-	pos base heDaletWide <anchor 1140 -22> mark @MC_belowSecondaryHE;
-	pos base heReshWide <anchor 1170 -22> mark @MC_belowSecondaryHE;
+	lookupflag RightToLeft;
+
+	pos base heDalet <anchor 310 -22> mark @MC_belowSecondaryHE;
+	pos base heVav <anchor 190 -22> mark @MC_belowSecondaryHE;
+	pos base heResh <anchor 350 -22> mark @MC_belowSecondaryHE;
+	pos base heDaletWide <anchor 1010 -22> mark @MC_belowSecondaryHE;
+	pos base heReshWide <anchor 1150 -22> mark @MC_belowSecondaryHE;
+	pos base heVavDagesh <anchor 220 -22> mark @MC_belowSecondaryHE;
 } MARK_BASE_belowSecondaryHE;
 
 
 lookup MARK_BASE_center {
+	@bGC_r_center = [ r rfishhook ];
+	pos base @bGC_r_center <anchor 150 210> mark @MC_center;
 	pos base L <anchor 160 350> mark @MC_center;
 	pos base b <anchor 150 580> mark @MC_center;
 	pos base d <anchor 430 580> mark @MC_center;
 	pos base f <anchor 180 220> mark @MC_center;
 	pos base l <anchor 150 360> mark @MC_center;
 	pos base p <anchor 150 -100> mark @MC_center;
-	pos base r <anchor 150 210> mark @MC_center;
 	pos base s <anchor 230 250> mark @MC_center;
 	pos base t <anchor 180 250> mark @MC_center;
 	pos base z <anchor 240 250> mark @MC_center;
@@ -302,49 +325,55 @@ lookup MARK_BASE_center {
 
 
 lookup MARK_BASE_centerHE {
-	@bGC_heAlef_centerHE = [ heAlef heAlefWide hrHe ];
+	lookupflag RightToLeft;
+
+	@bGC_heGimel_centerHE = [ heGimel heNun ];
 	@bGC_heKafFin_centerHE = [ heKafFin heResh ];
-	@bGC_heMemFin_centerHE = [ heMemFin hePe ];
-	@bGC_heTsadi_centerHE = [ heTsadi hrGimel ];
-	pos base @bGC_heAlef_centerHE <anchor 276 90> mark @MC_centerHE;
-	pos base @bGC_heKafFin_centerHE <anchor 150 220> mark @MC_centerHE;
-	pos base @bGC_heMemFin_centerHE <anchor 340 280> mark @MC_centerHE;
-	pos base @bGC_heTsadi_centerHE <anchor 80 240> mark @MC_centerHE;
-	pos base heBet <anchor 190 280> mark @MC_centerHE;
-	pos base heGimel <anchor 135 290> mark @MC_centerHE;
-	pos base heDalet <anchor 140 220> mark @MC_centerHE;
-	pos base heHe <anchor 340 220> mark @MC_centerHE;
-	pos base heVav <anchor 40 220> mark @MC_centerHE;
-	pos base heZayin <anchor 20 210> mark @MC_centerHE;
-	pos base heHet <anchor 350 200> mark @MC_centerHE;
-	pos base heTet <anchor 340 290> mark @MC_centerHE;
-	pos base heYod <anchor 40 310> mark @MC_centerHE;
-	pos base heKaf <anchor 210 280> mark @MC_centerHE;
-	pos base heLamed <anchor 190 300> mark @MC_centerHE;
-	pos base heMem <anchor 385 280> mark @MC_centerHE;
-	pos base heNun <anchor 135 280> mark @MC_centerHE;
-	pos base heSamekh <anchor 350 290> mark @MC_centerHE;
-	pos base hePeFin <anchor 320 240> mark @MC_centerHE;
-	pos base heQof <anchor 320 300> mark @MC_centerHE;
-	pos base heShin <anchor 478 260> mark @MC_centerHE;
-	pos base heTav <anchor 360 220> mark @MC_centerHE;
-	pos base heDaletWide <anchor 540 220> mark @MC_centerHE;
-	pos base heHeWide <anchor 740 220> mark @MC_centerHE;
-	pos base heKafWide <anchor 610 280> mark @MC_centerHE;
-	pos base heLamedWide <anchor 600 280> mark @MC_centerHE;
-	pos base heMemFinWide <anchor 740 280> mark @MC_centerHE;
-	pos base heReshWide <anchor 550 220> mark @MC_centerHE;
-	pos base heTavWide <anchor 760 220> mark @MC_centerHE;
+	pos base @bGC_heGimel_centerHE <anchor 90 276> mark @MC_centerHE;
+	pos base @bGC_heKafFin_centerHE <anchor 140 206> mark @MC_centerHE;
+	pos base heAlef <anchor 272 56> mark @MC_centerHE;
+	pos base heBet <anchor 150 276> mark @MC_centerHE;
+	pos base heDalet <anchor 120 220> mark @MC_centerHE;
+	pos base heHe <anchor 302 206> mark @MC_centerHE;
+	pos base heVav <anchor 20 206> mark @MC_centerHE;
+	pos base heZayin <anchor 10 206> mark @MC_centerHE;
+	pos base heHet <anchor 326 206> mark @MC_centerHE;
+	pos base heTet <anchor 320 276> mark @MC_centerHE;
+	pos base heYod <anchor 0 306> mark @MC_centerHE;
+	pos base heKaf <anchor 160 276> mark @MC_centerHE;
+	pos base heLamed <anchor 140 286> mark @MC_centerHE;
+	pos base heMem <anchor 366 276> mark @MC_centerHE;
+	pos base heMemFin <anchor 326 276> mark @MC_centerHE;
+	pos base heSamekh <anchor 332 276> mark @MC_centerHE;
+	pos base hePe <anchor 320 256> mark @MC_centerHE;
+	pos base hePeFin <anchor 316 212> mark @MC_centerHE;
+	pos base heTsadi <anchor 80 246> mark @MC_centerHE;
+	pos base heQof <anchor 304 286> mark @MC_centerHE;
+	pos base heShin <anchor 490 246> mark @MC_centerHE;
+	pos base heTav <anchor 356 220> mark @MC_centerHE;
+	pos base heAlefWide <anchor 558 90> mark @MC_centerHE;
+	pos base heDaletWide <anchor 520 220> mark @MC_centerHE;
+	pos base heHeWide <anchor 702 206> mark @MC_centerHE;
+	pos base heKafWide <anchor 560 280> mark @MC_centerHE;
+	pos base heLamedWide <anchor 540 286> mark @MC_centerHE;
+	pos base heMemFinWide <anchor 726 276> mark @MC_centerHE;
+	pos base heReshWide <anchor 540 206> mark @MC_centerHE;
+	pos base heTavWide <anchor 756 220> mark @MC_centerHE;
 } MARK_BASE_centerHE;
 
 
 lookup MARK_BASE_centerSecondaryHE {
-	pos base heKafFin <anchor 150 300> mark @MC_centerSecondaryHE;
+	lookupflag RightToLeft;
+
+	pos base heKafFin <anchor 140 286> mark @MC_centerSecondaryHE;
 } MARK_BASE_centerSecondaryHE;
 
 
 lookup MARK_BASE_holamHE {
-	pos base heVav <anchor -10 590> mark @MC_holamHE;
+	lookupflag RightToLeft;
+
+	pos base heVav <anchor 20 570> mark @MC_holamHE;
+	pos base heVavDagesh <anchor 50 570> mark @MC_holamHE;
 } MARK_BASE_holamHE;
 
 
@@ -361,21 +390,25 @@ lookup MARK_BASE_ogonek {
 	pos base a <anchor 380 0> mark @MC_ogonek;
 	pos base e <anchor 360 0> mark @MC_ogonek;
 	pos base u <anchor 420 0> mark @MC_ogonek;
-	pos base oopen <anchor 220 0> mark @MC_ogonek;
 	pos base schwa <anchor 258 0> mark @MC_ogonek;
 	pos base eopen <anchor 250 0> mark @MC_ogonek;
 	pos base ismall <anchor 210 0> mark @MC_ogonek;
+	pos base oopen <anchor 220 0> mark @MC_ogonek;
 	pos base upsilonlatin <anchor 290 0> mark @MC_ogonek;
 	pos base circledotted <anchor 288 0> mark @MC_ogonek;
 } MARK_BASE_ogonek;
 
 
 lookup MARK_BASE_shinHE {
-	pos base heShin <anchor 630 560> mark @MC_shinHE;
+	lookupflag RightToLeft;
+
+	pos base heShin <anchor 640 560> mark @MC_shinHE;
 } MARK_BASE_shinHE;
 
 
 lookup MARK_BASE_sinHE {
-	pos base heShin <anchor 110 560> mark @MC_sinHE;
+	lookupflag RightToLeft;
+
+	pos base heShin <anchor 120 560> mark @MC_sinHE;
 } MARK_BASE_sinHE;
 

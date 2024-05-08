@@ -4,26 +4,26 @@
 	<advance width="479"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="73" y="190" type="line"/>
-			<point x="164" y="190" type="line"/>
-			<point x="173" y="190"/>
-			<point x="181" y="190"/>
-			<point x="190" y="191" type="curve"/>
+			<point name="hintRef0000" x="73" y="192" type="line"/>
+			<point x="164" y="192" type="line"/>
+			<point x="173" y="192"/>
+			<point x="182" y="192"/>
+			<point x="190" y="193" type="curve"/>
 			<point x="351" y="0" type="line"/>
 			<point x="406" y="0" type="line"/>
-			<point x="237" y="197" type="line"/>
-			<point x="319" y="216"/>
-			<point x="373" y="268"/>
+			<point x="237" y="199" type="line"/>
+			<point x="319" y="218"/>
+			<point x="373" y="269"/>
 			<point x="379" y="356" type="curve"/>
 			<point x="443" y="356" type="line"/>
 			<point x="443" y="390" type="line"/>
 			<point x="378" y="390" type="line"/>
 			<point x="371" y="438"/>
-			<point x="337" y="477"/>
-			<point x="295" y="497" type="curve"/>
-			<point x="443" y="497" type="line"/>
-			<point x="443" y="530" type="line"/>
-			<point x="73" y="530" type="line"/>
+			<point x="337" y="475"/>
+			<point x="295" y="495" type="curve"/>
+			<point x="443" y="495" type="line"/>
+			<point x="443" y="528" type="line"/>
+			<point x="73" y="528" type="line"/>
 			<point name="hintRef0001" x="73" y="491" type="line"/>
 			<point x="148" y="491" type="line"/>
 			<point x="256" y="491"/>
@@ -50,9 +50,10 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 190 39</string>
+							<string>hstem 21 -21</string>
+							<string>hstem 192 37</string>
 							<string>hstem 356 34</string>
-							<string>hstem 497 33</string>
+							<string>hstem 495 33</string>
 							<string>vstem 332 47</string>
 						</array>
 					</dict>
@@ -61,15 +62,16 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 190 39</string>
+							<string>hstem 21 -21</string>
+							<string>hstem 192 37</string>
 							<string>hstem 356 34</string>
-							<string>hstem 491 39</string>
+							<string>hstem 491 37</string>
 							<string>vstem 332 47</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>195da0a7cbde815460b3a621a8c01b50cd4aa91ceb98686707476d217fd0c45ffa442634b5075a8eb1232aedde6a8ec8c286d9463e441c7c59d88b76b5b92ea1</string>
+				<string>d57f492f8766e6b262aba72191594589ce5d2a953100e4bf2e65653e19345b8d18b155287f6098d101d8f01dc7d241f39cbb843b0da6bb60dd97c6c75caf7fc0</string>
 			</dict>
 		</dict>
 	</lib>

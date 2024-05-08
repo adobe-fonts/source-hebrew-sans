@@ -26,7 +26,7 @@
 			<point x="416" y="478" type="line"/>
 			<point x="414" y="432" type="line"/>
 			<point x="412" y="432" type="line"/>
-			<point x="366" y="468"/>
+			<point name="hintRef0002" x="366" y="468"/>
 			<point x="326" y="490"/>
 			<point x="268" y="490" type="curve"/>
 			<point x="152" y="490"/>
@@ -37,7 +37,7 @@
 		</contour>
 		<contour>
 			<point x="254" y="16" type="curve"/>
-			<point name="hintRef0002" x="146" y="16"/>
+			<point x="146" y="16"/>
 			<point x="86" y="106"/>
 			<point x="86" y="238" type="curve"/>
 			<point x="86" y="362"/>
@@ -76,7 +76,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -8 28</string>
-							<string>hstem 462 28</string>
+							<string>hstem 478 -20</string>
 							<string>vstem 54 32</string>
 							<string>vstem 414 30</string>
 						</array>

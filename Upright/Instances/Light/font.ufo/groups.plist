@@ -27,7 +27,6 @@
 			<string>hePatah.short</string>
 			<string>heQamats.short</string>
 			<string>heQamatsQatan.short</string>
-			<string>heDagesh.shin</string>
 			<string>heSheva.kaf</string>
 			<string>heQamats.kaf</string>
 			<string>gravecmb</string>
@@ -58,7 +57,6 @@
 			<string>ringcmb.cap</string>
 			<string>hungarumlautcmb.cap</string>
 			<string>dotaccentcmb.cap</string>
-			<string>cedillacmb.cap</string>
 			<string>ogonekcmb</string>
 			<string>tildeoverlaycmb</string>
 		</array>
@@ -243,6 +241,7 @@
 		<array>
 			<string>B</string>
 			<string>Blinebelow</string>
+			<string>Bdotaccent</string>
 		</array>
 		<key>public.kern1.LAT_C_LC_LEFT</key>
 		<array>
@@ -337,6 +336,7 @@
 			<string>Ntilde</string>
 			<string>Hdotbelow</string>
 			<string>Hbrevebelow</string>
+			<string>Hdot</string>
 		</array>
 		<key>public.kern1.LAT_I_LC_LEFT</key>
 		<array>
@@ -403,6 +403,7 @@
 			<string>hdotbelow</string>
 			<string>hbrevebelow</string>
 			<string>hlinebelow</string>
+			<string>hdot</string>
 		</array>
 		<key>public.kern1.LAT_O_LC_LEFT</key>
 		<array>
@@ -422,6 +423,8 @@
 			<string>odotbelow</string>
 			<string>oopen</string>
 			<string>schwa</string>
+			<string>bdotaccent</string>
+			<string>pdotaccent</string>
 		</array>
 		<key>public.kern1.LAT_O_UC_LEFT</key>
 		<array>
@@ -441,14 +444,17 @@
 			<string>Omacron</string>
 			<string>Odotbelow</string>
 			<string>Schwa</string>
+			<string>Dcaron</string>
 		</array>
 		<key>public.kern1.LAT_P_UC_LEFT</key>
 		<array>
 			<string>P</string>
+			<string>Pdotaccent</string>
 		</array>
 		<key>public.kern1.LAT_R_LC_LEFT</key>
 		<array>
 			<string>r</string>
+			<string>rfishhook</string>
 		</array>
 		<key>public.kern1.LAT_R_UC_LEFT</key>
 		<array>
@@ -460,6 +466,7 @@
 			<string>scaron</string>
 			<string>sacute</string>
 			<string>sdotbelow</string>
+			<string>ts</string>
 		</array>
 		<key>public.kern1.LAT_S_UC_LEFT</key>
 		<array>
@@ -483,6 +490,7 @@
 			<string>T</string>
 			<string>Tdotbelow</string>
 			<string>Tlinebelow</string>
+			<string>Tcaron</string>
 		</array>
 		<key>public.kern1.LAT_U_LC_LEFT</key>
 		<array>
@@ -509,10 +517,12 @@
 		<key>public.kern1.LAT_V_LC_LEFT</key>
 		<array>
 			<string>v</string>
+			<string>vdotbelow</string>
 		</array>
 		<key>public.kern1.LAT_V_UC_LEFT</key>
 		<array>
 			<string>V</string>
+			<string>Vdotbelow</string>
 		</array>
 		<key>public.kern1.LAT_W_LC_LEFT</key>
 		<array>
@@ -862,6 +872,10 @@
 			<string>Kdotbelow</string>
 			<string>Klinebelow</string>
 			<string>Kcaron</string>
+			<string>Bdotaccent</string>
+			<string>Dcaron</string>
+			<string>Hdot</string>
+			<string>Pdotaccent</string>
 		</array>
 		<key>public.kern2.LAT_I_LC_RIGHT</key>
 		<array>
@@ -913,6 +927,8 @@
 			<string>kdotbelow</string>
 			<string>klinebelow</string>
 			<string>kcaron</string>
+			<string>hdot</string>
+			<string>bdotaccent</string>
 		</array>
 		<key>public.kern2.LAT_N_LC_RIGHT</key>
 		<array>
@@ -923,6 +939,7 @@
 			<string>dotlessi</string>
 			<string>ntilde</string>
 			<string>rsmall</string>
+			<string>pdotaccent</string>
 		</array>
 		<key>public.kern2.LAT_O_LC_RIGHT</key>
 		<array>
@@ -955,6 +972,8 @@
 			<string>odotbelow</string>
 			<string>alphalatin</string>
 			<string>gscript</string>
+			<string>dcaron</string>
+			<string>dezh</string>
 		</array>
 		<key>public.kern2.LAT_O_UC_RIGHT</key>
 		<array>
@@ -1005,12 +1024,16 @@
 			<string>t</string>
 			<string>tdotbelow</string>
 			<string>tlinebelow</string>
+			<string>tcaron</string>
+			<string>tesh</string>
+			<string>ts</string>
 		</array>
 		<key>public.kern2.LAT_T_UC_RIGHT</key>
 		<array>
 			<string>T</string>
 			<string>Tdotbelow</string>
 			<string>Tlinebelow</string>
+			<string>Tcaron</string>
 		</array>
 		<key>public.kern2.LAT_U_LC_RIGHT</key>
 		<array>
@@ -1034,10 +1057,12 @@
 		<key>public.kern2.LAT_V_LC_RIGHT</key>
 		<array>
 			<string>v</string>
+			<string>vdotbelow</string>
 		</array>
 		<key>public.kern2.LAT_V_UC_RIGHT</key>
 		<array>
 			<string>V</string>
+			<string>Vdotbelow</string>
 		</array>
 		<key>public.kern2.LAT_W_LC_RIGHT</key>
 		<array>

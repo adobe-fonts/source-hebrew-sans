@@ -8,6 +8,39 @@ LicenseCode	ADBO
 
 #------------------------------------------------------
 
+begin FDDict HEBREW
+	BaselineYCoord 0
+	BaselineOvershoot -12
+	CapHeight 528
+	CapOvershoot 12
+	DominantV [44]
+	DominantH [40]
+	FlexOK false
+end FDDict HEBREW
+
+
+begin FDDict FIGURES_HEBREW
+	BaselineYCoord 0
+	BaselineOvershoot -12
+	FigHeight 548
+	FigOvershoot 12
+	DominantV [44]
+	DominantH [40]
+	FlexOK false
+end FDDict FIGURES_HEBREW
+
+
+begin FDDict FIGURES_HEBREW_TALL
+	BaselineYCoord 0
+	BaselineOvershoot -12
+	FigHeight 568
+	FigOvershoot 12
+	DominantV [44]
+	DominantH [40]
+	FlexOK false
+end FDDict FIGURES_HEBREW_TALL
+
+
 begin FDDict LOWERCASE
 	BaselineYCoord 0
 	BaselineOvershoot -12
@@ -34,17 +67,6 @@ begin FDDict UPPERCASE
 end FDDict UPPERCASE
 
 
-begin FDDict SMALLCAPS
-	BaselineYCoord 0
-	BaselineOvershoot -12
-	CapHeight 512
-	CapOvershoot 12
-	DominantV [44]
-	DominantH [40]
-	FlexOK false
-end FDDict SMALLCAPS
-
-
 begin FDDict FIGURES
 	BaselineYCoord 0
 	BaselineOvershoot -12
@@ -55,54 +77,63 @@ begin FDDict FIGURES
 	FlexOK false
 end FDDict FIGURES
 
-begin FDDict TEXT_FIGURES
-	BaselineYCoord 0
-	BaselineOvershoot -12
-	FigHeight 571
-	FigOvershoot 12
-	DominantV [48]
-	DominantH [40]
-	FlexOK false
-end FDDict TEXT_FIGURES
-
 #------------------------------------------------------
 
-begin GlyphSet UPPERCASE
-	#Latin
-		^[A-Z][A-Z]?(macron|breve|circumflex|dieresis|horn|dotbelow)?(grave|acute|circumflex|tilde|dieresis|ring|caron|slash|cedilla|horn|breve|macron|ogonek|croat|dotaccent|commaaccent|hungarumlaut|dot|bar|th|line|hook|stroke)?(above|below|dotaccent)?$
-		^(Germandbls|Schwa)$
+begin GlyphSet HEBREW
+	#Letters
+	^(he|pn).+$
+	^(gampersand)$
 	#Punctuation
-		^(exclam|question)$
-		^(trademark|registered|servicemark)$
-		^(ampersand|section|paragraph)$
-	#Math
-		^(Delta|Omega).math$
-end GlyphSet UPPERCASE
+	^(exclam|question)(down)?(\.S)$
+	^(trademark|registered|copyright|at)(\.S)$
+	^(ampersand|section|paragraph|dagger|daggerdbl)(\.S)$
+	#Currency
+	^(newsheqel|dollar|sterling|yen|yuan|Euro|cent|colonmonetary|lira|naira|peseta|won|dong|peso|guarani|hryvnia|cedi|rupeeindian|tugrik|tenge|ruble|franc|florin)(turkish)?(\.(S|P))$
+end GlyphSet HEBREW
+
+
+begin GlyphSet FIGURES_HEBREW
+	^(zero|one|two|three|four|five|six|seven|eight|nine)(\.(0)?(S|P))$
+	^(percent|perthousand|numbersign)(\.S)$
+	^(one|three)(half|quarter)(s)?(\.S)$
+end GlyphSet FIGURES_HEBREW
+
+
+begin GlyphSet FIGURES_HEBREW_TALL
+	^(zero|one|two|three|four|five|six|seven|eight|nine)(\.(0)?(T|L))$
+end GlyphSet FIGURES_HEBREW_TALL
 
 
 begin GlyphSet LOWERCASE
 	#Latin
-		^(dotless|germandbl|schw)?[a-z](macron|breve|circumflex|dieresis|horn|dotbelow)?(grave|acute|circumflex|tilde|dieresis|ring|caron|slash|cedilla|horn|breve|macron|ogonek|croat|dotaccent|commaaccent|hungarumlaut|dot|bar|th|line|hook|stroke|tail|ng|script|greenlandic|apostrophe)?(above|below|dotaccent)?(\.)?(alt|d|trk)?$
-		^[afo][eil]$
-		^(f)_(f|t)$
+	^(dotless|germandbl|schw)?[a-z](macron|breve|circumflex|dieresis|horn|dotbelow|middle|small)?(grave|acute|circumflex|tilde|dieresis|ring|caron|slash|cedilla|horn|breve|macron|ogonek|croat|dotaccent|commaaccent|hungarumlaut|dot|bar|th|line|hook|stroke|tail|ng|sh|zh|script|greenlandic|apostrophe|turned|open|fishhook)?(above|below|dotaccent)?(\.)?(alt|d|trk)?$
+	^[afotd](e)?[eilsz](h)?$
+	^(f)_(f|t)$
+	^(glottalstop)(reversed)?$
+	^(alpha|chi|gamma|upsilon)(latin)$
+	^(theta)$
 	#Punctuation
-		^(exclam|question)down$
-		^(dagger|daggerdbl)$
+	^(exclam|question)down$
+	^(dagger|daggerdbl)$
 end GlyphSet LOWERCASE
 
 
-begin GlyphSet SMALLCAPS
-		^.+\.sc$
-end GlyphSet SMALLCAPS
+begin GlyphSet UPPERCASE
+	#Latin
+	^[A-Z][A-Z]?(macron|breve|circumflex|dieresis|horn|dotbelow)?(grave|acute|circumflex|tilde|dieresis|ring|caron|slash|cedilla|horn|breve|macron|ogonek|croat|dotaccent|commaaccent|hungarumlaut|dot|bar|th|line|hook|stroke)?(above|below|dotaccent)?$
+	^(Germandbls|Schwa)$
+	#Punctuation
+	^(exclam|question)$
+	^(trademark|registered|servicemark)$
+	^(ampersand|section|paragraph)$
+	#Math
+	^(Delta|Omega).math$
+end GlyphSet UPPERCASE
 
 
 begin GlyphSet FIGURES
-		^(zero|one|two|three|four|five|six|seven|eight|nine)(\.)?(slash)?(pnum)?$
-		^(dollar|cent|sterling|yen|Euro|florin|colonmonetary|lira|naira|peseta|dong|peso|guarani|cedi|rupeeindian|numero)(turkish)?$
-		^(percent|perthousand|numbersign)$
-		^(one|two|three|five|seven)(half|quarter|third|eighth)(s)?$
+	^(zero|one|two|three|four|five|six|seven|eight|nine)(\.)?(0)?(p)?(num)?$
+	^(newsheqel|dollar|cent|sterling|yen|yuan|Euro|florin|colonmonetary|lira|naira|peseta|won|dong|peso|guarani|hryvnia|cedi|rupeeindian|tugrik|tenge|ruble|franc|rial|numero)(turkish)?(\.pnum)?$
+	^(percent|perthousand|numbersign)$
+	^(one|two|three|five|seven)(half|quarter|third|eighth)(s)?$
 end GlyphSet FIGURES
-
-begin GlyphSet TEXT_FIGURES
-		^(zero|one|two|three|four|five|six|seven|eight|nine)(\.)?(slash)?(onum|tnum)$
-end GlyphSet TEXT_FIGURES

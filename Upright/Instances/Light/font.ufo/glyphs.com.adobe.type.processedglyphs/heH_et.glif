@@ -25,10 +25,10 @@
 			<point x="107" y="386" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="307" y="588"/>
-	<anchor name="belowPrimaryHE" x="317" y="-29"/>
-	<anchor name="centerHE" x="317" y="254"/>
-	<anchor name="aboveLeftHE" x="16" y="588"/>
+	<anchor name="aboveHE" x="292" y="554"/>
+	<anchor name="belowPrimaryHE" x="302" y="-22"/>
+	<anchor name="centerHE" x="303" y="255"/>
+	<anchor name="aboveLeftHE" x="20" y="554"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -40,6 +40,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 21 -21</string>
 							<string>hstem 488 40</string>
 							<string>vstem 107 46</string>
 							<string>vstem 452 46</string>

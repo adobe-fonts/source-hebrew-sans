@@ -3,23 +3,23 @@
 	<unicode hex="FB1E"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="0" y="583" type="curve"/>
-			<point x="91" y="583"/>
-			<point x="130" y="643"/>
-			<point x="134" y="711" type="curve"/>
-			<point name="hintRef0001" x="76" y="720" type="line"/>
-			<point x="70" y="681"/>
-			<point x="46" y="649"/>
-			<point x="0" y="649" type="curve"/>
-			<point x="-46" y="649"/>
-			<point x="-70" y="681"/>
-			<point x="-76" y="720" type="curve"/>
-			<point name="hintRef0002" x="-134" y="711" type="line"/>
-			<point x="-130" y="643"/>
-			<point x="-91" y="583"/>
+			<point name="hintRef0000" x="0" y="568" type="curve"/>
+			<point x="91" y="568"/>
+			<point x="128" y="618"/>
+			<point x="134" y="675" type="curve"/>
+			<point x="76" y="685" type="line"/>
+			<point x="68" y="655"/>
+			<point x="46" y="633"/>
+			<point x="0" y="633" type="curve"/>
+			<point x="-46" y="633"/>
+			<point x="-68" y="655"/>
+			<point x="-76" y="685" type="curve"/>
+			<point x="-134" y="675" type="line"/>
+			<point x="-128" y="618"/>
+			<point x="-91" y="568"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveHE" x="0" y="539"/>
+	<anchor name="_aboveHE" x="0" y="524"/>
 	<guideline y="629" identifier="004QOttTDm"/>
 	<lib>
 		<dict>
@@ -32,32 +32,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 583 66</string>
-							<string>vstem -134 268</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 583 66</string>
-							<string>vstem -134 58</string>
-							<string>vstem 76 58</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0002</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 583 66</string>
+							<string>hstem 568 65</string>
 							<string>vstem -134 268</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0c058391583130643c134711l767207068146649c0649-46649-70681c-76720l-134711-130643-91583</string>
+				<string>w0c056891568128618c134675l766856865546633c0633-46633-68655c-76685l-134675-128618-91568</string>
 			</dict>
 		</dict>
 	</lib>

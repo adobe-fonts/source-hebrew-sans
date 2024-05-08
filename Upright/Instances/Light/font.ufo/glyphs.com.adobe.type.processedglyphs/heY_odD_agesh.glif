@@ -1,41 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heYodDagesh" format="2">
 	<unicode hex="FB39"/>
-	<advance width="308"/>
+	<advance width="317"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="162" y="225" type="line"/>
-			<point x="208" y="295"/>
-			<point x="250" y="381"/>
-			<point x="250" y="435" type="curve"/>
-			<point x="250" y="496"/>
-			<point x="220" y="528"/>
-			<point x="135" y="528" type="curve"/>
-			<point x="89" y="528" type="line"/>
-			<point x="89" y="488" type="line"/>
-			<point x="121" y="488" type="line"/>
-			<point x="187" y="488"/>
-			<point x="201" y="472"/>
-			<point x="201" y="425" type="curve"/>
-			<point x="201" y="384"/>
-			<point x="171" y="306"/>
-			<point x="128" y="245" type="curve"/>
+			<point name="hintRef0000" x="172" y="225" type="line"/>
+			<point x="218" y="295"/>
+			<point x="260" y="381"/>
+			<point x="260" y="435" type="curve"/>
+			<point x="260" y="496"/>
+			<point x="230" y="528"/>
+			<point x="145" y="528" type="curve"/>
+			<point x="99" y="528" type="line"/>
+			<point x="99" y="488" type="line"/>
+			<point x="131" y="488" type="line"/>
+			<point x="197" y="488"/>
+			<point x="211" y="472"/>
+			<point x="211" y="425" type="curve"/>
+			<point x="211" y="384"/>
+			<point x="181" y="306"/>
+			<point x="138" y="245" type="curve"/>
 		</contour>
 		<contour>
-			<point x="59" y="347" type="curve"/>
-			<point x="78" y="347"/>
+			<point x="59" y="346" type="curve"/>
+			<point x="78" y="346"/>
 			<point x="92" y="361"/>
-			<point x="92" y="384" type="curve"/>
+			<point x="92" y="383" type="curve"/>
 			<point x="92" y="404"/>
-			<point x="78" y="419"/>
-			<point x="59" y="419" type="curve"/>
-			<point x="40" y="419"/>
+			<point x="78" y="418"/>
+			<point x="59" y="418" type="curve"/>
+			<point x="40" y="418"/>
 			<point x="26" y="404"/>
-			<point x="26" y="384" type="curve"/>
+			<point x="26" y="383" type="curve"/>
 			<point x="26" y="361"/>
-			<point x="40" y="347"/>
+			<point x="40" y="346"/>
 		</contour>
 	</outline>
+	<anchor name="aboveHE" x="176" y="554"/>
+	<anchor name="belowPrimaryHE" x="181" y="-22"/>
+	<anchor name="aboveLeftHE" x="61" y="554"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -47,15 +50,15 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 347 72</string>
+							<string>hstem 346 72</string>
 							<string>hstem 488 40</string>
 							<string>vstem 26 66</string>
-							<string>vstem 201 49</string>
+							<string>vstem 211 49</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>6b86668d92f76fc5dae04ae89e6335a26ded77435c6587e6f7989104efea2bef819d3c289735783462bbf978ec123d36dc7ed56a34eaed807d3c6ab256f0cdb9</string>
+				<string>357d32c1fabed58a5f44d7979834f437d84db8957ef62df7bd8b1932a879c205e5003343045d8d52c5bf1916615f8a3269af376e35a4d2516da5e887c7f849dc</string>
 			</dict>
 		</dict>
 	</lib>

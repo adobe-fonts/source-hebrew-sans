@@ -4,8 +4,12 @@
 	<advance width="368"/>
 	<outline>
 		<component base="heVav" xOffset="30"/>
-		<component base="heDagesh" xOffset="50" yOffset="-64"/>
+		<component base="heDagesh" xOffset="50" yOffset="-70"/>
 	</outline>
+	<anchor name="aboveHE" x="200" y="570"/>
+	<anchor name="belowSecondaryHE" x="220" y="-22"/>
+	<anchor name="holamHE" x="50" y="570"/>
+	<anchor name="aboveLeftHE" x="200" y="570"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>

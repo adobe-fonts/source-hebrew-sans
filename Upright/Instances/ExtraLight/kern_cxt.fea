@@ -1,0 +1,10 @@
+lookup CXT_kern {
+lookupflag RightToLeft;
+
+pos heLamed' <80 0 80 0> heHolam heShin heDagesh heShinDot;
+pos heLamed' <80 0 80 0> heHolam heShin heShinDot;
+pos heLamed' <80 0 80 0> heHolam [heShinDotted heShinDageshDotted];
+#pos heZayin' <70 0 70 0> heDagesh;
+#pos heYod' <50 0 50 0> heDagesh;
+
+} CXT_kern;

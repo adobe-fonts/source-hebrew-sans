@@ -1,7 +1,7 @@
 # inlcuded by /SourceHebrewSans/features.fea
 
 table head {
-	FontRevision 1.036;
+	FontRevision 1.040;
 } head;
 
 table hhea {
@@ -16,6 +16,7 @@ table BASE {
 	HorizAxis.BaseTagList ideo romn;
 	HorizAxis.BaseScriptList 
 	hebr romn -170 0,
+	phnx romn -170 0,
 	latn romn -170 0,
 	DFLT romn -170 0;
 } BASE;
@@ -26,4 +27,5 @@ table BASE {
 languagesystem DFLT dflt;
 languagesystem hebr dflt;
 	languagesystem hebr JII;
+languagesystem phnx dflt;
 languagesystem latn dflt;

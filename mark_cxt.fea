@@ -1,0 +1,19 @@
+# Referenced in the features.mark file after all other lookups.
+
+lookup QofContext {
+	lookupflag RightToLeft;
+	pos heQof heDagesh @MC_belowLeftHE' lookup QofAdjust heMeteg;
+	pos [heQof heQofDagesh] @MC_belowLeftHE' lookup QofAdjust heMeteg;
+} QofContext;
+
+lookup NunContext {
+	lookupflag RightToLeft;
+	pos heNun heDagesh @MC_belowPrimaryHE' lookup NunAdjust heMeteg;
+	pos [heNun heNunDagesh] @MC_belowPrimaryHE' lookup NunAdjust heMeteg;
+} NunContext;
+
+lookup GimelContext {
+	lookupflag RightToLeft;
+	pos heGimel heDagesh @MC_belowPrimaryHE' lookup GimelAdjust heMeteg;
+	pos [heGimel heGimelDagesh] @MC_belowPrimaryHE' lookup GimelAdjust heMeteg;
+} GimelContext;

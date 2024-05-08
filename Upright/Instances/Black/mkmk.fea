@@ -13,7 +13,7 @@ lookup MKMK_MARK_above {
 
 
 lookup MKMK_MARK_belowPrimaryHE {
-	lookupflag MarkAttachmentType @MC_belowPrimaryHE;
+	lookupflag RightToLeft MarkAttachmentType @MC_belowPrimaryHE;
 
 	pos mark heSheva <anchor -110 -22> mark @MC_belowPrimaryHE;
 	pos mark heHiriq <anchor -110 -22> mark @MC_belowPrimaryHE;
@@ -34,8 +34,8 @@ lookup MKMK_MARK_belowPrimaryHE {
 
 
 lookup MKMK_MARK_centerSecondaryHE {
-	lookupflag MarkAttachmentType @MC_centerSecondaryHE;
+	lookupflag RightToLeft MarkAttachmentType @MC_centerSecondaryHE;
 
-	pos mark heDagesh <anchor 0 224> mark @MC_centerSecondaryHE;
+	pos mark heDagesh <anchor 0 220> mark @MC_centerSecondaryHE;
 } MKMK_MARK_centerSecondaryHE;
 

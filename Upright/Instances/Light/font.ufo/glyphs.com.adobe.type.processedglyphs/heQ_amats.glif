@@ -3,21 +3,21 @@
 	<unicode hex="05B8"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-16" y="-242" type="line"/>
-			<point x="16" y="-242" type="line"/>
-			<point name="hintRef0001" x="16" y="-137" type="line"/>
-			<point x="88" y="-137" type="line"/>
-			<point x="88" y="-105" type="line"/>
-			<point x="-88" y="-105" type="line"/>
-			<point x="-88" y="-137" type="line"/>
-			<point x="-16" y="-137" type="line"/>
+			<point name="hintRef0000" x="-16" y="-236" type="line"/>
+			<point x="16" y="-236" type="line"/>
+			<point name="hintRef0001" x="16" y="-131" type="line"/>
+			<point x="88" y="-131" type="line"/>
+			<point x="88" y="-99" type="line"/>
+			<point x="-88" y="-99" type="line"/>
+			<point x="-88" y="-131" type="line"/>
+			<point x="-16" y="-131" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowPrimaryHE" x="0" y="-29"/>
-	<anchor name="_belowLeftHE" x="-96" y="-29"/>
-	<anchor name="_belowRightHE" x="96" y="-29"/>
-	<anchor name="belowPrimaryHE" x="-162" y="-29"/>
-	<anchor name="_belowSecondaryHE" x="0" y="-29"/>
+	<anchor name="_belowPrimaryHE" x="0" y="-22"/>
+	<anchor name="_belowLeftHE" x="-96" y="-22"/>
+	<anchor name="_belowRightHE" x="96" y="-22"/>
+	<anchor name="belowPrimaryHE" x="-162" y="-22"/>
+	<anchor name="_belowSecondaryHE" x="0" y="-22"/>
 	<guideline y="46" identifier="Ota23jXeoc"/>
 	<guideline x="-87" identifier="sFmUGK18RC"/>
 	<guideline x="-162" identifier="prZ02GHauW"/>
@@ -32,7 +32,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -242 137</string>
+							<string>hstem -236 137</string>
 							<string>vstem -16 32</string>
 						</array>
 					</dict>
@@ -41,13 +41,13 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -137 32</string>
+							<string>hstem -131 32</string>
 							<string>vstem -16 32</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-16-242l16-242l16-137l88-137l88-105l-88-105l-88-137l-16-137</string>
+				<string>w0l-16-236l16-236l16-131l88-131l88-99l-88-99l-88-131l-16-131</string>
 			</dict>
 		</dict>
 	</lib>

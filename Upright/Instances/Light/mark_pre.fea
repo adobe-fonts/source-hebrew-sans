@@ -1,0 +1,19 @@
+# Referenced in the features.mark file after class declarations and before lookups.
+
+lookup GimelAdjust {
+# non-contextual mark lookup.
+	lookupflag RightToLeft;
+	pos base [heGimel heGimelDagesh] <anchor 225 -22> mark @MC_belowPrimaryHE;
+} GimelAdjust;
+
+lookup NunAdjust {
+# non-contextual mark lookup.
+	lookupflag RightToLeft;
+	pos base [heNun heNunDagesh] <anchor 186 -22> mark @MC_belowPrimaryHE;
+} NunAdjust;
+
+lookup QofAdjust {
+# non-contextual mark lookup.
+	lookupflag RightToLeft;
+	pos base [heQof heQofDagesh] <anchor 291 -22> mark @MC_belowLeftHE;
+} QofAdjust;

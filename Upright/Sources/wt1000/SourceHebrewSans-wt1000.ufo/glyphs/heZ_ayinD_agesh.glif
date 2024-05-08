@@ -4,8 +4,11 @@
 	<advance width="440"/>
 	<outline>
 		<component base="heZayin" xOffset="40"/>
-		<component base="heDagesh" xOffset="50" yOffset="-64"/>
+		<component base="heDagesh" xOffset="50" yOffset="-70"/>
 	</outline>
+	<anchor name="aboveHE" x="240" y="570"/>
+	<anchor name="belowPrimaryHE" x="250" y="-22"/>
+	<anchor name="aboveLeftHE" x="60" y="570"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>

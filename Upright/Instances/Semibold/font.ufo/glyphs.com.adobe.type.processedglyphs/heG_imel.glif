@@ -8,7 +8,7 @@
 			<point x="152" y="-7"/>
 			<point x="205" y="71"/>
 			<point x="219" y="139" type="curve"/>
-			<point x="236" y="0" type="line"/>
+			<point name="hintRef0001" x="236" y="0" type="line"/>
 			<point x="342" y="0" type="line"/>
 			<point x="308" y="363" type="line"/>
 			<point x="298" y="475"/>
@@ -26,11 +26,11 @@
 			<point x="40" y="96" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="188" y="578"/>
-	<anchor name="belowPrimaryHE" x="186" y="-25"/>
-	<anchor name="centerHE" x="100" y="294"/>
-	<anchor name="aboveLeftHE" x="40" y="578"/>
-	<anchor name="belowPrimaryHECXT" x="210" y="-25"/>
+	<anchor name="aboveHE" x="176" y="563"/>
+	<anchor name="belowPrimaryHE" x="200" y="-22"/>
+	<anchor name="centerHE" x="94" y="286"/>
+	<anchor name="aboveLeftHE" x="20" y="563"/>
+	<anchor name="belowPrimaryHECXT" x="250" y="-22"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -42,6 +42,17 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 13 -21</string>
+							<string>hstem 439 100</string>
+							<string>vstem 40 302</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 21 -21</string>
 							<string>hstem 439 100</string>
 							<string>vstem 40 302</string>
 						</array>

@@ -17,10 +17,10 @@
 			<point x="996" y="408" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveHE" x="636" y="590"/>
-	<anchor name="belowSecondaryHE" x="1146" y="-30"/>
-	<anchor name="centerHE" x="586" y="260"/>
-	<anchor name="aboveLeftHE" x="26" y="590"/>
+	<anchor name="aboveHE" x="620" y="552"/>
+	<anchor name="centerHE" x="500" y="260"/>
+	<anchor name="aboveLeftHE" x="20" y="552"/>
+	<anchor name="belowSecondaryHE" x="1010" y="-22"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -32,6 +32,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 21 -21</string>
 							<string>hstem 498 28</string>
 							<string>vstem 996 32</string>
 						</array>

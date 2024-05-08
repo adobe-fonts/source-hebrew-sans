@@ -24,7 +24,7 @@
 			<point x="76" y="214" type="line"/>
 			<point x="112" y="142" type="line"/>
 			<point x="184" y="181" type="line"/>
-			<point x="184" y="131" type="line"/>
+			<point name="hintRef0001" x="184" y="131" type="line"/>
 			<point x="76" y="74" type="line"/>
 			<point x="112" y="2" type="line"/>
 			<point x="184" y="41" type="line"/>
@@ -41,6 +41,17 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 21 -21</string>
+							<string>hstem 424 124</string>
+							<string>vstem 184 172</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 131</string>
 							<string>hstem 424 124</string>
 							<string>vstem 184 172</string>
 						</array>

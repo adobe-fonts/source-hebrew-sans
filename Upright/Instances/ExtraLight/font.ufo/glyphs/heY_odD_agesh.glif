@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="heYodDagesh" format="2">
 	<unicode hex="FB39"/>
-	<advance width="300"/>
+	<advance width="310"/>
 	<outline>
 		<component base="heYod" xOffset="60"/>
 		<component base="heDagesh" xOffset="60" yOffset="116"/>
 	</outline>
+	<anchor name="aboveHE" x="170" y="552"/>
+	<anchor name="belowPrimaryHE" x="180" y="-22"/>
+	<anchor name="aboveLeftHE" x="60" y="552"/>
 </glyph>

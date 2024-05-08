@@ -109,7 +109,6 @@
 			<string>hePatah.short</string>
 			<string>heQamats.short</string>
 			<string>heQamatsQatan.short</string>
-			<string>heDagesh.shin</string>
 			<string>heSheva.kaf</string>
 			<string>heQamats.kaf</string>
 			<string>pnAlf</string>
@@ -195,26 +194,6 @@
 			<string>seven.Sups</string>
 			<string>eight.Sups</string>
 			<string>nine.Sups</string>
-			<string>zero.Subs</string>
-			<string>one.Subs</string>
-			<string>two.Subs</string>
-			<string>three.Subs</string>
-			<string>four.Subs</string>
-			<string>five.Subs</string>
-			<string>six.Subs</string>
-			<string>seven.Subs</string>
-			<string>eight.Subs</string>
-			<string>nine.Subs</string>
-			<string>zero.Dnom</string>
-			<string>one.Dnom</string>
-			<string>two.Dnom</string>
-			<string>three.Dnom</string>
-			<string>four.Dnom</string>
-			<string>five.Dnom</string>
-			<string>six.Dnom</string>
-			<string>seven.Dnom</string>
-			<string>eight.Dnom</string>
-			<string>nine.Dnom</string>
 			<string>zero.Numr</string>
 			<string>one.Numr</string>
 			<string>two.Numr</string>
@@ -342,6 +321,7 @@
 			<string>Abreve</string>
 			<string>Amacron</string>
 			<string>Adotbelow</string>
+			<string>Bdotaccent</string>
 			<string>Blinebelow</string>
 			<string>Ccaron</string>
 			<string>Dcaron</string>
@@ -354,9 +334,10 @@
 			<string>Gdotaccent</string>
 			<string>Gcaron</string>
 			<string>Gmacron</string>
-			<string>Hbar</string>
+			<string>Hdot</string>
 			<string>Hdotbelow</string>
 			<string>Hbrevebelow</string>
+			<string>Hbar</string>
 			<string>Imacron</string>
 			<string>Kcaron</string>
 			<string>Kdotbelow</string>
@@ -364,6 +345,7 @@
 			<string>Obreve</string>
 			<string>Omacron</string>
 			<string>Odotbelow</string>
+			<string>Pdotaccent</string>
 			<string>Sacute</string>
 			<string>Sdotbelow</string>
 			<string>Tcaron</string>
@@ -440,6 +422,7 @@
 			<string>abreve</string>
 			<string>amacron</string>
 			<string>adotbelow</string>
+			<string>bdotaccent</string>
 			<string>blinebelow</string>
 			<string>ccaron</string>
 			<string>dcaron</string>
@@ -452,10 +435,11 @@
 			<string>gdotaccent</string>
 			<string>gcaron</string>
 			<string>gmacron</string>
-			<string>hbar</string>
+			<string>hdot</string>
 			<string>hdotbelow</string>
 			<string>hbrevebelow</string>
 			<string>hlinebelow</string>
+			<string>hbar</string>
 			<string>imacron</string>
 			<string>kcaron</string>
 			<string>kdotbelow</string>
@@ -463,6 +447,7 @@
 			<string>obreve</string>
 			<string>omacron</string>
 			<string>odotbelow</string>
+			<string>pdotaccent</string>
 			<string>sacute</string>
 			<string>sdotbelow</string>
 			<string>tcaron</string>
@@ -505,6 +490,8 @@
 			<string>apostrophemod</string>
 			<string>ringhalfrightmod</string>
 			<string>ringhalfleftmod</string>
+			<string>glottalstopmod</string>
+			<string>glottalstopreversedmod</string>
 			<string>verticallinemod</string>
 			<string>verticallinelowmod</string>
 			<string>colontriangularmod</string>
@@ -663,7 +650,8 @@
 			<string>tenge</string>
 			<string>ruble</string>
 			<string>franc</string>
-			<string>arRial</string>
+			<string>florin</string>
+			<string>rial</string>
 			<string>degree</string>
 			<string>fraction</string>
 			<string>onehalf</string>
@@ -731,6 +719,7 @@
 			<string>dotaccent</string>
 			<string>cedilla</string>
 			<string>ogonek</string>
+			<string>macronmod</string>
 			<string>gravecmb</string>
 			<string>acutecmb</string>
 			<string>circumflexcmb</string>
@@ -769,15 +758,17 @@
 			<string>ringcmb.cap</string>
 			<string>hungarumlautcmb.cap</string>
 			<string>dotaccentcmb.cap</string>
-			<string>cedillacmb.cap</string>
 			<string>ogonekcmb</string>
 			<string>tildeoverlaycmb</string>
 			<string>space.frac</string>
+			<string>heAlefLamed.x</string>
 		</array>
 		<key>public.postscriptNames</key>
 		<dict>
 			<key>Adotbelow</key>
 			<string>uni1EA0</string>
+			<key>Bdotaccent</key>
+			<string>uni1E02</string>
 			<key>Blinebelow</key>
 			<string>uni1E06</string>
 			<key>Ddotbelow</key>
@@ -796,6 +787,8 @@
 			<string>uni1E20</string>
 			<key>Hbrevebelow</key>
 			<string>uni1E2A</string>
+			<key>Hdot</key>
+			<string>uni1E22</string>
 			<key>Hdotbelow</key>
 			<string>uni1E24</string>
 			<key>Kcaron</key>
@@ -814,6 +807,8 @@
 			<string>uni1ECC</string>
 			<key>Omega</key>
 			<string>uni2126</string>
+			<key>Pdotaccent</key>
+			<string>uni1E56</string>
 			<key>PopDF</key>
 			<string>uni202C</string>
 			<key>RTL</key>
@@ -843,9 +838,9 @@
 			<key>a.sups</key>
 			<string>ordfeminine</string>
 			<key>acutecmb</key>
-			<string>acutecomb</string>
+			<string>uni0301</string>
 			<key>acutecmb.cap</key>
-			<string>acutecomb.c</string>
+			<string>uni0301.c</string>
 			<key>adotbelow</key>
 			<string>uni1EA1</string>
 			<key>alphalatin</key>
@@ -856,8 +851,6 @@
 			<string>ampersand</string>
 			<key>apostrophemod</key>
 			<string>uni02BC</string>
-			<key>arRial</key>
-			<string>uni063106CC06270644</string>
 			<key>arrowdbldown.S</key>
 			<string>uni21D3</string>
 			<key>arrowdblleft.S</key>
@@ -888,6 +881,8 @@
 			<string>at</string>
 			<key>aturned</key>
 			<string>uni0250</string>
+			<key>bdotaccent</key>
+			<string>uni1E03</string>
 			<key>blinebelow</key>
 			<string>uni1E07</string>
 			<key>brevebelowcmb</key>
@@ -914,8 +909,6 @@
 			<string>uni20B5</string>
 			<key>cedillacmb</key>
 			<string>uni0327</string>
-			<key>cedillacmb.cap</key>
-			<string>uni0327.c</string>
 			<key>cent</key>
 			<string>cent.l</string>
 			<key>cent.S</key>
@@ -971,7 +964,7 @@
 			<key>dotaccentcmb.cap</key>
 			<string>uni0307.c</string>
 			<key>dotbelowcmb</key>
-			<string>dotbelowcomb</string>
+			<string>uni0323</string>
 			<key>downtackbelowcmb</key>
 			<string>uni031E</string>
 			<key>e.sups</key>
@@ -980,14 +973,10 @@
 			<string>uni1EB9</string>
 			<key>eight</key>
 			<string>eight.l</string>
-			<key>eight.Dnom</key>
-			<string>eight.D</string>
 			<key>eight.Numr</key>
 			<string>eight.N</string>
 			<key>eight.S</key>
 			<string>eight</string>
-			<key>eight.Subs</key>
-			<string>eight.B</string>
 			<key>eight.Sups</key>
 			<string>eight.U</string>
 			<key>eight.dnom</key>
@@ -1032,14 +1021,10 @@
 			<string>f_i</string>
 			<key>five</key>
 			<string>five.l</string>
-			<key>five.Dnom</key>
-			<string>five.D</string>
 			<key>five.Numr</key>
 			<string>five.N</string>
 			<key>five.S</key>
 			<string>five</string>
-			<key>five.Subs</key>
-			<string>five.B</string>
 			<key>five.Sups</key>
 			<string>five.U</string>
 			<key>five.dnom</key>
@@ -1054,16 +1039,14 @@
 			<string>five.u</string>
 			<key>fl</key>
 			<string>f_l</string>
+			<key>florin</key>
+			<string>uni0192</string>
 			<key>four</key>
 			<string>four.l</string>
-			<key>four.Dnom</key>
-			<string>four.D</string>
 			<key>four.Numr</key>
 			<string>four.N</string>
 			<key>four.S</key>
 			<string>four</string>
-			<key>four.Subs</key>
-			<string>four.B</string>
 			<key>four.Sups</key>
 			<string>four.U</string>
 			<key>four.dnom</key>
@@ -1087,19 +1070,23 @@
 			<key>gammalatin</key>
 			<string>uni0263</string>
 			<key>gampersand</key>
-			<string>uni0026</string>
+			<string>uni05D205DD</string>
 			<key>glottalstop</key>
 			<string>uni0294</string>
+			<key>glottalstopmod</key>
+			<string>uni02C0</string>
 			<key>glottalstopreversed</key>
 			<string>uni0295</string>
 			<key>glottalstopreversed.sups</key>
 			<string>uni02E4</string>
+			<key>glottalstopreversedmod</key>
+			<string>uni02C1</string>
 			<key>gmacron</key>
 			<string>uni1E21</string>
 			<key>gravecmb</key>
-			<string>gravecomb</string>
+			<string>uni0300</string>
 			<key>gravecmb.cap</key>
-			<string>gravecomb.c</string>
+			<string>uni0300.c</string>
 			<key>gscript</key>
 			<string>uni0261</string>
 			<key>guarani</key>
@@ -1124,6 +1111,8 @@
 			<string>guilsinglright</string>
 			<key>hbrevebelow</key>
 			<string>uni1E2B</string>
+			<key>hdot</key>
+			<string>uni1E23</string>
 			<key>hdotbelow</key>
 			<string>uni1E25</string>
 			<key>heAlef</key>
@@ -1150,8 +1139,6 @@
 			<string>u05D105BF</string>
 			<key>heDagesh</key>
 			<string>uni05BC</string>
-			<key>heDagesh.shin</key>
-			<string>uni05BC.s</string>
 			<key>heDalet</key>
 			<string>uni05D3</string>
 			<key>heDaletDagesh</key>
@@ -1378,6 +1365,8 @@
 			<string>uni0304</string>
 			<key>macroncmb.cap</key>
 			<string>uni0304.c</string>
+			<key>macronmod</key>
+			<string>uni02C9</string>
 			<key>minus.subs</key>
 			<string>minus.b</string>
 			<key>minus.sups</key>
@@ -1398,14 +1387,10 @@
 			<string>uni20AA.p</string>
 			<key>nine</key>
 			<string>nine.l</string>
-			<key>nine.Dnom</key>
-			<string>nine.D</string>
 			<key>nine.Numr</key>
 			<string>nine.N</string>
 			<key>nine.S</key>
 			<string>nine</string>
-			<key>nine.Subs</key>
-			<string>nine.B</string>
 			<key>nine.Sups</key>
 			<string>nine.U</string>
 			<key>nine.dnom</key>
@@ -1430,14 +1415,10 @@
 			<string>uni0328</string>
 			<key>one</key>
 			<string>one.l</string>
-			<key>one.Dnom</key>
-			<string>one.D</string>
 			<key>one.Numr</key>
 			<string>one.N</string>
 			<key>one.S</key>
 			<string>one</string>
-			<key>one.Subs</key>
-			<string>one.B</string>
 			<key>one.Sups</key>
 			<string>one.U</string>
 			<key>one.dnom</key>
@@ -1480,6 +1461,8 @@
 			<string>parenright.b</string>
 			<key>parenright.sups</key>
 			<string>parenright.u</string>
+			<key>pdotaccent</key>
+			<string>uni1E57</string>
 			<key>percent</key>
 			<string>percent.l</string>
 			<key>percent.S</key>
@@ -1600,6 +1583,8 @@
 			<string>quoteright</string>
 			<key>rfishhook</key>
 			<string>uni027E</string>
+			<key>rial</key>
+			<string>uni063106CC06270644</string>
 			<key>ringcmb</key>
 			<string>uni030A</string>
 			<key>ringcmb.cap</key>
@@ -1630,14 +1615,10 @@
 			<string>section</string>
 			<key>seven</key>
 			<string>seven.l</string>
-			<key>seven.Dnom</key>
-			<string>seven.D</string>
 			<key>seven.Numr</key>
 			<string>seven.N</string>
 			<key>seven.S</key>
 			<string>seven</string>
-			<key>seven.Subs</key>
-			<string>seven.B</string>
 			<key>seven.Sups</key>
 			<string>seven.U</string>
 			<key>seven.dnom</key>
@@ -1652,14 +1633,10 @@
 			<string>seven.u</string>
 			<key>six</key>
 			<string>six.l</string>
-			<key>six.Dnom</key>
-			<string>six.D</string>
 			<key>six.Numr</key>
 			<string>six.N</string>
 			<key>six.S</key>
 			<string>six</string>
-			<key>six.Subs</key>
-			<string>six.B</string>
 			<key>six.Sups</key>
 			<string>six.U</string>
 			<key>six.dnom</key>
@@ -1686,14 +1663,10 @@
 			<string>uni02A7</string>
 			<key>three</key>
 			<string>three.l</string>
-			<key>three.Dnom</key>
-			<string>three.D</string>
 			<key>three.Numr</key>
 			<string>three.N</string>
 			<key>three.S</key>
 			<string>three</string>
-			<key>three.Subs</key>
-			<string>three.B</string>
 			<key>three.Sups</key>
 			<string>three.U</string>
 			<key>three.dnom</key>
@@ -1711,9 +1684,9 @@
 			<key>threequarters.S</key>
 			<string>threequarters</string>
 			<key>tildecmb</key>
-			<string>tildecomb</string>
+			<string>uni0303</string>
 			<key>tildecmb.cap</key>
-			<string>tildecomb.c</string>
+			<string>uni0303.c</string>
 			<key>tildeoverlaycmb</key>
 			<string>uni0334</string>
 			<key>tlinebelow</key>
@@ -1726,14 +1699,10 @@
 			<string>uni20AE</string>
 			<key>two</key>
 			<string>two.l</string>
-			<key>two.Dnom</key>
-			<string>two.D</string>
 			<key>two.Numr</key>
 			<string>two.N</string>
 			<key>two.S</key>
 			<string>two</string>
-			<key>two.Subs</key>
-			<string>two.B</string>
 			<key>two.Sups</key>
 			<string>two.U</string>
 			<key>two.dnom</key>
@@ -1767,7 +1736,7 @@
 			<key>yuan</key>
 			<string>yen.z</string>
 			<key>yuan.S</key>
-			<string>yen.CN</string>
+			<string>yen.Z</string>
 			<key>zdotbelow</key>
 			<string>uni1E93</string>
 			<key>zero</key>
@@ -1776,14 +1745,10 @@
 			<string>zero.0l</string>
 			<key>zero.0S</key>
 			<string>zero.0</string>
-			<key>zero.Dnom</key>
-			<string>zero.D</string>
 			<key>zero.Numr</key>
 			<string>zero.N</string>
 			<key>zero.S</key>
 			<string>zero</string>
-			<key>zero.Subs</key>
-			<string>zero.B</string>
 			<key>zero.Sups</key>
 			<string>zero.U</string>
 			<key>zero.dnom</key>

@@ -3,23 +3,23 @@
 	<unicode hex="FB1E"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="0" y="636" type="curve"/>
-			<point x="80" y="636"/>
-			<point x="110" y="702"/>
-			<point x="116" y="752" type="curve"/>
-			<point name="hintRef0001" x="90" y="756" type="line"/>
-			<point x="84" y="710"/>
-			<point x="56" y="666"/>
-			<point x="0" y="666" type="curve"/>
-			<point x="-56" y="666"/>
-			<point x="-84" y="710"/>
-			<point x="-90" y="756" type="curve"/>
-			<point name="hintRef0002" x="-116" y="752" type="line"/>
-			<point x="-110" y="702"/>
-			<point x="-80" y="636"/>
+			<point name="hintRef0000" x="0" y="598" type="curve"/>
+			<point x="80" y="598"/>
+			<point x="110" y="652"/>
+			<point x="116" y="694" type="curve"/>
+			<point name="hintRef0001" x="90" y="698" type="line"/>
+			<point x="84" y="662"/>
+			<point x="56" y="628"/>
+			<point x="0" y="628" type="curve"/>
+			<point x="-56" y="628"/>
+			<point x="-84" y="662"/>
+			<point x="-90" y="698" type="curve"/>
+			<point name="hintRef0002" x="-116" y="694" type="line"/>
+			<point x="-110" y="652"/>
+			<point x="-80" y="598"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveHE" x="0" y="590"/>
+	<anchor name="_aboveHE" x="0" y="552"/>
 	<guideline y="629" identifier="004QOttTDm"/>
 	<lib>
 		<dict>
@@ -32,7 +32,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 636 30</string>
+							<string>hstem 598 30</string>
 							<string>vstem -116 232</string>
 						</array>
 					</dict>
@@ -41,7 +41,7 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 636 30</string>
+							<string>hstem 598 30</string>
 							<string>vstem -116 26</string>
 							<string>vstem 90 26</string>
 						</array>
@@ -51,13 +51,13 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 636 30</string>
+							<string>hstem 598 30</string>
 							<string>vstem -116 232</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0c063680636110702c116752l907568471056666c0666-56666-84710c-90756l-116752-110702-80636</string>
+				<string>w0c059880598110652c116694l906988466256628c0628-56628-84662c-90698l-116694-110652-80598</string>
 			</dict>
 		</dict>
 	</lib>

@@ -13,29 +13,29 @@ lookup MKMK_MARK_above {
 
 
 lookup MKMK_MARK_belowPrimaryHE {
-	lookupflag MarkAttachmentType @MC_belowPrimaryHE;
+	lookupflag RightToLeft MarkAttachmentType @MC_belowPrimaryHE;
 
-	pos mark heSheva <anchor -104 -27> mark @MC_belowPrimaryHE;
-	pos mark heHiriq <anchor -104 -27> mark @MC_belowPrimaryHE;
-	pos mark heHatafSegol <anchor -229 -27> mark @MC_belowPrimaryHE;
-	pos mark heHatafPatah <anchor -191 -27> mark @MC_belowPrimaryHE;
-	pos mark heHatafQamats <anchor -197 -27> mark @MC_belowPrimaryHE;
-	pos mark heHatafQamatsQatan <anchor -197 -27> mark @MC_belowPrimaryHE;
-	pos mark heTsere <anchor -167 -27> mark @MC_belowPrimaryHE;
-	pos mark heSegol <anchor -167 -27> mark @MC_belowPrimaryHE;
-	pos mark hePatah <anchor -167 -27> mark @MC_belowPrimaryHE;
-	pos mark heQamats <anchor -167 -27> mark @MC_belowPrimaryHE;
-	pos mark heQubuts <anchor -177 -27> mark @MC_belowPrimaryHE;
-	pos mark heQamatsQatan <anchor -151 -27> mark @MC_belowPrimaryHE;
-	pos mark hePatah.short <anchor -142 -27> mark @MC_belowPrimaryHE;
-	pos mark heQamats.short <anchor -142 -27> mark @MC_belowPrimaryHE;
-	pos mark heQamatsQatan.short <anchor -142 -27> mark @MC_belowPrimaryHE;
+	pos mark heSheva <anchor -104 -22> mark @MC_belowPrimaryHE;
+	pos mark heHiriq <anchor -104 -22> mark @MC_belowPrimaryHE;
+	pos mark heHatafSegol <anchor -229 -22> mark @MC_belowPrimaryHE;
+	pos mark heHatafPatah <anchor -191 -22> mark @MC_belowPrimaryHE;
+	pos mark heHatafQamats <anchor -197 -22> mark @MC_belowPrimaryHE;
+	pos mark heHatafQamatsQatan <anchor -197 -22> mark @MC_belowPrimaryHE;
+	pos mark heTsere <anchor -167 -22> mark @MC_belowPrimaryHE;
+	pos mark heSegol <anchor -167 -22> mark @MC_belowPrimaryHE;
+	pos mark hePatah <anchor -167 -22> mark @MC_belowPrimaryHE;
+	pos mark heQamats <anchor -167 -22> mark @MC_belowPrimaryHE;
+	pos mark heQubuts <anchor -177 -22> mark @MC_belowPrimaryHE;
+	pos mark heQamatsQatan <anchor -151 -22> mark @MC_belowPrimaryHE;
+	pos mark hePatah.short <anchor -142 -22> mark @MC_belowPrimaryHE;
+	pos mark heQamats.short <anchor -142 -22> mark @MC_belowPrimaryHE;
+	pos mark heQamatsQatan.short <anchor -142 -22> mark @MC_belowPrimaryHE;
 } MKMK_MARK_belowPrimaryHE;
 
 
 lookup MKMK_MARK_centerSecondaryHE {
-	lookupflag MarkAttachmentType @MC_centerSecondaryHE;
+	lookupflag RightToLeft MarkAttachmentType @MC_centerSecondaryHE;
 
-	pos mark heDagesh <anchor 0 231> mark @MC_centerSecondaryHE;
+	pos mark heDagesh <anchor 0 229> mark @MC_centerSecondaryHE;
 } MKMK_MARK_centerSecondaryHE;
 

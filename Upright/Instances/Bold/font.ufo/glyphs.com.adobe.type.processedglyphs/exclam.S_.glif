@@ -16,7 +16,7 @@
 			<point name="hintRef0001" x="221" y="-12"/>
 			<point x="259" y="28"/>
 			<point x="259" y="80" type="curve"/>
-			<point x="259" y="133"/>
+			<point name="hintRef0002" x="259" y="133"/>
 			<point x="221" y="173"/>
 			<point x="170" y="173" type="curve"/>
 			<point x="119" y="173"/>
@@ -44,6 +44,15 @@
 					<dict>
 						<key>pointTag</key>
 						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 9 -21</string>
+							<string>vstem 81 178</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 185</string>
