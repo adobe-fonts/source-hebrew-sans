@@ -1,9 +1,11 @@
 # inlcuded by /SourceHebrewSans/features.fea
 
+#--------------------------------------
 table head {
-	FontRevision 1.040;
+	FontRevision 1.042;
 } head;
 
+#--------------------------------------
 table hhea {
 	# NOTE: The OS/2.winAscent and OS/2.winDescent values are set by MakeOTF and vary depending on the font's bounding box
 	Ascender 984;		# Must match OS/2.winAscent for cross-platform consistency
@@ -12,6 +14,7 @@ table hhea {
 } hhea;
 
 
+#--------------------------------------
 table BASE {
 	HorizAxis.BaseTagList ideo romn;
 	HorizAxis.BaseScriptList 
@@ -25,7 +28,10 @@ table BASE {
 #	languagesystem declarations:
 
 languagesystem DFLT dflt;
+
 languagesystem hebr dflt;
 	languagesystem hebr JII;
+
 languagesystem phnx dflt;
+
 languagesystem latn dflt;
