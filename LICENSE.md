@@ -1,9 +1,12 @@
-Copyright 2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.
+Copyright 2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. 
+All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.
+NOTICE: Adobe permits you to use, modify, and distribute this file 
+in accordance with the terms of the Adobe license agreement accompanying it.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 
-This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
-
+This license is copied below, and is also available with a FAQ at: 
+https://openfontlicense.org/open-font-license-official-text/
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
