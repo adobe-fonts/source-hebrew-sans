@@ -7,6 +7,7 @@
 #!/usr/bin/env sh
 
 set -e
+chmod +x build.sh
 
 family=SourceHebrewSans
 upright_weights=(Black Bold ExtraLight Light Medium Regular Semibold)
@@ -20,7 +21,6 @@ rm -rf $DIR/target/
 otf_dir="$DIR/target/OTF"
 ttf_dir="$DIR/target/TTF"
 mkdir -p $otf_dir $ttf_dir
-
 
 function build_font {
     # $1 is Upright or Italic
