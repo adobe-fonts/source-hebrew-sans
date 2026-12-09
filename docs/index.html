@@ -1,0 +1,273 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1, maximum-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <title>Source Hebrew Sans</title>
+    <link rel="stylesheet" href="source-hebrew-sans.css">
+    <style>
+
+        body {
+            font-family: 'Source Hebrew Sans', sans-serif;
+            direction: rtl;
+            overflow-x: hidden;
+            font-feature-settings: "kern" 1,"liga" 1;
+            font-size: 100%;
+        }
+        article {
+            margin: 0 auto;
+            max-width: 900px;
+            padding: 1em;
+        }
+        h1 {
+            font-size: 56px;
+            margin: 0;
+        }
+        h2 {
+            color: #AAA;
+            margin-top: 0.75em;
+            margin-bottom: 0;
+        }
+        div {
+            font-size: 40px;
+            padding: 0.5em 0.75em;
+            margin: 0;
+            outline: 0px solid transparent;
+            overflow: hidden;
+            hyphens: none;
+        }
+        p {
+            margin: 0;
+            padding-bottom: .5em;
+        }
+        div:hover {
+            background-color: #EEE;
+        }
+        .ribbon {
+            width: 12.1em;
+            height: 12.1em;
+            position: absolute;
+            overflow: hidden;
+            top: 0;
+            left: 0;
+            z-index: 9999;
+            pointer-events: none;
+            font-size: 13px;
+            text-decoration: none;
+            text-indent: -999999px;
+        }
+        .ribbon:before, .ribbon:after {
+            position: absolute;
+            display: block;
+            width: 15.38em;
+            height: 1.54em;
+            top: 3.23em;
+            left: -3.23em;
+            box-sizing: content-box;
+            transform: rotate(-45deg);
+        }
+        .ribbon:before {
+            content: "";
+            padding: .38em 0;
+            background-color: rgb(34, 34, 34);
+            pointer-events: auto;
+        }
+        .ribbon:after {
+            content: attr(data-ribbon);
+            color: #fff;
+            font: 700 13px 'Source Hebrew Sans', sans-serif;
+            line-height: 1.54em;
+            text-decoration: none;
+            text-align: center;
+            text-indent: 0;
+            padding: .15em 0;
+            margin: .15em 0;
+        }
+        @media (max-width: 720px) {
+            h1 {
+                font-size: 36px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            div {
+                padding: 0;
+                font-size: 18px;
+            }
+        }
+        @media (min-width: 1200px) {
+            h1 {
+                font-size: 72px;
+            }
+            h2 {
+                font-size: 32px;
+            }
+            div {
+                font-size: 50px;
+            }
+            article {
+                max-width: 1100px;
+            }
+        }
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #222;
+                color: #FFF;
+            }
+            div:hover {
+                background-color: #333;
+            }
+            .ribbon:before {
+                background-color: rgb(221, 221, 221);
+            }
+            .ribbon:after {
+                color: #000;
+            }
+        }
+        @media (prefers-color-scheme: light) {
+            body {
+                background-color: #FFF;
+                color: #000;
+            }
+            div:hover {
+                background-color: #EEE;
+            }
+        }
+    </style>
+  </head>
+  <body>
+    <article spellcheck="false">
+        <h1>Source Hebrew Sans</h1>
+        <hr>
+
+        <h2 style="font-weight: 200;">ExtraLight</h2>
+        <div contenteditable style="font-weight: 200;">
+        <p>
+            <span lang="he">עטלף אבק נס דרך מזגן שהתפוצץ כי חם.<br><!-- Hebrew (all 27 letters, unpointed) -->
+            א ב ג ד ה ו ז ח ט י כ ך ל מ ם<br>נ ן ס ע פ ף צ ץ ק ר ש ת</span><br>
+            <span lang="en">abcdefghijklmnopqrstuvwxyz<br>
+            ABCDEFGHIJKLMNOPQRSTU<br>
+            VWXYZ &amp; 1234567890 .,:;… ¡!¿?</span><br>
+            <span lang="he">'" ‘’ “” ‚„ ‹› «» ()[]{}/|\ * †‡ § @ ¶<br>
+            ₪$£¥€¢ƒ₹₺₽ %‰ ¼½¾<br>
+            +−×÷∙=&lt;&gt;≤≥±^≠~≈¬ #π∞µ∂∫√<br>
+            ←↖↑↗→↘↓↙</span>
+        </p>
+        </div>
+        <hr>
+
+        <h2 style="font-weight: 300;">Light</h2>
+        <div contenteditable style="font-weight: 300;">
+        <p>
+            <span lang="he">דָּג סַקְרָן שָׁט בַּיָּם מְאוּכְזָב וּלְפֶתַע מָצָא חֶבְרָה.<br><!-- Hebrew (pointed with niqqud) -->
+            א ב ג ד ה ו ז ח ט י כ ך ל מ ם<br>נ ן ס ע פ ף צ ץ ק ר ש ת</span><br>
+            <span lang="en">abcdefghijklmnopqrstuvwxyz<br>
+            ABCDEFGHIJKLMNOPQRSTU<br>
+            VWXYZ &amp; 1234567890 .,:;… ¡!¿?</span><br>
+            <span lang="he">'" ‘’ “” ‚„ ‹› «» ()[]{}/|\ * †‡ § @ ¶<br>
+            ₪$£¥€¢ƒ₹₺₽ %‰ ¼½¾<br>
+            +−×÷∙=&lt;&gt;≤≥±^≠~≈¬ #π∞µ∂∫√<br>
+            ←↖↑↗→↘↓↙</span>
+        </p>
+        </div>
+        <hr>
+
+        <h2 style="font-weight: 400;">Regular</h2>
+        <!-- Yiddish (YIVO orthography): synthesized 27-letter specimen pangram; native review pending. -->
+        <div contenteditable style="font-weight: 400;">
+        <p>
+            <span lang="yi">אַ חכם זיצט בײַם ים מיט אַ כּתבֿ און בוך<br>
+            אױף זײַן שױס, קוקט װוּ אַ פּאָר פֿײגל פֿליִען<br>
+            גאַנץ דאָרט, און רעדט מיט שׂימחה װעגן תּורה.<br><!-- Yiddish -->
+            א אַ אָ ב בֿ ג ד ה ו וּ װ ױ ז ח ט י יִ ײ ײַ<br>כּ כ ך ל מ ם נ ן ס ע פּ פֿ ף צ ץ ק ר ש שׂ תּ ת</span><br>
+            <span lang="en">abcdefghijklmnopqrstuvwxyz<br>
+            ABCDEFGHIJKLMNOPQRSTU<br>
+            VWXYZ &amp; 1234567890 .,:;… ¡!¿?</span><br>
+            <span lang="he">'" ‘’ “” ‚„ ‹› «» ()[]{}/|\ * †‡ § @ ¶<br>
+            ₪$£¥€¢ƒ₹₺₽ %‰ ¼½¾<br>
+            +−×÷∙=&lt;&gt;≤≥±^≠~≈¬ #π∞µ∂∫√<br>
+            ←↖↑↗→↘↓↙</span>
+        </p>
+        </div>
+        <hr>
+
+        <h2 style="font-weight: 500;">Medium</h2>
+        <!-- Ladino (Judeo-Spanish): synthesized 22-letter specimen pangram; native review pending. -->
+        <div contenteditable style="font-weight: 500;">
+        <p>
+            <span lang="lad">אין לה נוצ׳י די שבת, איל חבר ז׳וזה קאנטה<br>
+            קון ג׳ויה, כבוד אי צדקה אין איל עולם בֿירדי,<br>
+            קומינדו פאן פֿריסקו קון בואין טעם אי פאס.<br><!-- Ladino (Judeo-Spanish) -->
+            א ב בֿ ג ג׳ ד ה ו ז ז׳ ח ט י כ ך ל מ ם<br>נ ן ס ע פ פֿ ף צ צ׳ ץ ק ר ש ת</span><br>
+            <span lang="en">abcdefghijklmnopqrstuvwxyz<br>
+            ABCDEFGHIJKLMNOPQRSTU<br>
+            VWXYZ &amp; 1234567890 .,:;… ¡!¿?</span><br>
+            <span lang="he">'" ‘’ “” ‚„ ‹› «» ()[]{}/|\ * †‡ § @ ¶<br>
+            ₪$£¥€¢ƒ₹₺₽ %‰ ¼½¾<br>
+            +−×÷∙=&lt;&gt;≤≥±^≠~≈¬ #π∞µ∂∫√<br>
+            ←↖↑↗→↘↓↙</span>
+        </p>
+        </div>
+        <hr>
+
+        <h2 style="font-weight: 600;">Semibold</h2>
+        <!-- Jewish Aramaic: synthesized 27-letter specimen pangram; scholarly review pending. -->
+        <div contenteditable style="font-weight: 600;">
+        <p>
+            <span lang="arc">בְּשׁוּקָא דְּחַקְלָא זְבַן נַגָּרָא טָבָא עִנְּבִין<br>
+            סוּמָּקִין, פִּתָּא וּתְאֵינִין בְּכֶסֶף שְׁלֵם,<br>
+            קָצֵץ חִטִּין וְהֲלַךְ בְּגִילָא עַד צַפְרָא׃<br><!-- Jewish Aramaic -->
+            א ב ג ד ה ו ז ח ט י כ ך ל מ ם<br>נ ן ס ע פ ף צ ץ ק ר ש ת</span><br>
+            <span lang="en">abcdefghijklmnopqrstuvwxyz<br>
+            ABCDEFGHIJKLMNOPQRSTU<br>
+            VWXYZ &amp; 1234567890 .,:;… ¡!¿?</span><br>
+            <span lang="he">'" ‘’ “” ‚„ ‹› «» ()[]{}/|\ * †‡ § @ ¶<br>
+            ₪$£¥€¢ƒ₹₺₽ %‰ ¼½¾<br>
+            +−×÷∙=&lt;&gt;≤≥±^≠~≈¬ #π∞µ∂∫√<br>
+            ←↖↑↗→↘↓↙</span>
+        </p>
+        </div>
+        <hr>
+
+        <h2 style="font-weight: 700;">Bold</h2>
+        <!-- Phoenician: synthesized 22-letter specimen pangram modeled on Sidon/Byblos royal inscriptions (Eshmunazar). -->
+        <div contenteditable style="font-weight: 700;">
+        <p>
+            <span lang="phn">𐤀𐤍𐤊𐤟𐤀𐤔𐤌𐤍𐤏𐤆𐤓𐤟𐤌𐤋𐤊𐤟𐤑𐤃𐤍𐤟𐤐𐤏𐤋𐤕𐤟𐤄𐤌𐤆𐤁𐤇𐤟<br>
+            𐤒𐤃𐤔𐤟𐤅𐤎𐤐𐤓𐤟𐤈𐤁𐤟𐤋𐤁𐤏𐤋𐤟𐤂𐤁𐤋𐤟𐤁𐤉𐤌𐤟𐤇𐤉𐤌<br><!-- Phoenician -->
+            𐤀 𐤁 𐤂 𐤃 𐤄 𐤅 𐤆 𐤇 𐤈 𐤉 𐤊 𐤋 𐤌 𐤍 𐤎 𐤏 𐤐 𐤑 𐤒 𐤓 𐤔 𐤕<br>
+            𐤖 𐤚 𐤛 𐤗 𐤘 𐤙 𐤟</span><br>
+            <span lang="en">abcdefghijklmnopqrstuvwxyz<br>
+            ABCDEFGHIJKLMNOPQRSTU<br>
+            VWXYZ &amp; 1234567890 .,:;… ¡!¿?</span><br>
+            <span lang="he">'" ‘’ “” ‚„ ‹› «» ()[]{}/|\ * †‡ § @ ¶<br>
+            ₪$£¥€¢ƒ₹₺₽ %‰ ¼½¾<br>
+            +−×÷∙=&lt;&gt;≤≥±^≠~≈¬ #π∞µ∂∫√<br>
+            ←↖↑↗→↘↓↙</span>
+        </p>
+        </div>
+        <hr>
+
+        <h2 style="font-weight: 900;">Black</h2>
+        <div contenteditable style="font-weight: 900;">
+        <p>
+            <span lang="he">עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָּן שֶׁהִתְפּוֹצֵץ כִּי חַם.<br><!-- Hebrew (all 27 letters, pointed) -->
+            א ב ג ד ה ו ז ח ט י כ ך ל מ ם<br>נ ן ס ע פ ף צ ץ ק ר ש ת</span><br>
+            <span lang="en">abcdefghijklmnopqrstuvwxyz<br>
+            ABCDEFGHIJKLMNOPQRSTU<br>
+            VWXYZ &amp; 1234567890 .,:;… ¡!¿?</span><br>
+            <span lang="he">'" ‘’ “” ‚„ ‹› «» ()[]{}/|\ * †‡ § @ ¶<br>
+            ₪$£¥€¢ƒ₹₺₽ %‰ ¼½¾<br>
+            +−×÷∙=&lt;&gt;≤≥±^≠~≈¬ #π∞µ∂∫√<br>
+            ←↖↑↗→↘↓↙</span>
+        </p>
+        </div>
+
+        <a class="ribbon" href="https://github.com/adobe-fonts/source-hebrew-sans" data-ribbon="Fork me on GitHub"
+        title="Fork me on GitHub"
+        ></a>
+
+    </article>
+  </body>
+</html>
